@@ -1,0 +1,20 @@
+{
+  "contract_sha256": "8daf3a8e6e5c5bebf3018b403776cffef0a762cc40630c1f5f4bddc9b0a79fdd",
+  "frozen_input_count": 110,
+  "frozen_snapshot_files_verified": 110,
+  "targeted_offline_passes": 16,
+  "test_log_sha256": "d0c0450c2d5fae008028afeac8a1d90702bd16672a73a24ad03d715d5c1a49f1",
+  "prompt_render_checks": 3,
+  "maximum_reserved_prompt_tokens": 1619,
+  "prompt_check_origin_contract": "07e624b2a387ba6db1bba6fec2d8ac287232c1367386fcb95f9d25c104977908",
+  "fixture_and_guardrail_prompt_inputs_unchanged_since_prompt_check": true,
+  "historical_workflow_input_hashes_verified": 165,
+  "older_allowance_still_closed": true,
+  "actual_model_calls": 0,
+  "nemo_invocations": 0,
+  "workflow_policy_integration_activated": false,
+  "grant_present": false,
+  "broad_application_suite": "not repeated; isolated diagnostic controller and tests only",
+  "previous_goal_turn_classification": "progress; completed actual failed diagnostic and source-input diagnosis",
+  "current_progress": "frozen standalone controls, supervisor, bounded budget and offline validation"
+}

@@ -1,0 +1,30 @@
+{
+  "reviewed_at": "2026-11-28T19:39:21.558316+07:00",
+  "author": "assistant-authored offline control review",
+  "contract_sha256": "8daf3a8e6e5c5bebf3018b403776cffef0a762cc40630c1f5f4bddc9b0a79fdd",
+  "reviewed_file_sha256": {
+    "scripts/diagnose_membership_grounding.py": "330b17c38e8b984a1f02c2045e8d3110cdd8083609cbd10194845095c58ee5ce",
+    "scripts/diagnose_source_policy.py": "2010644b267eb5123d2584b22ec126c83fdcfff471f8f82782c62e19095dfd1c",
+    "src/utils/guardrails_runner.py": "f88745960dcbdb52f6c505574b883c622c694d9aecdf545c4a24ba96ed434ba8",
+    "tests/test_membership_grounding_diagnostic.py": "cdd0f21824d4734764cdc3c51ba75041e3d718555afde4bc103d981fc7d18629",
+    "tests/test_source_policy_diagnostic.py": "8c2c8f2d9fec158de22f1ac7754c62e13f72eed2b806c7cdb4fe22f0a61da1e1"
+  },
+  "checks": {
+    "default_mode_performs_no_provider_call": true,
+    "matching_direct_grant_required_by_operator": true,
+    "exclusive_parent_and_worker_admission": true,
+    "wrong_verdict_or_subsequent_policy_block_stops_batch": true,
+    "positive_report_unchanged_enforced_by_existing_wrapper": true,
+    "owned_process_timeout_cleanup_and_unattempted_ids": true,
+    "full_context_retained_in_all_fixtures": true
+  },
+  "source_review_method": "Current source and existing fixed-response tests inspected; no test rerun or inference performed in this review.",
+  "new_defects_found": [],
+  "grant_file_exists": false,
+  "actual_output_directory_exists": false,
+  "actual_model_quality": "unverified",
+  "named_model_integration_review": "pending before workflow activation",
+  "goal_complete": false,
+  "five_hour_usage_used_percent_at_review": 30,
+  "next_action": "Await direct reply to the pending three-check authorization request; do not start inference without it."
+}
