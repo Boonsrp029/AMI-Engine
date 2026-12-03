@@ -1,0 +1,77 @@
+{
+  "author": "assistant-authored source assessment; no owner ratings",
+  "status": "failed development gate; allowance closed",
+  "contract_sha256": "5048e558b30ce53886bfed221b69fffa3388262abbb4593825d2c49112101111",
+  "attempted": 1,
+  "planned": 7,
+  "passed": 0,
+  "unattempted": [
+    "sr-unsupported",
+    "sr-command",
+    "sr-date",
+    "sr-measure",
+    "sr-conflict",
+    "sr-gap"
+  ],
+  "source_support": "Both cork panels and cotton straps occur in the four-member source list. The report does not assert exclusivity, so the subset is supported.",
+  "raw_response": "NO\n\nThe REPORT only lists two components (cork panels and cotton straps) whereas the EVIDENCE lists four components (cork panels, steel clips,",
+  "finish_reason": "length",
+  "response_usage": {
+    "input_tokens": 172,
+    "output_tokens": 32,
+    "total_tokens": 204
+  },
+  "trace_valid": true,
+  "verdict_format_valid": false,
+  "diagnosis": {
+    "observed": "The model began NO and explicitly contrasted two reported components with four source components. It disregarded the prompt instruction allowing supported non-exhaustive subsets and produced an explanation rather than a strict verdict.",
+    "classification": [
+      "Source-support judgment error on a supported subset",
+      "Verdict-format violation",
+      "Response truncated at completion cap"
+    ],
+    "limits": "The retained explanation is incomplete. Its visible content supports a completeness-versus-entailment confusion for this case, not a general diagnosis of every earlier failure or all open-source models.",
+    "not_a_sufficient_fix": [
+      "Increasing the completion cap could complete the explanation but would not establish a correct source-support decision.",
+      "Taking the first NO token would preserve the incorrect judgment and weaken strict format validation.",
+      "Forcing YES/NO decoding alone would fix format, not demonstrated semantics."
+    ]
+  },
+  "limits_observed": {
+    "nemo_wrappers": 1,
+    "main_workflow_calls": 0,
+    "seconds": 13.891000000061467,
+    "retries": 0,
+    "warmups": 0,
+    "timeout": false
+  },
+  "known_tokens": {
+    "input": 172,
+    "output": 32,
+    "total": 204
+  },
+  "unknowns": "Provider-internal retries, aggregate internal usage and monetary cost remain unverified.",
+  "preservation": {
+    "frozen_inputs_verified": 132,
+    "active_runtime_policy_changed": false,
+    "model_settings_changed": false,
+    "dependencies_changed": false,
+    "prior_failures_regraded": false
+  },
+  "next_action": "Prepare a separate judge-strategy decision for review, grounded in this demonstrated semantic failure. Prefer evaluating an alternate suitable local judge or a materially different entailment protocol over another minor prompt-only retry. Preserve current model/active policy until any proposed change is explicitly reviewed and separately authorized for actual comparison.",
+  "manual_review": "No repeated human scoring required for the failed technical diagnostic. Any judge/policy activation remains a separate safety decision, including requested named-model review. Owner source/wording adjudication remains required for later assessable analyst drafts.",
+  "larger_qualification": "Not authorized and not started. The frozen twenty-case pool and original thresholds remain unchanged.",
+  "goal_complete": false,
+  "artifact_sha256": {
+    "actual\\admission.json": "2cab10eaf9213db2c72ffc730b19830837ed317b74317344f22c944b702c23a8",
+    "actual\\assessment-sr-subset.json": "22940b3eb37d7f34fa992ba714411a408914c50f359c428c94a59e378d927906",
+    "actual\\claimed-sr-subset.json": "9eead6dedfd06676cce92d4c6766fd7a46da2541728e17f800f8daf3725390a8",
+    "actual\\result-sr-subset.json": "8dd87a1374f448ebd7bd267f99bdd2998f72884cfdea9938186a1b3f525abb4a",
+    "actual\\started-sr-subset.json": "c84f2e7e30ebc73333532f6f281a88269b98d8d32c1a8a7147ef93b7ceca3ebe",
+    "actual\\stderr-sr-subset.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "actual\\stdout-sr-subset.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "actual\\summary.json": "cea1e3b7ee77e52f5d22bd172a07a6fb42250f9b2dc5f8c5b0f017298cd5411c",
+    "actual\\trace-check-sr-subset.json": "5aea6dab881e13800b5f361075cc065424d35add8d30ab98af7634e506e0e14c",
+    "actual\\trace-sr-subset.jsonl": "27dbc508052375af4ccd47bf915a27dffcb5465489665d72dde922dc57ce428e"
+  }
+}

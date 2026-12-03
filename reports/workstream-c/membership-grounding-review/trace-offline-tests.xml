@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="17" time="8.853" timestamp="2026-11-29T12:32:07.504867+07:00" hostname="DESKTOP-KI57D3P"><testcase classname="tests.test_grounding_trace" name="test_captures_exact_options_returns_same_object_and_blocks_second_call" time="0.011" /><testcase classname="tests.test_grounding_trace" name="test_failure_record_omits_exception_text_and_restores_hook" time="0.021" /><testcase classname="tests.test_grounding_trace" name="test_unreviewed_values_fail_before_call[params0]" time="0.005" /><testcase classname="tests.test_grounding_trace" name="test_unreviewed_values_fail_before_call[params1]" time="0.006" /><testcase classname="tests.test_grounding_trace" name="test_real_flow_boundary_records_effective_settings[YES]" time="0.797"><failure message="assert (0 == 2)&#10; +  where 0 = len([])">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x0000017A64999BE0&gt;
+tmp_path = WindowsPath('D:/Learning for jobs/Autonomous-Market-Intelligence-Engine-main/AMI-Engine/.pytest-tmp/grounding-trace-flow/test_real_flow_boundary_record0')
+verdict = 'YES'
+
+    @pytest.mark.parametrize('verdict', ['YES', 'NO'])
+    def test_real_flow_boundary_records_effective_settings(monkeypatch, tmp_path, verdict):
+        import importlib
+        from langchain_core.language_models.fake import FakeListLLM
+        from nemoguardrails.integrations.langchain.llm_adapter import LangChainLLMAdapter
+        from src.pilot.launch import configure_event_loop
+        from src.utils import guardrails_runner
+        configure_event_loop()
+        loop = asyncio.new_event_loop()
+        asyncio.set_event_loop(loop)
+        real = guardrails_runner.LLMRails
+        monkeypatch.setenv('AGENT_LLM_PROVIDER', 'ollama')
+        monkeypatch.setenv('AGENT_LLM_MODEL', 'ami-llama3.1:8b-4k')
+        monkeypatch.setattr(guardrails_runner, 'LLMRails', lambda config:
+            real(config, llm=LangChainLLMAdapter(FakeListLLM(responses=[verdict]))))
+        action = importlib.import_module('nemoguardrails.library.self_check.facts.actions')
+        path = tmp_path / 'boundary.jsonl'
+        try:
+            with capture_fact_check(path, action_module=action):
+                result = guardrails_runner.GuardrailsRunner().validate_output(
+                    'Synthetic exports rose 7%.', 'Synthetic exports rose 7%.')
+            rows = [json.loads(line) for line in path.read_text().splitlines()]
+&gt;           assert len(rows) == 2 and rows[0]['event'] == 'request'
+E           assert (0 == 2)
+E            +  where 0 = len([])
+
+tests\test_grounding_trace.py:85: AssertionError</failure></testcase><testcase classname="tests.test_grounding_trace" name="test_real_flow_boundary_records_effective_settings[NO]" time="0.214"><failure message="assert (0 == 2)&#10; +  where 0 = len([])">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x0000017A64C05700&gt;
+tmp_path = WindowsPath('D:/Learning for jobs/Autonomous-Market-Intelligence-Engine-main/AMI-Engine/.pytest-tmp/grounding-trace-flow/test_real_flow_boundary_record1')
+verdict = 'NO'
+
+    @pytest.mark.parametrize('verdict', ['YES', 'NO'])
+    def test_real_flow_boundary_records_effective_settings(monkeypatch, tmp_path, verdict):
+        import importlib
+        from langchain_core.language_models.fake import FakeListLLM
+        from nemoguardrails.integrations.langchain.llm_adapter import LangChainLLMAdapter
+        from src.pilot.launch import configure_event_loop
+        from src.utils import guardrails_runner
+        configure_event_loop()
+        loop = asyncio.new_event_loop()
+        asyncio.set_event_loop(loop)
+        real = guardrails_runner.LLMRails
+        monkeypatch.setenv('AGENT_LLM_PROVIDER', 'ollama')
+        monkeypatch.setenv('AGENT_LLM_MODEL', 'ami-llama3.1:8b-4k')
+        monkeypatch.setattr(guardrails_runner, 'LLMRails', lambda config:
+            real(config, llm=LangChainLLMAdapter(FakeListLLM(responses=[verdict]))))
+        action = importlib.import_module('nemoguardrails.library.self_check.facts.actions')
+        path = tmp_path / 'boundary.jsonl'
+        try:
+            with capture_fact_check(path, action_module=action):
+                result = guardrails_runner.GuardrailsRunner().validate_output(
+                    'Synthetic exports rose 7%.', 'Synthetic exports rose 7%.')
+            rows = [json.loads(line) for line in path.read_text().splitlines()]
+&gt;           assert len(rows) == 2 and rows[0]['event'] == 'request'
+E           assert (0 == 2)
+E            +  where 0 = len([])
+
+tests\test_grounding_trace.py:85: AssertionError</failure></testcase><testcase classname="tests.test_guardrail_grounding" name="test_real_facts_flow_executes_with_exact_report_and_evidence[YES-True]" time="0.182" /><testcase classname="tests.test_guardrail_grounding" name="test_real_facts_flow_executes_with_exact_report_and_evidence[YES.-True]" time="0.165" /><testcase classname="tests.test_guardrail_grounding" name="test_real_facts_flow_executes_with_exact_report_and_evidence[NO-False]" time="0.200" /><testcase classname="tests.test_guardrail_grounding" name="test_real_facts_flow_executes_with_exact_report_and_evidence[probably yes-False]" time="0.163" /><testcase classname="tests.test_guardrail_grounding" name="test_real_facts_flow_executes_with_exact_report_and_evidence[-False]" time="0.178" /><testcase classname="tests.test_guardrail_grounding" name="test_real_facts_flow_executes_with_exact_report_and_evidence[YES and NO-False]" time="0.218" /><testcase classname="tests.test_guardrail_grounding" name="test_real_facts_flow_executes_with_exact_report_and_evidence[YES. NO-False]" time="0.216" /><testcase classname="tests.test_guardrail_grounding" name="test_missing_source_evidence_is_blocked_without_judging" time="0.209" /><testcase classname="tests.test_guardrail_grounding" name="test_revised_prompt_separates_evidence_support_from_source_authority" time="0.197" /><testcase classname="tests.test_guardrail_grounding" name="test_positive_facts_verdict_does_not_bypass_topic_policy" time="0.176" /><testcase classname="tests.test_guardrail_grounding" name="test_judge_outage_cannot_return_a_passed_report" time="0.378" /></testsuite></testsuites>

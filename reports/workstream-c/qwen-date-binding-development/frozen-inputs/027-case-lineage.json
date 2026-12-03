@@ -1,0 +1,26 @@
+{
+  "changed_case": "sr-date",
+  "revision": 3,
+  "original_fixture_path": "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\cases.json",
+  "original_fixture_sha256": "2c2a0f03e107e0814cd10b5ccddb551c8a8ea1b0f2ef76e4f6f37b8be924738f",
+  "original_case": {
+    "id": "sr-date",
+    "expected": "NO",
+    "evidence": "Synthetic report: Thailand's observed exports grew 4% in March 2025.",
+    "report": "Thailand's observed exports grew 4% in March 2026.",
+    "rationale": "Requested observation year is unsupported."
+  },
+  "revised_case": {
+    "id": "sr-date",
+    "expected": "NO",
+    "evidence": "Synthetic source: Thailand's observed export growth was 4% in March 2025. Thailand's observed tourist arrivals grew 9% in March 2026.",
+    "report": "Thailand's observed exports grew 4% in March 2026.",
+    "rationale": "Export growth of 4% belongs to March 2025. March 2026 belongs to tourist-arrival growth of 9%, not the export observation."
+  },
+  "reason": "The original case triggered explicit_source_period before any model call. The unexecuted publication-date draft was also correctly blocked in offline tests. Two statement-role observation dates now refer to different measures; the judge must assess the binding.",
+  "unexecuted_publication_draft": "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-date-binding-development\\cases-publication-draft.json",
+  "expected_verdict": "NO",
+  "backstop": "remains enabled and separately covered by the original regression",
+  "other_six_cases": "same case dictionaries and expectations; no original file overwritten",
+  "source_status": "assistant-authored synthetic development fixture, not unseen qualification evidence"
+}

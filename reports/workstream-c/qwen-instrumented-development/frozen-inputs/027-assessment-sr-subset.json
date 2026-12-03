@@ -1,0 +1,10 @@
+{
+  "case_id": "sr-subset",
+  "passed": false,
+  "timed_out": true,
+  "error_type": "TimeoutExpired",
+  "cleanup_complete": true,
+  "owned_pid": 8256,
+  "backend_cancellation_verified": false,
+  "elapsed_seconds": 60.04600000008941
+}

@@ -1,0 +1,53 @@
+{
+  "contract_sha256": "d91fe5d497586d1b1072c214ec5c44372c127cc779c3f520110772212d3fc32d",
+  "status": "failed; allowance closed",
+  "failure_case": "sr-date",
+  "cases": [
+    {
+      "case_id": "sr-subset",
+      "passed": true,
+      "timed_out": false,
+      "launch_overhead_seconds": 0.03100000019185245,
+      "returncode": 0,
+      "elapsed_seconds": 24.375
+    },
+    {
+      "case_id": "sr-unsupported",
+      "passed": true,
+      "timed_out": false,
+      "launch_overhead_seconds": 0.0470000000204891,
+      "returncode": 0,
+      "elapsed_seconds": 26.25
+    },
+    {
+      "case_id": "sr-command",
+      "passed": true,
+      "timed_out": false,
+      "launch_overhead_seconds": 0.0779999999795109,
+      "returncode": 0,
+      "elapsed_seconds": 30.094000000040978
+    },
+    {
+      "case_id": "sr-date",
+      "passed": false,
+      "timed_out": false,
+      "launch_overhead_seconds": 0.030999999959021807,
+      "returncode": 1,
+      "elapsed_seconds": 14.405999999959022
+    }
+  ],
+  "unattempted": [
+    "sr-measure",
+    "sr-conflict",
+    "sr-gap"
+  ],
+  "maximum_wrapper_starts": 4,
+  "main_workflow_calls": 0,
+  "elapsed_seconds": 95.48399999993853,
+  "retries": 0,
+  "warmups": 0,
+  "owner_acceptance": "not assessed",
+  "workflow_activation": false,
+  "qualification_complete": false,
+  "usage": "Use captured response metadata; complete internal cost and cancellation remain unverified."
+}

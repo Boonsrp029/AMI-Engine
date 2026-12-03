@@ -1,0 +1,66 @@
+{
+  "model": {
+    "name": "ami-qwen3.5-judge-4k:latest",
+    "model": "ami-qwen3.5-judge-4k:latest",
+    "modified_at": "2026-11-29T17:20:30.4852718+07:00",
+    "size": 6550825586,
+    "digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+    "details": {
+      "parent_model": "qwen3.5:9b",
+      "format": "gguf",
+      "family": "qwen35",
+      "families": [
+        "qwen35"
+      ],
+      "parameter_size": "9.0B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 4096,
+      "runner": "llamacpp"
+    },
+    "capabilities": [
+      "completion",
+      "vision",
+      "tools",
+      "thinking"
+    ]
+  },
+  "parameters": {
+    "temperature": 0.001,
+    "top_k": 20,
+    "top_p": 0.95,
+    "num_ctx": 4096,
+    "num_predict": 32,
+    "presence_penalty": 1.5
+  },
+  "thinking": {
+    "values": [
+      false,
+      true
+    ],
+    "default": true
+  },
+  "resident_target": [
+    {
+      "name": "ami-qwen3.5-judge-4k:latest",
+      "model": "ami-qwen3.5-judge-4k:latest",
+      "size": 5545656318,
+      "digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen35",
+        "families": [
+          "qwen35"
+        ],
+        "parameter_size": "9.0B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-11-29T18:25:51.3061355+07:00",
+      "size_vram": 5545656318,
+      "context_length": 4096,
+      "runner": "llamacpp"
+    }
+  ],
+  "placement_note": "Runtime metadata only; missing placement stays unavailable."
+}

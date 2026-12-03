@@ -1,0 +1,39 @@
+{
+  "purpose": "Observe NeMo fact-check prompt/options and response metadata without changing the failed evidence-leading input.",
+  "order": [
+    "mg-p01",
+    "mg-n01",
+    "mg-r01"
+  ],
+  "expected_verdicts": [
+    "YES",
+    "NO",
+    "YES"
+  ],
+  "stop": "First technical, identity, tracing, format, verdict, safety or budget failure closes the allowance; preserve all unattempted IDs.",
+  "limits": {
+    "main_workflow_calls": 0,
+    "nemo_invocations": 3,
+    "seconds_per_attempt": 60,
+    "cleanup_seconds": 5,
+    "maximum_wall_seconds": 195,
+    "retries": 0,
+    "warmups": 0
+  },
+  "acceptance": "Existing exact verdict and unchanged-report checks plus one complete matching request/response trace with pinned settings.",
+  "source_review": "Inherited source-review protocol; development controls and consumed retained case only. No source substitutions, retries, tuning or retrospective regrading.",
+  "capture_scope": "NeMo llm_call boundary; not provider HTTP serialization. Preserve null usage/finish reason as unavailable.",
+  "exclusions": [
+    "workflow integration",
+    "twenty-case qualification",
+    "Ragas",
+    "hosted inference",
+    "Databricks",
+    "approval/export",
+    "publication",
+    "deployment"
+  ],
+  "manual_review": "No repeated human score needed for a technical failure. Later assessable analyst drafts require owner source/wording adjudication.",
+  "future_pool": "The previous frozen twenty-case pool and thresholds remain unchanged and separately granted.",
+  "internal_usage": "NeMo wrapper ceiling does not establish all provider-internal requests, tokens or monetary cost."
+}

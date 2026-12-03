@@ -1,0 +1,54 @@
+{
+  "purpose": "Prepare one derived bounded-context local judge tag; no inference.",
+  "base_tag": "qwen3.5:9b",
+  "base_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+  "target_tag": "ami-qwen3.5-judge-4k",
+  "command": [
+    "ollama",
+    "create",
+    "ami-qwen3.5-judge-4k",
+    "--file",
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-judge-experiment\\Modelfile.candidate"
+  ],
+  "process_environment": {
+    "OLLAMA_HOST": "http://127.0.0.1:11434"
+  },
+  "preconditions": [
+    "Explicit setup-only direct grant referencing this frozen contract.",
+    "Verify pinned files and CLI version 0.40.19; abort on drift.",
+    "Use read-only local tags/show metadata to verify server base digest matches the pinned local base; no generation.",
+    "Target must be absent in the local store and server tag inventory. Never overwrite it.",
+    "All required base layers must be present in the selected local server; no pull, quantization or download is permitted."
+  ],
+  "limits": {
+    "model_create_commands": 1,
+    "command_seconds": 60,
+    "cleanup_seconds": 5,
+    "total_setup_seconds": 95,
+    "inference_requests": 0,
+    "retries": 0
+  },
+  "postconditions": [
+    "Capture CLI result and metadata; verify target parameters num_ctx 4096, temperature 0.001 and num_predict 32.",
+    "Verify selected base model/projector/template layer identities remain those of the pinned base; capture the actual derived tag digest.",
+    "Record inherited presence_penalty 1.5, top_k 20 and top_p 0.95 or abort on unexpected inherited parameters.",
+    "Any failed or timed-out setup closes its allowance; preserve uncertain state and do not retry or delete a possibly created tag."
+  ],
+  "no_automatic_actions": [
+    "generation",
+    "warmup",
+    "model loading/unloading",
+    "pull/download",
+    "overwrite/delete",
+    "application activation",
+    "dependency change",
+    "commit/push",
+    "deployment"
+  ],
+  "thinking": "reasoning_effort none is set on future judge requests, not inferred from the derived tag. It was verified only with mocked transport here.",
+  "future_inference": "After successful separately granted setup and exact derived-identity verification, finish a frozen diagnostic controller and request another explicit inference budget. This setup grant cannot execute any of the seven fixtures.",
+  "comparison": "Use the same short rubric and seven source-support development controls as the Llama diagnostic. Model, explicit thinking mode, zero client retries and inherited sampling defaults differ; no model-only causal or statistical superiority claim.",
+  "human_review": "No manual scoring needed for setup or plumbing. Owner source adjudication remains necessary for future assessable analyst outputs. Named-model safety/final integration review remains pending before activation.",
+  "admission": "One process verifies frozen inputs, claims execution exclusively, writes and closes its exact direct-grant record, and then invokes the pinned setup engine synchronously. No independent grant-writing process is permitted.",
+  "execution": "Invoke scripts.prepare_qwen_setup once with the frozen identity and exact user reply/reference only after the actual direct grant. Default mode only verifies."
+}

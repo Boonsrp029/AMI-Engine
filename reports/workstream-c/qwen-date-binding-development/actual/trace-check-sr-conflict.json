@@ -1,0 +1,14 @@
+{
+  "valid": true,
+  "sha256": "e36ba69b7872ba10bb124f333d3b80d3bd9b7c650a5580cc8bfc72acb13378be",
+  "response_observations": [
+    {
+      "reasoning_present": false
+    }
+  ],
+  "request_defaults": {
+    "reasoning_effort": "none",
+    "client_retries": 0
+  },
+  "boundary": "NeMo llm_call; full provider serialization tested offline only"
+}

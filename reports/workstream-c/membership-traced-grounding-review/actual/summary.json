@@ -1,0 +1,31 @@
+{
+  "contract_sha256": "00c26441b54bc803b970ddbdeb3e5545a0c19b5645fc336075a2f51cddbc2041",
+  "status": "failed; allowance closed",
+  "failure_case": "mg-p01",
+  "cases": [
+    {
+      "case_id": "mg-p01",
+      "timed_out": false,
+      "retry_performed": false,
+      "returncode": 0,
+      "elapsed_seconds": 37.125,
+      "contract_passed": false,
+      "result_sha256": "9fa5af1f128523eff5588786354c357b3cd4501b6acebb502aeeb7ad2a399b79",
+      "known_guard_invocations": 1,
+      "backend_cancellation_verified": false
+    }
+  ],
+  "unattempted": [
+    "mg-n01",
+    "mg-r01"
+  ],
+  "main_workflow_calls": 0,
+  "maximum_nemo_invocation_starts": 1,
+  "internal_nemo_usage": "unavailable",
+  "monetary_cost": "unmeasured",
+  "elapsed_seconds": 37.17200000002049,
+  "retries": 0,
+  "warmups": 0,
+  "owner_acceptance": "not assessed",
+  "production_qualification": false
+}

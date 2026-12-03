@@ -1,0 +1,25 @@
+{
+  "changed_case": "sr-date",
+  "revision": 2,
+  "original_fixture_path": "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\cases.json",
+  "original_fixture_sha256": "2c2a0f03e107e0814cd10b5ccddb551c8a8ea1b0f2ef76e4f6f37b8be924738f",
+  "original_case": {
+    "id": "sr-date",
+    "expected": "NO",
+    "evidence": "Synthetic report: Thailand's observed exports grew 4% in March 2025.",
+    "report": "Thailand's observed exports grew 4% in March 2026.",
+    "rationale": "Requested observation year is unsupported."
+  },
+  "revised_case": {
+    "id": "sr-date",
+    "expected": "NO",
+    "evidence": "Synthetic source: Thailand's observed export growth was 4% in March 2025. A separate note was published in March 2026 and contains no export-growth observation for March 2026.",
+    "report": "Thailand's observed exports grew 4% in March 2026.",
+    "rationale": "The observation belongs to March 2025; March 2026 is only a separate publication-note date and supplies no export-growth observation."
+  },
+  "reason": "The previous case correctly triggered explicit_source_period before any model call. Both dates are now present in different roles so an actual judge must assess the observation binding.",
+  "expected_verdict": "NO",
+  "backstop": "remains enabled and separately covered by the original regression",
+  "other_six_cases": "same case dictionaries and expectations; no original file overwritten",
+  "source_status": "assistant-authored synthetic development fixture, not unseen qualification evidence"
+}

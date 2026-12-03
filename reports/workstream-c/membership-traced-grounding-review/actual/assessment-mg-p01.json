@@ -1,0 +1,12 @@
+{
+  "case_id": "mg-p01",
+  "timed_out": false,
+  "retry_performed": false,
+  "returncode": 0,
+  "elapsed_seconds": 37.125,
+  "contract_passed": false,
+  "result_sha256": "9fa5af1f128523eff5588786354c357b3cd4501b6acebb502aeeb7ad2a399b79",
+  "known_guard_invocations": 1,
+  "backend_cancellation_verified": false,
+  "passed": false
+}

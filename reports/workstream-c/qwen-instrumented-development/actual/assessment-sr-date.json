@@ -1,0 +1,8 @@
+{
+  "case_id": "sr-date",
+  "passed": false,
+  "timed_out": false,
+  "launch_overhead_seconds": 0.030999999959021807,
+  "returncode": 1,
+  "elapsed_seconds": 14.405999999959022
+}

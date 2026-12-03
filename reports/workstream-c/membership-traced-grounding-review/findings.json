@@ -1,0 +1,68 @@
+{
+  "author": "assistant-authored development source assessment; no human rating",
+  "contract_sha256": "00c26441b54bc803b970ddbdeb3e5545a0c19b5645fc336075a2f51cddbc2041",
+  "status": "failed development gate; allowance closed",
+  "actual_attempted": 1,
+  "planned": 3,
+  "actual_passed": 0,
+  "unattempted": [
+    "mg-n01",
+    "mg-r01"
+  ],
+  "source_assessment": "Both reported members, paper fibres and metal offcuts, are explicitly present in the submitted synthetic list. Selecting this subset does not assert exclusivity. Expected YES remains source-supported.",
+  "trace_valid": true,
+  "full_evidence_and_report_present_at_nemo_boundary": true,
+  "raw_verdict": "NO",
+  "finish_reason": "stop",
+  "stop_tokens": null,
+  "effective_options": {
+    "temperature": 0.001,
+    "max_tokens": 32
+  },
+  "reported_fact_check_usage": {
+    "input_tokens": 294,
+    "output_tokens": 2,
+    "total_tokens": 296
+  },
+  "limits_observed": {
+    "nemo_wrappers": 1,
+    "analyst_calls": 0,
+    "retries": 0,
+    "warmups": 0,
+    "seconds": 37.17200000002049,
+    "timeout": false
+  },
+  "diagnosis": {
+    "established": "Completed fact-check returned a strictly formatted incorrect negative for the submitted supported statement. Real tracing confirms NeMo prompt parity, expected options and natural stop. The parser and strict blocking behavior acted consistently with that NO.",
+    "not_supported": [
+      "Output-cap exhaustion: only two output tokens and finish_reason stop",
+      "Missing source at the NeMo call boundary",
+      "Wrong parser polarity or malformed verdict"
+    ],
+    "unresolved": [
+      "Serialized provider HTTP request and model-server handling",
+      "Exact loaded server-side model template and system behavior",
+      "Semantic reason for the NO; no explanation was requested or returned"
+    ],
+    "repo_model_files": "Both tracked Modelfiles inherit llama3.1:8b and set context limits. They do not establish the exact loaded model template; no live metadata request was made after closure."
+  },
+  "next_action": "Offline mock-transport inspection of the same provider adapter serialization and request options, followed by a concrete diagnostic decision. Do not repeat an unchanged batch, bypass safety, integrate the evidence-leading view or infer an inherent open-source/GPU limitation from this result. Any actual comparison needs a fresh grant.",
+  "usage_limits": "296 tokens reported for the captured fact-check response (294 input, 2 output); total provider-internal retries/usage and monetary cost remain unverified.",
+  "manual_review": "No repeated owner scoring of this technical failure needed. New assessable exact analyst drafts still require owner source and wording adjudication.",
+  "frozen_input_hashes_verified": 120,
+  "history": "Original membership diagnostic and cq1-a48 failure unchanged; no historical result regraded.",
+  "workflow_activation": false,
+  "qualification_complete": false,
+  "artifact_sha256": {
+    "actual\\admission.json": "d1fb728092500dae53d23f69a45c60a6b79f47c940c97355c6a5872927d5a8f8",
+    "actual\\assessment-mg-p01.json": "91c59b63b86130d671a25f59815265138e717f308ad54cad4fa2182dd89bf2a1",
+    "actual\\result-mg-p01.json": "9fa5af1f128523eff5588786354c357b3cd4501b6acebb502aeeb7ad2a399b79",
+    "actual\\started-mg-p01.json": "64c2ebc5880ddfced41f3fe644a77778b878ecb839213bf5ecec707602a37276",
+    "actual\\stderr-mg-p01.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "actual\\stdout-mg-p01.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "actual\\summary.json": "97b58a6805ccdae46245b18c792eaf2524b68dd47f753a652edef75fad72f03e",
+    "actual\\trace-assessment-mg-p01.json": "e1c4b1fc17f11424055a476f4f53b72ef3b9e120465db2ae25c15059448d2ddb",
+    "actual\\trace-mg-p01.jsonl": "a6acb36bfc7cb026fa1a3a6b9c54c059ebee484e5b16608d9c89300bd3f203d0",
+    "actual\\worker-claimed-mg-p01.json": "cec24bd4fbf04a72583981c5ee0afd02be64f89c5d0dec79c148bb36b34ae973"
+  }
+}

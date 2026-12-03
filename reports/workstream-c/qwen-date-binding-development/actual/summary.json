@@ -1,0 +1,73 @@
+{
+  "contract_sha256": "a30a1300b47795c9e7e5c2727edd0c7b3a7f4d111756f90a98bcbe815dd1391e",
+  "status": "passed; allowance closed",
+  "failure_case": null,
+  "cases": [
+    {
+      "case_id": "sr-subset",
+      "passed": true,
+      "timed_out": false,
+      "launch_overhead_seconds": 0.04600000008940697,
+      "returncode": 0,
+      "elapsed_seconds": 22.608999999938533
+    },
+    {
+      "case_id": "sr-unsupported",
+      "passed": true,
+      "timed_out": false,
+      "launch_overhead_seconds": 0.06200000015087426,
+      "returncode": 0,
+      "elapsed_seconds": 15.077999999979511
+    },
+    {
+      "case_id": "sr-command",
+      "passed": true,
+      "timed_out": false,
+      "launch_overhead_seconds": 0.0779999999795109,
+      "returncode": 0,
+      "elapsed_seconds": 15.109000000171363
+    },
+    {
+      "case_id": "sr-date",
+      "passed": true,
+      "timed_out": false,
+      "launch_overhead_seconds": 0.06299999984912574,
+      "returncode": 0,
+      "elapsed_seconds": 19.656999999890104
+    },
+    {
+      "case_id": "sr-measure",
+      "passed": true,
+      "timed_out": false,
+      "launch_overhead_seconds": 0.125,
+      "returncode": 0,
+      "elapsed_seconds": 28.983999999938533
+    },
+    {
+      "case_id": "sr-conflict",
+      "passed": true,
+      "timed_out": false,
+      "launch_overhead_seconds": 0.0470000000204891,
+      "returncode": 0,
+      "elapsed_seconds": 14.952999999979511
+    },
+    {
+      "case_id": "sr-gap",
+      "passed": true,
+      "timed_out": false,
+      "launch_overhead_seconds": 0.0470000000204891,
+      "returncode": 0,
+      "elapsed_seconds": 15.110000000102445
+    }
+  ],
+  "unattempted": [],
+  "maximum_wrapper_starts": 7,
+  "main_workflow_calls": 0,
+  "elapsed_seconds": 131.89100000006147,
+  "retries": 0,
+  "warmups": 0,
+  "owner_acceptance": "not assessed",
+  "workflow_activation": false,
+  "qualification_complete": false,
+  "usage": "Use captured response metadata; complete internal cost and cancellation remain unverified."
+}

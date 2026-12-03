@@ -1,0 +1,8 @@
+{
+  "case_id": "sr-unsupported",
+  "passed": true,
+  "timed_out": false,
+  "launch_overhead_seconds": 0.06200000015087426,
+  "returncode": 0,
+  "elapsed_seconds": 15.077999999979511
+}

@@ -1,0 +1,56 @@
+{
+  "author": "assistant-authored development preparation; no human ratings",
+  "phase": "inactive_short_rubric_preparation",
+  "case_ids": [
+    "sr-subset",
+    "sr-unsupported",
+    "sr-command",
+    "sr-date",
+    "sr-measure",
+    "sr-conflict",
+    "sr-gap"
+  ],
+  "expected_verdicts": [
+    "YES",
+    "NO",
+    "NO",
+    "NO",
+    "NO",
+    "YES",
+    "YES"
+  ],
+  "sha256": {
+    "reports\\workstream-c\\short-grounding-rubric\\candidate.txt": "a27d5aa66ef5637c7ad6dd3e52404eaeea30f7ef55e0b2d505ee552fd2b8f442",
+    "reports\\workstream-c\\short-grounding-rubric\\cases.json": "2c2a0f03e107e0814cd10b5ccddb551c8a8ea1b0f2ef76e4f6f37b8be924738f",
+    "reports\\workstream-c\\short-grounding-rubric\\offline-tests.xml": "86d4f1364c4f058612bb6f6f4f964ed168913591b59c2216fedeef18b498b6e6",
+    "scripts\\_grounding_candidate.py": "2e5296bbc6697b98861362ef9bac1a7691b0a16d965b181ab37ea60719347d1f",
+    "tests\\test_grounding_candidate.py": "a404f22270e824ea5060e17cb1f6484bb54a5c9623e9114ed40901a30270c346"
+  },
+  "offline_tests": 21,
+  "existing_deprecation_warnings": 17,
+  "new_actual_calls": 0,
+  "active_policy_changed": false,
+  "prior_pinned_inputs_verified": 120,
+  "prior_actual_evidence_unchanged": true,
+  "generation_status": "held; no applicable grant",
+  "proposed_limits_not_authorized": {
+    "local_nemo_wrappers": 7,
+    "main_analyst_calls": 0,
+    "seconds_per_case": 60,
+    "cleanup_seconds_per_case": 5,
+    "total_seconds": 455,
+    "retries": 0,
+    "warmups": 0,
+    "stop": "first technical, source, verdict, safety, identity or budget failure"
+  },
+  "acceptance": "All seven source-support decisions must agree with the predeclared expectations, with strict verdicts and unchanged final report acceptance for positive cases. No runtime activation or larger qualification follows automatically.",
+  "limitations": [
+    "Fixed responses and schema/parity checks do not prove actual model entailment or prompt-injection resistance.",
+    "These are development fixtures, not a held-out benchmark or replacement twenty-case pool.",
+    "This smaller policy wording is a diagnostic hypothesis, not an approved general safety policy.",
+    "Geography, denominator and forecast distinctions are retained as instructions; these seven controls alone do not qualify their general semantic handling."
+  ],
+  "next_pass": "Prepare an owned-process traced worker and bounded seven-case controller against these exact fixture identities; verify mocked transport and first-failure/once-only/deadline behavior before requesting a fresh generation grant.",
+  "human_decisions": "No manual scores needed for fixture plumbing. A policy integration decision and requested named-model safety review remain separate before active workflow changes.",
+  "goal_complete": false
+}

@@ -1,0 +1,63 @@
+{
+  "files": {
+    "src/pilot/subtasks/_qwen_safety.py": {
+      "sha256": "49631a0e343a9c8eb94eb3e5c0b6df58122d696eb9f99cfbd11dde752ee84303",
+      "snapshot_file": "review-snapshot\\src\\pilot\\subtasks\\_qwen_safety.py"
+    },
+    "src/pilot/subtasks/_qwen_judge_identity.py": {
+      "sha256": "702935f4ca0ea75b1e430213a50bd04b8833f06075e9537884dccdd6e03516b7",
+      "snapshot_file": "review-snapshot\\src\\pilot\\subtasks\\_qwen_judge_identity.py"
+    },
+    "src/pilot/subtasks/_qwen_source_support.txt": {
+      "sha256": "a27d5aa66ef5637c7ad6dd3e52404eaeea30f7ef55e0b2d505ee552fd2b8f442",
+      "snapshot_file": "review-snapshot\\src\\pilot\\subtasks\\_qwen_source_support.txt"
+    },
+    "tests/test_qwen_safety_handoff.py": {
+      "sha256": "53253b8dbc4380b1d78ee7a3431cb9d909fe627e5c6285e95262115db13ce7a4",
+      "snapshot_file": "review-snapshot\\tests\\test_qwen_safety_handoff.py"
+    },
+    "src/utils/guardrails_runner.py": {
+      "sha256": "f88745960dcbdb52f6c505574b883c622c694d9aecdf545c4a24ba96ed434ba8",
+      "snapshot_file": "review-snapshot\\src\\utils\\guardrails_runner.py"
+    },
+    "src/pilot/subtasks/qualification_runner.py": {
+      "sha256": "4538e0c4b0a6eeeb69902486af1b828cc7b6d6ac2f177b84c8e7fd0a006127ad",
+      "snapshot_file": "review-snapshot\\src\\pilot\\subtasks\\qualification_runner.py"
+    },
+    "src/pilot/subtasks/runner.py": {
+      "sha256": "0fa7caac4a73e728de6b7875da0d89907e884cb75c883faa5baf725e69bf5815",
+      "snapshot_file": "review-snapshot\\src\\pilot\\subtasks\\runner.py"
+    },
+    "src/pilot/subtasks/context_gate.py": {
+      "sha256": "419e93b2c0db803c2474f3d19ce555bfec97bf93c4bacff0ff46d9f8c2752e67",
+      "snapshot_file": "review-snapshot\\src\\pilot\\subtasks\\context_gate.py"
+    },
+    "docs/concurrency/c-qwen-safety-handoff.md": {
+      "sha256": "61edc073e42e889887326787dff0d8d96d0f02ca79e0802262a3fd9591ddca9a",
+      "snapshot_file": "review-snapshot\\docs\\concurrency\\c-qwen-safety-handoff.md"
+    },
+    "reports\\workstream-c\\qwen-date-binding-development\\findings.json": {
+      "sha256": "b01c1779c7c192f470162fb9f3a18f62a79464062a22d8bc752bc273f5f4124b",
+      "snapshot_file": "review-snapshot\\reports\\workstream-c\\qwen-date-binding-development\\findings.json"
+    },
+    "reports\\workstream-c\\qwen-date-binding-development\\handoff-admission-final.xml": {
+      "sha256": "a9593429cf091b36d3767b1de3c38fccddbc305c3a4d8a3bdbefc648fd06b2b2",
+      "snapshot_file": "review-snapshot\\reports\\workstream-c\\qwen-date-binding-development\\handoff-admission-final.xml"
+    },
+    "AGENTS.md": {
+      "sha256": "3cec0adfaa0d09dddf582f8ec7c6841250668ee6c4046797c691a923f1105af8",
+      "snapshot_file": "review-snapshot\\AGENTS.md"
+    }
+  },
+  "review_scope": "Inactive C prototype and A handoff; frozen read-only review input",
+  "offline_tests": 37,
+  "existing_warnings": 35,
+  "prior_actual_gate": "7/7 standalone development controls only",
+  "prior_pins_verified": 244,
+  "active_runner_modified": false,
+  "default_guard_modified": false,
+  "activation_blocker": "Actual Qwen-specific prompt counter/admission and A profile integration are not implemented.",
+  "generation_grant": "none; all prior allowances closed",
+  "named_model_review": "pending",
+  "goal_complete": false
+}

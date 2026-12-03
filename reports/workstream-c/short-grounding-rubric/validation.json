@@ -1,0 +1,13 @@
+{
+  "targeted_offline_tests": 41,
+  "warnings": 22,
+  "frozen_input_count": 132,
+  "copied_inputs_verified": true,
+  "old_grant_rejected_before_execution": true,
+  "new_actual_calls": 0,
+  "active_policy_changed": false,
+  "prior_actual_hashes_unchanged": true,
+  "broad_suite": "not repeated for isolated diagnostic scripts",
+  "named_model_integration_review": "pending before active workflow change",
+  "goal_complete": false
+}

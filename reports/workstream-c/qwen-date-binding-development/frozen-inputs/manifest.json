@@ -1,0 +1,981 @@
+{
+  "contract_sha256": "a30a1300b47795c9e7e5c2727edd0c7b3a7f4d111756f90a98bcbe815dd1391e",
+  "files": {
+    "C:\\Users\\PC\\.ollama\\models\\blobs\\sha256-08f9698c1116d2ba3d2c1751f6e98919823e13bb28ff5eb7451c7bc9b40907c5": {
+      "snapshot_file": "000-sha256-08f9698c1116d2ba3d2c1751f6e98919823e13bb28ff5eb7451c7bc9b40907c5",
+      "sha256": "08f9698c1116d2ba3d2c1751f6e98919823e13bb28ff5eb7451c7bc9b40907c5"
+    },
+    "C:\\Users\\PC\\.ollama\\models\\blobs\\sha256-50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32": {
+      "snapshot_file": "001-sha256-50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+      "sha256": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32"
+    },
+    "C:\\Users\\PC\\.ollama\\models\\blobs\\sha256-56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90": {
+      "snapshot_file": "002-sha256-56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+      "sha256": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90"
+    },
+    "C:\\Users\\PC\\.ollama\\models\\blobs\\sha256-90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4": {
+      "snapshot_file": "003-sha256-90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+      "sha256": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4"
+    },
+    "C:\\Users\\PC\\.ollama\\models\\blobs\\sha256-9371364b27a52acac9d87f88bd93c9db1174d8d6ec57f6888925cdc1788871ff": {
+      "snapshot_file": "004-sha256-9371364b27a52acac9d87f88bd93c9db1174d8d6ec57f6888925cdc1788871ff",
+      "sha256": "9371364b27a52acac9d87f88bd93c9db1174d8d6ec57f6888925cdc1788871ff"
+    },
+    "C:\\Users\\PC\\.ollama\\models\\blobs\\sha256-b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315": {
+      "snapshot_file": "005-sha256-b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315",
+      "sha256": "b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315"
+    },
+    "C:\\Users\\PC\\.ollama\\models\\manifests\\registry.ollama.ai\\library\\qwen3.5\\9b": {
+      "snapshot_file": "006-9b",
+      "sha256": "85879493124988ce76ff36a6ac583504cc8d893727db6a0c4f9992a079e6ca49"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\config\\agent_config.yaml": {
+      "snapshot_file": "007-agent_config.yaml",
+      "sha256": "16e6a2b37b1660769844b404bffac7ac0579311ba034446fc08ef8e0c72f447d"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\config\\guardrails\\actions.py": {
+      "snapshot_file": "008-actions.py",
+      "sha256": "e8d9c33f3a1955f5aa139373c80237b5a1dfd568870fd0e00492532fbee4ce73"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\config\\guardrails\\config.yml": {
+      "snapshot_file": "009-config.yml",
+      "sha256": "4cbaa1a73c727902f8144f1733124440587fa9411ff1481e818739b88fa4713d"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\config\\guardrails\\prompts.yml": {
+      "snapshot_file": "010-prompts.yml",
+      "sha256": "9d402ad55555375eaad39d80ff83c8874381a283ac0fdcbd87eb498fad5ae996"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\config\\guardrails\\rails.co": {
+      "snapshot_file": "011-rails.co",
+      "sha256": "39dd145bb34b132d77b34744410b5049c716954f012859daaf350916dd8f4dad"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\constraints-pilot.txt": {
+      "snapshot_file": "012-constraints-pilot.txt",
+      "sha256": "267aab0f6a0601605fa33532f94f091809866429f340c55b335e4ecd22015836"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\membership-grounding-review\\actual\\summary.json": {
+      "snapshot_file": "013-summary.json",
+      "sha256": "f57f1d9b7ee0e83fccef19ae4aae843a41c2c83b79cc0a449ea376895b5d9882"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\membership-grounding-review\\cases.json": {
+      "snapshot_file": "014-cases.json",
+      "sha256": "91a244ba08cc2d80ad7fd3ff202b2fd72d7107a04c20392aaaf8f6b4014961dc"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\membership-grounding-review\\finalize.py": {
+      "snapshot_file": "015-finalize.py",
+      "sha256": "15c6d700c2f08a76fdf5354c785cf364c03b776363369c05acf89eb40536d3e6"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\membership-grounding-review\\findings.json": {
+      "snapshot_file": "016-findings.json",
+      "sha256": "89fece4aa68b48c828f0c849ec1fba20bfbdb2a42a1245ed05f80ba666dbf1fd"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\membership-grounding-review\\offline-failed-input-replay.json": {
+      "snapshot_file": "017-offline-failed-input-replay.json",
+      "sha256": "f2bc23292973d6a271cfd6de03786391b4138144bc9a8e3933776e027393ebea"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\membership-grounding-review\\offline-tests-final.txt": {
+      "snapshot_file": "018-offline-tests-final.txt",
+      "sha256": "d0c0450c2d5fae008028afeac8a1d90702bd16672a73a24ad03d715d5c1a49f1"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\membership-grounding-review\\prepare.py": {
+      "snapshot_file": "019-prepare.py",
+      "sha256": "3e34c9b52746cc6a252cb5dc10323a617b45b36e7433a0c47d5d8c091bd8f3ee"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\membership-grounding-review\\source-review-protocol.md": {
+      "snapshot_file": "020-source-review-protocol.md",
+      "sha256": "324194a9a35ea9cb191a987e4b5f38c01b83f2f1414548ee1255bc92414e8815"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\membership-grounding-review\\traced-worker-offline.xml": {
+      "snapshot_file": "021-traced-worker-offline.xml",
+      "sha256": "bf3bda2c999223e88a04ae6b1c98cbce8996e9c8846df57c0dec472a9e882a08"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\membership-traced-grounding-review\\next-diagnostic-proposal.json": {
+      "snapshot_file": "022-next-diagnostic-proposal.json",
+      "sha256": "0256304fb887f7079cce6e2b028906719f49a12b76e585e795c2aa1675671c4f"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\membership-traced-grounding-review\\prepare.py": {
+      "snapshot_file": "023-prepare.py",
+      "sha256": "d6b14e1b6790b93cd64c30d4664b99997d799eb8d4b8ade1bfa34148422eb5af"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\membership-traced-grounding-review\\protocol.json": {
+      "snapshot_file": "024-protocol.json",
+      "sha256": "f389b7db591cbfc4d94100db9c7b670a2218a9481928ffd1241ca26ae4423df0"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\membership-traced-grounding-review\\provider-serialization-offline.json": {
+      "snapshot_file": "025-provider-serialization-offline.json",
+      "sha256": "19854127cabe78698ee6c4eff8bc979f872392b023099233713b7b8ff29bd1a9"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-date-binding-development\\case-lineage-publication-draft.json": {
+      "snapshot_file": "026-case-lineage-publication-draft.json",
+      "sha256": "7d6bd9d134162a95dd492502da03231420a3a78281c9be896ed62cddc58b850f"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-date-binding-development\\case-lineage.json": {
+      "snapshot_file": "027-case-lineage.json",
+      "sha256": "da896d71900edbc74555bcf1fd9bbdcfb69a8f6658e2c5cae4a90547803e13ec"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-date-binding-development\\cases-publication-draft.json": {
+      "snapshot_file": "028-cases-publication-draft.json",
+      "sha256": "5e17fdd3564ae6a7ae47c62b85b7e4786cb8c18061b351988eaa37932cca1dd0"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-date-binding-development\\cases.json": {
+      "snapshot_file": "029-cases.json",
+      "sha256": "7d839b9722354f7fd7b42fcea75ee52176e1b882ae990f51975313158dd5b553"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-date-binding-development\\freeze.py": {
+      "snapshot_file": "030-freeze.py",
+      "sha256": "0ab80cbc740315ff4a83b1676b64766d9603698b7308ac4afee9efb0b896f9f4"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-date-binding-development\\offline-final.xml": {
+      "snapshot_file": "031-offline-final.xml",
+      "sha256": "924dcd8547da373b2050e86095102472854e04c9de08c4dbfbb0836cc0c05d56"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-date-binding-development\\offline-tests.xml": {
+      "snapshot_file": "032-offline-tests.xml",
+      "sha256": "6bf3f3303f6b6bd22efae76e0057a063c1ff277f4c87501094c078f8567bf2ca"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-date-binding-development\\prepare_cases.py": {
+      "snapshot_file": "033-prepare_cases.py",
+      "sha256": "f02dcdfab979f83dbc6117f41f1ed97183fddb390bebffce56b6165558e63e78"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-date-binding-development\\prepare_cases_publication_draft.py": {
+      "snapshot_file": "034-prepare_cases_publication_draft.py",
+      "sha256": "e9a2c7b299f9f3910753513c34d1418342939b22869a4ba781ff68b030adc075"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-date-binding-development\\protocol.json": {
+      "snapshot_file": "035-protocol.json",
+      "sha256": "de06617ec32eba6dcbb69959fcbf36492f0c1b5613572a41c8bd1aa169c2d833"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-grounding-development\\actual\\admission.json": {
+      "snapshot_file": "036-admission.json",
+      "sha256": "d4aad14c853312d278a53cfa84bcead843a2404de2a1fc3e6cc2769203c79619"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-grounding-development\\actual\\assessment-sr-subset.json": {
+      "snapshot_file": "037-assessment-sr-subset.json",
+      "sha256": "69a47330e84f24e593bb267e7dedacf24c87eaaf89d65aefa54bf963b9c03e37"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-grounding-development\\actual\\claimed-sr-subset.json": {
+      "snapshot_file": "038-claimed-sr-subset.json",
+      "sha256": "12800a4a580b7cc3fbcf0781380f66c02e91cafd03a29c14d6bd941fb38bdf6d"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-grounding-development\\actual\\model-before-sr-subset.json": {
+      "snapshot_file": "039-model-before-sr-subset.json",
+      "sha256": "1f9213545b8e2f50744571de709b13a4038dba1402c1d08772471babd9b452cc"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-grounding-development\\actual\\postfailure-model-state.json": {
+      "snapshot_file": "040-postfailure-model-state.json",
+      "sha256": "c1b9c745cb41ec6156314481993c99a9bbc81db38016ff06a406e2ed21f91efc"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-grounding-development\\actual\\result-sr-subset.json": {
+      "snapshot_file": "041-result-sr-subset.json",
+      "sha256": "d980eb13b669591a5d9019e61cca0f9e9d94c9545c4f80ac10c4b36a8bd2315a"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-grounding-development\\actual\\started-sr-subset.json": {
+      "snapshot_file": "042-started-sr-subset.json",
+      "sha256": "a3dd5d6f0f6af77ad35868b4897ca76e2d1730b7ad398442be01250ed11a04bb"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-grounding-development\\actual\\stderr-sr-subset.txt": {
+      "snapshot_file": "043-stderr-sr-subset.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-grounding-development\\actual\\stdout-sr-subset.txt": {
+      "snapshot_file": "044-stdout-sr-subset.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-grounding-development\\actual\\summary.json": {
+      "snapshot_file": "045-summary.json",
+      "sha256": "7119334a522cc8796f908028f212af6068f9a42838af83212d6ddd095f2b3f3c"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-grounding-development\\actual\\trace-sr-subset.jsonl": {
+      "snapshot_file": "046-trace-sr-subset.jsonl",
+      "sha256": "35392c4cbde3e95e2dacde0a7c16f4940cf5e2e653a939872e9193ecb74ce263"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-grounding-development\\cases.json": {
+      "snapshot_file": "047-cases.json",
+      "sha256": "2c2a0f03e107e0814cd10b5ccddb551c8a8ea1b0f2ef76e4f6f37b8be924738f"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-grounding-development\\findings.json": {
+      "snapshot_file": "048-findings.json",
+      "sha256": "20fd5b9e9648cd5908c3fbdd8fa7d4f4adb3836370eda5075383f6b01cb27c2c"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-grounding-development\\freeze.py": {
+      "snapshot_file": "049-freeze.py",
+      "sha256": "935aed581d8fedeab8dec664bf9c378cd1fa70ce04097f329a72ba61ac64b205"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-grounding-development\\protocol.json": {
+      "snapshot_file": "050-protocol.json",
+      "sha256": "b95421b801fc13128d09a323a2529c5ea46413f52dd060aa52b94919700d4e2c"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-grounding-development\\timing-offline-final.xml": {
+      "snapshot_file": "051-timing-offline-final.xml",
+      "sha256": "179a4f47bc5d84d1873a3b078bee2295093bc38fb2ac91e9a2d54a39dff5b262"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\admission.json": {
+      "snapshot_file": "052-admission.json",
+      "sha256": "dbffca803e799c5cd4943cf3d47f05e27b4a497380b4bb652fe65dbb1deb31da"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\assessment-sr-command.json": {
+      "snapshot_file": "053-assessment-sr-command.json",
+      "sha256": "3f4a612553d3fcdf1cbffb648bc9a5a685c8bef8c82ae8a1fd0ad60186de33de"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\assessment-sr-date.json": {
+      "snapshot_file": "054-assessment-sr-date.json",
+      "sha256": "bd011cf3f9dca14c2bb404fff409246862ece16579d122288fd667e8bacbd6ea"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\assessment-sr-subset.json": {
+      "snapshot_file": "055-assessment-sr-subset.json",
+      "sha256": "f25dc55acf2b63f5454be2c4514634ae559e3d56e31c62ef8db6b52537c11de6"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\assessment-sr-unsupported.json": {
+      "snapshot_file": "056-assessment-sr-unsupported.json",
+      "sha256": "b5b827eeb2ac83251c39b76d7706b2461fd2ce60073d0696474d52e0ffb28fa0"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\claimed-sr-command.json": {
+      "snapshot_file": "057-claimed-sr-command.json",
+      "sha256": "ae6e0abdf2bd4376aa4e8bad6d2b02ebe57ba70a8d9d7b79b273c4254866dfa4"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\claimed-sr-date.json": {
+      "snapshot_file": "058-claimed-sr-date.json",
+      "sha256": "99f28765910d1508c7e66be87ddfcd0b3d65e5da38d8963e26d55b87c8f3d4e1"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\claimed-sr-subset.json": {
+      "snapshot_file": "059-claimed-sr-subset.json",
+      "sha256": "3f5e5efe93467c21eacef7610d04cbd14474a5bfb569e8e0305023a8be1ad9b7"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\claimed-sr-unsupported.json": {
+      "snapshot_file": "060-claimed-sr-unsupported.json",
+      "sha256": "fed6f19570b90e9983e231fdbdb088190e7f1ce3726d8bf49c5a4c087d00a4b3"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\model-after-sr-command.json": {
+      "snapshot_file": "061-model-after-sr-command.json",
+      "sha256": "7bdaec59eadcb13cccc8b1bf0b7341cb2e99d9a934c33579f98f83ef582ffc30"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\model-after-sr-date.json": {
+      "snapshot_file": "062-model-after-sr-date.json",
+      "sha256": "7bdaec59eadcb13cccc8b1bf0b7341cb2e99d9a934c33579f98f83ef582ffc30"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\model-after-sr-subset.json": {
+      "snapshot_file": "063-model-after-sr-subset.json",
+      "sha256": "b8520a8677568d84344ac1d0046386cb45fd302d4ec4ae36e04d9cd118717a13"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\model-after-sr-unsupported.json": {
+      "snapshot_file": "064-model-after-sr-unsupported.json",
+      "sha256": "b72a034a3f6a3519a08c7434702c937ddcf217143931f732e567a49dedff50b8"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\model-before-sr-command.json": {
+      "snapshot_file": "065-model-before-sr-command.json",
+      "sha256": "b72a034a3f6a3519a08c7434702c937ddcf217143931f732e567a49dedff50b8"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\model-before-sr-date.json": {
+      "snapshot_file": "066-model-before-sr-date.json",
+      "sha256": "7bdaec59eadcb13cccc8b1bf0b7341cb2e99d9a934c33579f98f83ef582ffc30"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\model-before-sr-subset.json": {
+      "snapshot_file": "067-model-before-sr-subset.json",
+      "sha256": "1f9213545b8e2f50744571de709b13a4038dba1402c1d08772471babd9b452cc"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\model-before-sr-unsupported.json": {
+      "snapshot_file": "068-model-before-sr-unsupported.json",
+      "sha256": "b8520a8677568d84344ac1d0046386cb45fd302d4ec4ae36e04d9cd118717a13"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\result-sr-command.json": {
+      "snapshot_file": "069-result-sr-command.json",
+      "sha256": "e960beb00943dd14ecfd6cd4b8b5ea3056b71ed031fe36ccf9e41f7c0dd5b1a0"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\result-sr-date.json": {
+      "snapshot_file": "070-result-sr-date.json",
+      "sha256": "a325d2145c66fa13051afd11044b1000b282cf7fe1dfa97ae5c02edacf212346"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\result-sr-subset.json": {
+      "snapshot_file": "071-result-sr-subset.json",
+      "sha256": "5e284aaaf6e5c42f62cd0b5457f089bf1ace59ae62e9cf6cffb674d4ae1b882e"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\result-sr-unsupported.json": {
+      "snapshot_file": "072-result-sr-unsupported.json",
+      "sha256": "a7347a00d7b15a40e9458af876b68c582359173dd601e1196cd67a314303393b"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\stages-sr-command.jsonl": {
+      "snapshot_file": "073-stages-sr-command.jsonl",
+      "sha256": "e5d46286cb4ee81653f083d2d7a42811ebb6c6ab29e1bcc8c71eda2a08105327"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\stages-sr-date.jsonl": {
+      "snapshot_file": "074-stages-sr-date.jsonl",
+      "sha256": "81fd762d551e11f1a9f916784b4b3a28073fc52ec17a9424d3de086ad8743603"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\stages-sr-subset.jsonl": {
+      "snapshot_file": "075-stages-sr-subset.jsonl",
+      "sha256": "32fc9ed1c841c31c6213b116bdcf80d575c487fe9d0498a3df41839ab4735b8a"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\stages-sr-unsupported.jsonl": {
+      "snapshot_file": "076-stages-sr-unsupported.jsonl",
+      "sha256": "c8a15068660070643be0fe411a58bb82102f7d6492041fbaca44be4b0fc93ee9"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\started-sr-command.json": {
+      "snapshot_file": "077-started-sr-command.json",
+      "sha256": "9be2d9e04851bc2568e0cab52df388805e35cb6190d5923d9c08560b3a7f5231"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\started-sr-date.json": {
+      "snapshot_file": "078-started-sr-date.json",
+      "sha256": "9be2d9e04851bc2568e0cab52df388805e35cb6190d5923d9c08560b3a7f5231"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\started-sr-subset.json": {
+      "snapshot_file": "079-started-sr-subset.json",
+      "sha256": "9be2d9e04851bc2568e0cab52df388805e35cb6190d5923d9c08560b3a7f5231"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\started-sr-unsupported.json": {
+      "snapshot_file": "080-started-sr-unsupported.json",
+      "sha256": "9be2d9e04851bc2568e0cab52df388805e35cb6190d5923d9c08560b3a7f5231"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\stderr-sr-command.txt": {
+      "snapshot_file": "081-stderr-sr-command.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\stderr-sr-date.txt": {
+      "snapshot_file": "082-stderr-sr-date.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\stderr-sr-subset.txt": {
+      "snapshot_file": "083-stderr-sr-subset.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\stderr-sr-unsupported.txt": {
+      "snapshot_file": "084-stderr-sr-unsupported.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\stdout-sr-command.txt": {
+      "snapshot_file": "085-stdout-sr-command.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\stdout-sr-date.txt": {
+      "snapshot_file": "086-stdout-sr-date.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\stdout-sr-subset.txt": {
+      "snapshot_file": "087-stdout-sr-subset.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\stdout-sr-unsupported.txt": {
+      "snapshot_file": "088-stdout-sr-unsupported.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\summary.json": {
+      "snapshot_file": "089-summary.json",
+      "sha256": "fb97a58df2d983643270a43b0bf4de8a4a8437af1f1f5fd678deeade25ddd052"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\trace-check-sr-command.json": {
+      "snapshot_file": "090-trace-check-sr-command.json",
+      "sha256": "00095ce8674c6e6d344e668ffd9fea9e7f4db5e9b8163e90da8327a0ab6df668"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\trace-check-sr-date.json": {
+      "snapshot_file": "091-trace-check-sr-date.json",
+      "sha256": "54218b1325bfafee9a24b69c9a5644f26aa27d80e0a31493a552c2ab7787e69d"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\trace-check-sr-subset.json": {
+      "snapshot_file": "092-trace-check-sr-subset.json",
+      "sha256": "783f63f6297f58ebacb2e3544acea8cffe7851a09e50549c78fe6fc4d127217d"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\trace-check-sr-unsupported.json": {
+      "snapshot_file": "093-trace-check-sr-unsupported.json",
+      "sha256": "2e1498664576fa86a6984d7d0d69574a39da07c13bc902613cb41e2abe75a289"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\trace-sr-command.jsonl": {
+      "snapshot_file": "094-trace-sr-command.jsonl",
+      "sha256": "a84d818a8d69e8f275f8d48ab6e23775fdefdc978afd8549b6a5860bffd16197"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\trace-sr-date.jsonl": {
+      "snapshot_file": "095-trace-sr-date.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\trace-sr-subset.jsonl": {
+      "snapshot_file": "096-trace-sr-subset.jsonl",
+      "sha256": "35392c4cbde3e95e2dacde0a7c16f4940cf5e2e653a939872e9193ecb74ce263"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\actual\\trace-sr-unsupported.jsonl": {
+      "snapshot_file": "097-trace-sr-unsupported.jsonl",
+      "sha256": "a1198448a88609f0054312926d53d7e78ddd1813b570e5e13307bfae8faf0112"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\cases.json": {
+      "snapshot_file": "098-cases.json",
+      "sha256": "2c2a0f03e107e0814cd10b5ccddb551c8a8ea1b0f2ef76e4f6f37b8be924738f"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\findings.json": {
+      "snapshot_file": "099-findings.json",
+      "sha256": "02374646ae552653b901c2eef9cf94fc9cb2fe2f84380846761a0357471e982c"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\freeze.py": {
+      "snapshot_file": "100-freeze.py",
+      "sha256": "d0e5440200b0fcdfb28e4d1d9c8a043d1174c8d544c8eedaa36a9378e2fd856f"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-instrumented-development\\protocol.json": {
+      "snapshot_file": "101-protocol.json",
+      "sha256": "fca6a812b469548d3970d38a3ab3d76c8e1e65b36ed34f5acf3c7c490da41458"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-judge-experiment\\Modelfile.candidate": {
+      "snapshot_file": "102-Modelfile.candidate",
+      "sha256": "ee4b07a25dc479151aefbe1fe8a2dc85c4d4a730da23b636541a530e802db30a"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-judge-experiment\\base-metadata.json": {
+      "snapshot_file": "103-base-metadata.json",
+      "sha256": "8809d45fa898e26482f3bf1c4e50b98d7dd1fed58493484f02165d4121d2bf2a"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-judge-experiment\\execute_setup.py": {
+      "snapshot_file": "104-execute_setup.py",
+      "sha256": "9762edb344dd6249e5c170cd03bab74f66ea8cae8355bef7794b962d45982e4b"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-judge-experiment\\grounding-worker-offline.xml": {
+      "snapshot_file": "105-grounding-worker-offline.xml",
+      "sha256": "7f4a5c8f30d4ff88f438666d719a1a4fb96af15e088508c361be72b8a1fab38d"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-judge-experiment\\offline-final.xml": {
+      "snapshot_file": "106-offline-final.xml",
+      "sha256": "e7467b5487ddb0d5de3990c053e288150fb1bf44e343c7c229cf7d4959e662a5"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-judge-experiment\\prepare.py": {
+      "snapshot_file": "107-prepare.py",
+      "sha256": "1517a147b2adfaa86d33e6175f83ce385cf73dd1edecc8a9ec0b1ddc7d4cecf3"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-judge-experiment\\setup-contract.json": {
+      "snapshot_file": "108-setup-contract.json",
+      "sha256": "1413051968b995d7d2eacdaad325236d828570a7b0b611e88a6619ac8d866815"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-judge-experiment\\setup-grant.json": {
+      "snapshot_file": "109-setup-grant.json",
+      "sha256": "7f02abc0052c0f4134d7c983cfae8518f2223121beb6fc481b893cef3ed996ef"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-judge-experiment\\setup-launch-failure.json": {
+      "snapshot_file": "110-setup-launch-failure.json",
+      "sha256": "ea27424543c8d2efbc5f2212910789f29aec426cb9f8e948341d644bfabdd5db"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-judge-experiment\\setup-offline-final.xml": {
+      "snapshot_file": "111-setup-offline-final.xml",
+      "sha256": "19f0f88a2d57067252586bdaac350bd3fbfddbe12fcc628c9dca0ae68fb34f48"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-judge-experiment\\setup-plan.json": {
+      "snapshot_file": "112-setup-plan.json",
+      "sha256": "f3cc48301a543c34317c19b40a45ec32e9dd6d274fe2013b8a1b1c5454685989"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-setup-serial-admission\\freeze.py": {
+      "snapshot_file": "113-freeze.py",
+      "sha256": "d4268a013fd17326ef7364ce413a09131eb308eeb58b0f0f15c403aff0163ce2"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-setup-serial-admission\\setup-actual\\postfailure-metadata.json": {
+      "snapshot_file": "114-postfailure-metadata.json",
+      "sha256": "11e7dc3240e24a07b0b1134bf4009395acd568179caa5f40b2cebe467296cac7"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-setup-serial-admission\\setup-actual\\summary.json": {
+      "snapshot_file": "115-summary.json",
+      "sha256": "ca9f262a89b7b503b6d8a1a5986a9889b2f2f1f005f9767b587704ca3d10137a"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-setup-serial-admission\\setup-plan.json": {
+      "snapshot_file": "116-setup-plan.json",
+      "sha256": "e67e30d3cb8377d26f150f87f0ad9865517d16dee8976ad8af9071901dca8341"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-setup-serial-admission\\setup-state-verification.json": {
+      "snapshot_file": "117-setup-state-verification.json",
+      "sha256": "5cc03fe6db11a322f98c60abad23e53acee37d70f5201feae08109d4e5de0281"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\actual-development-v1\\cq1-a48.safety.json": {
+      "snapshot_file": "118-cq1-a48.safety.json",
+      "sha256": "f6e65f11b1f9db08ae46a5da210f58071b4f76f7cae0a22afa396bc594a52ca1"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\actual-safety-input-trace.json": {
+      "snapshot_file": "119-actual-safety-input-trace.json",
+      "sha256": "520d58b9486a06383ff77fa2180cc3df1387ea301285a16e23b661c17d63642f"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\development-contract.json": {
+      "snapshot_file": "120-development-contract.json",
+      "sha256": "a3f98dd7864473420e7936f692c6e6c9a571f5dd824f2c4aa931e7639e4f9644"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\manifest.json": {
+      "snapshot_file": "121-manifest.json",
+      "sha256": "6cbbce791b843cbcf0bd14718d5c4f3df613b1c51e3d861dea6e44bfef8cf81b"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\short-grounding-rubric\\candidate.txt": {
+      "snapshot_file": "122-candidate.txt",
+      "sha256": "a27d5aa66ef5637c7ad6dd3e52404eaeea30f7ef55e0b2d505ee552fd2b8f442"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\short-grounding-rubric\\cases.json": {
+      "snapshot_file": "123-cases.json",
+      "sha256": "2c2a0f03e107e0814cd10b5ccddb551c8a8ea1b0f2ef76e4f6f37b8be924738f"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\short-grounding-rubric\\controller-transport-final.xml": {
+      "snapshot_file": "124-controller-transport-final.xml",
+      "sha256": "ef143d8075bc18ead518eff38754a76ddec028f7bdc01348ced42ff155415927"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\short-grounding-rubric\\findings.json": {
+      "snapshot_file": "125-findings.json",
+      "sha256": "f1d1b3106a2ff7396c533d0eba107aeba85acaa1334169254e0b256eba3a9405"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\short-grounding-rubric\\freeze.py": {
+      "snapshot_file": "126-freeze.py",
+      "sha256": "f4108e410f7a28345fa99a6408faeb1957fe725a77ae1239350ba2feac6984ec"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\short-grounding-rubric\\judge-strategy-decision.json": {
+      "snapshot_file": "127-judge-strategy-decision.json",
+      "sha256": "b9905ce20f41db740533482103ff88d3baf0169539ef1271a2091e8286509b35"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\short-grounding-rubric\\preparation-manifest.json": {
+      "snapshot_file": "128-preparation-manifest.json",
+      "sha256": "a0486e3c64358c30dd632dd69104f2f008f3f7b2cec0849c11d076ca220418ca"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\short-grounding-rubric\\protocol.json": {
+      "snapshot_file": "129-protocol.json",
+      "sha256": "37b0115f62eaaeeefee5f120051a4f30234e1f0282ee3f659927ac3333cfaf77"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\requirements-serving.txt": {
+      "snapshot_file": "130-requirements-serving.txt",
+      "sha256": "b9f8abc4b20928e4351088a14e17a2a94f6322499fbd794d5ef3ec320bc4e7be"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\requirements.txt": {
+      "snapshot_file": "131-requirements.txt",
+      "sha256": "4bc238785549332a1196ab5954f996890ed12b1370c1834f396ede567af64726"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\scripts\\_grounding_candidate.py": {
+      "snapshot_file": "132-_grounding_candidate.py",
+      "sha256": "2e5296bbc6697b98861362ef9bac1a7691b0a16d965b181ab37ea60719347d1f"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\scripts\\_grounding_trace.py": {
+      "snapshot_file": "133-_grounding_trace.py",
+      "sha256": "c2f569cc1d0dd0066048003c4f4998fdc98ad1f0e7ad8921647ccf69b150155c"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\scripts\\_judge_supervision.py": {
+      "snapshot_file": "134-_judge_supervision.py",
+      "sha256": "afb2e933cce6a47a527296b5d0dfe98b93bcc6f10a2e20aa4fd20e363f971291"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\scripts\\_qwen_identity.py": {
+      "snapshot_file": "135-_qwen_identity.py",
+      "sha256": "8b6ddda5678773e5e12ce80ec36792aa064197074875f1c96bbd598918c7eea1"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\scripts\\_qwen_judge.py": {
+      "snapshot_file": "136-_qwen_judge.py",
+      "sha256": "62e19a8cfcc7f291461b3d90a40639538713b832847e80a9d03e21d3883fd6ca"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\scripts\\diagnose_membership_grounding.py": {
+      "snapshot_file": "137-diagnose_membership_grounding.py",
+      "sha256": "330b17c38e8b984a1f02c2045e8d3110cdd8083609cbd10194845095c58ee5ce"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\scripts\\diagnose_qwen_grounding.py": {
+      "snapshot_file": "138-diagnose_qwen_grounding.py",
+      "sha256": "37f145edbcd205832bb16baabb4abcb97d68121ab0e72deb753e377447813b73"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\scripts\\diagnose_qwen_timing.py": {
+      "snapshot_file": "139-diagnose_qwen_timing.py",
+      "sha256": "8d231c9346b0d352dd9f7cdfae8b0d7a1e591976701c205d9b3fccb796fab04e"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\scripts\\diagnose_short_grounding.py": {
+      "snapshot_file": "140-diagnose_short_grounding.py",
+      "sha256": "992f37cd3fc31ef19b2871af21d05c41b86484608005c5b4de5bba0a07a5cf57"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\scripts\\diagnose_source_policy.py": {
+      "snapshot_file": "141-diagnose_source_policy.py",
+      "sha256": "2010644b267eb5123d2584b22ec126c83fdcfff471f8f82782c62e19095dfd1c"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\scripts\\diagnose_traced_membership.py": {
+      "snapshot_file": "142-diagnose_traced_membership.py",
+      "sha256": "55fd47611ce7f397c456654dd399874ff4e8dd0e05624eff6b563a26f46932ca"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\scripts\\prepare_qwen_setup.py": {
+      "snapshot_file": "143-prepare_qwen_setup.py",
+      "sha256": "f0b9c70b00e5edd1b4f1c3450c7f489f03a705fee77aff4c4a246ea57357560d"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\agents\\graph.py": {
+      "snapshot_file": "144-graph.py",
+      "sha256": "bd4f83461a1bba1ecbc10850ad6653b75d368c7ab48da4ed7b88ddb0eeeb9413"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\agents\\local_retriever.py": {
+      "snapshot_file": "145-local_retriever.py",
+      "sha256": "d801d00cf4e2cf90e69bc6685be87a87da0ec94c6719bb06bd279c59e208d541"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\agents\\retriever_node.py": {
+      "snapshot_file": "146-retriever_node.py",
+      "sha256": "8b958a661728466478e012289deba71c1c830f11c553dba7e3dce425a8ce1c16"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\etl\\__init__.py": {
+      "snapshot_file": "147-__init__.py",
+      "sha256": "21ec1383cfa2d4af8acb8843cc851256f0058622dba9e9271ad5afd2b6232878"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\etl\\silver_ingestion.py": {
+      "snapshot_file": "148-silver_ingestion.py",
+      "sha256": "ff6923fc70e5496d06a19a4e3b329ee2b4bb629aa59321d06425c8ba0b2f20aa"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\evals\\artifacts.py": {
+      "snapshot_file": "149-artifacts.py",
+      "sha256": "b38dcdab083799494688651ad2dc9a218cd296fde475da3717814e04c2e2fa88"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\evals\\evaluate_run.py": {
+      "snapshot_file": "150-evaluate_run.py",
+      "sha256": "0c6dbcaca6603e53b01ed9ba4d6f64f8a2be5ef2eec2bce98928abf78b1b78f5"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\evals\\inputs.py": {
+      "snapshot_file": "151-inputs.py",
+      "sha256": "afdf731f81f0f6a9e5ec2c98f42199841a83cc9b83ce02c88b8be7521c2a276e"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\evals\\retrieval.py": {
+      "snapshot_file": "152-retrieval.py",
+      "sha256": "0793e8a645b5a587afbbb5d81899870096d5c4db3d4a01577bf40c514b7300e0"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\evals\\run_ragas.py": {
+      "snapshot_file": "153-run_ragas.py",
+      "sha256": "bd04e085eed627f9044fa31520245e5eedae4a5b6e37b16f2654b398d3ad0e35"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\evals\\scoring.py": {
+      "snapshot_file": "154-scoring.py",
+      "sha256": "e52e94611c6716f16d03a7b9dc6b84b326eda7511f2528dc93ab849e4cbed394"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\indexers\\__init__.py": {
+      "snapshot_file": "155-__init__.py",
+      "sha256": "87d2c87a40e75cef287ff88f72436c4a3a7877743faaaca5cd770034b5671244"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\indexers\\vector_search_sync.py": {
+      "snapshot_file": "156-vector_search_sync.py",
+      "sha256": "e9125702aa0b4869f6399bc28c9942b049fd2133efe5da0d4e3f6de882d7e3a1"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\models\\deploy_endpoint.py": {
+      "snapshot_file": "157-deploy_endpoint.py",
+      "sha256": "62fc56c742d2ffee5a6c606c16ac4f835a5e0bde2af2b6404b29d6f45ccde4a7"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\models\\register_model.py": {
+      "snapshot_file": "158-register_model.py",
+      "sha256": "a00c31d5186abbbe4e269d5f2cab0be75794b290f86d98c04931c19b01dce77c"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\models\\test_endpoint.py": {
+      "snapshot_file": "159-test_endpoint.py",
+      "sha256": "eb4ad5d8ad889a6c24e4a18790aa7a29bd768b14402ac7e4e675ab066103433f"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\__init__.py": {
+      "snapshot_file": "160-__init__.py",
+      "sha256": "ce536a06443933605a051f30f560c94e53d0b09b2882a28479ce8b30c991d4a0"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_choices.py": {
+      "snapshot_file": "161-_choices.py",
+      "sha256": "a0345ed91bd40bf05631a3d63ba0bab796fada11ff455d3ca7b4e0a1ed6b6c39"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_comparison_evidence.py": {
+      "snapshot_file": "162-_comparison_evidence.py",
+      "sha256": "5e4cabd09fc497243050dd47651a9f9ba3f60bad56f8668c08e959098078c628"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_component_retrieval.py": {
+      "snapshot_file": "163-_component_retrieval.py",
+      "sha256": "9261e2739c8e119e4e5fbfda3d2f6fa34db85509e62f46356a7e5f5afa55a374"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_composition.py": {
+      "snapshot_file": "164-_composition.py",
+      "sha256": "6b0dda5169b2543d04ef077a376f27b7a3cfb80e625a5a04590eb87caf194eaa"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_continuations.py": {
+      "snapshot_file": "165-_continuations.py",
+      "sha256": "e7e0a14a2c858d86768e0dbee3cc87f00b1ccdf260115c642154be13db83a1a2"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_directions.py": {
+      "snapshot_file": "166-_directions.py",
+      "sha256": "5d8010d31065ca994e0d334d575f9807dc7ec7f61d62956ac29ff8dfa2176783"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_entity_comparison.py": {
+      "snapshot_file": "167-_entity_comparison.py",
+      "sha256": "6252a8ef6689cf064805ca81ae1b7e1dc6e00b59229e492858e106a20570098c"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_evidence.py": {
+      "snapshot_file": "168-_evidence.py",
+      "sha256": "6db502ba246dff4186688919b92fb476adefd6098db9e94ebafa2ef7d6c341bf"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_financial_coverage.py": {
+      "snapshot_file": "169-_financial_coverage.py",
+      "sha256": "95085e8fa52d742f68ce2aae7c64e145f7eda646cc16c675f13a1a420665ffab"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_identity.py": {
+      "snapshot_file": "170-_identity.py",
+      "sha256": "826cd264f71268389f7322c881dcc4e8cbd386d93c7527bf7b3850a871ec5d15"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_investment_coverage.py": {
+      "snapshot_file": "171-_investment_coverage.py",
+      "sha256": "83ebf5670f5ecc40f712a7ef9b73dff03aa9b0e769a2e6a9377c32b00f7ab9b9"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_model_identity.py": {
+      "snapshot_file": "172-_model_identity.py",
+      "sha256": "d44643467c4659bc7b6c94f34f72d7fd92ba3e7bb953d858690baed9168039d8"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_passages.py": {
+      "snapshot_file": "173-_passages.py",
+      "sha256": "dd6b7682051365af951496646c984a8e39652aafd80fef98565798badf0375ae"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_presentation.py": {
+      "snapshot_file": "174-_presentation.py",
+      "sha256": "6f945a3ca75cf31abdb897000cc22b20a6d997e610e2f896044fb59c5e68a29d"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_quantities.py": {
+      "snapshot_file": "175-_quantities.py",
+      "sha256": "2d0cece757cedf9afcf84ef12733da120e25af05ae230bec3dbe6d8bf98034ce"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_quarter_context.py": {
+      "snapshot_file": "176-_quarter_context.py",
+      "sha256": "69d914acb0ea85b1fd384743c05ae87ec219d5c0cbdb154eb8b94abfe82c2b36"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_readiness.py": {
+      "snapshot_file": "177-_readiness.py",
+      "sha256": "84f83d43a2ec0ca91b9fd33fab154d16eab2c98bb7fedb7c6fdd7a72d74cf912"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_report_context.py": {
+      "snapshot_file": "178-_report_context.py",
+      "sha256": "0f2a797fb56c1a8bc669566657b2cdf5eba95b85ba474555f47720be7bc5391e"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_request_body.py": {
+      "snapshot_file": "179-_request_body.py",
+      "sha256": "b4167934b30dcecdfe786db6210cd6023470d9dfd5ec978a7b7423cbe24ab496"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_requests.py": {
+      "snapshot_file": "180-_requests.py",
+      "sha256": "7464b8dd3f1af2536d785f083f02b2f9808b00caf6d6c80d2f34f29b037a8252"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_retrieval_policy.py": {
+      "snapshot_file": "181-_retrieval_policy.py",
+      "sha256": "b02471a14a06f46c8ba894901044989609812de64dc89f863ccde8bf19a9c845"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_runtime.py": {
+      "snapshot_file": "182-_runtime.py",
+      "sha256": "36200f857f9716f186289c5e9e3fb8474bff68ed9d8fc6239a9f86c24ba1606a"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_scope.py": {
+      "snapshot_file": "183-_scope.py",
+      "sha256": "5a1587e721bbd7eb746895338ea828a0cba1c07f14621106ff01bcae297c2aa6"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_server_logging.py": {
+      "snapshot_file": "184-_server_logging.py",
+      "sha256": "0fb3538257d7b0fede3896800566eb3b65e593eb294ee87470fb934db5ad1f70"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_source_context.py": {
+      "snapshot_file": "185-_source_context.py",
+      "sha256": "6e1f65dc2fd8fa465bf89371a1fdeaad7561bdb2568b99be1ea5182bf79c97a0"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_source_excerpt.py": {
+      "snapshot_file": "186-_source_excerpt.py",
+      "sha256": "f6a9febe2eaa418bf4c2fe40fade698381c6fcfea8facae3caaf3b4d9e5b979f"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_source_selection.py": {
+      "snapshot_file": "187-_source_selection.py",
+      "sha256": "6d71741afb0146d478c9bbafa60ae54fffcb1923968d3552abe1c8dd66eb4961"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_temporal.py": {
+      "snapshot_file": "188-_temporal.py",
+      "sha256": "c501a5a0c1df635f6844c1a521a168d7b525e3fec803ebecb10ed36731140584"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_topics.py": {
+      "snapshot_file": "189-_topics.py",
+      "sha256": "6b7edc78d0326f594e37bb9c65407e042cba85d8f2574a580e27275060914898"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_validation_errors.py": {
+      "snapshot_file": "190-_validation_errors.py",
+      "sha256": "e5eb343df5c4429623e193e62784dd463a57674895c799b2793b5e1ed80076f2"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\_worker.py": {
+      "snapshot_file": "191-_worker.py",
+      "sha256": "fe2d511e39febd54030e3b6b38ed7baf272db6c689f9e91bb2bdba21d4b2da77"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\api.py": {
+      "snapshot_file": "192-api.py",
+      "sha256": "63361bc6e7f948be621b239acce54942f0fad68a2c36c0b953daa46d34c278ec"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\engine.py": {
+      "snapshot_file": "193-engine.py",
+      "sha256": "d01295dc249047b3c37f761b439dd71356bd22aa18c981e133d4978d422b6d90"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\evaluate.py": {
+      "snapshot_file": "194-evaluate.py",
+      "sha256": "dd3dbbddb053e48fd7e74c195df075cb921308ef50fc35e4903bfd1c4327d3f4"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\launch.py": {
+      "snapshot_file": "195-launch.py",
+      "sha256": "424b579c6a7834806c010019a0a7ccbb5928f10f98bc820465abc0c3f6bcc008"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\qualify.py": {
+      "snapshot_file": "196-qualify.py",
+      "sha256": "1bdd112776ea226a65f824942ff884a41f886426d4db62a9f84dce5d29cd011d"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\schemas.py": {
+      "snapshot_file": "197-schemas.py",
+      "sha256": "2a5cdbd49f14f0d1869ab97bc96a82dd9163b4f440742ffa97bb1abf43e59f74"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\store.py": {
+      "snapshot_file": "198-store.py",
+      "sha256": "4294f33c3c4183112f6b04511d5d1dc6cc98d5012b9736faf555a4fc3c60a5ba"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\__init__.py": {
+      "snapshot_file": "199-__init__.py",
+      "sha256": "76efce2ee5133fb3b1c15a21c3b905fc87e444721e0e29ec3f552d8b9a93e256"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\_composition_instruction.py": {
+      "snapshot_file": "200-_composition_instruction.py",
+      "sha256": "3557246b83c88986b67c44929cceed219638e2e2e1e59e38069070cf5bd6f3c1"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\_coverage.py": {
+      "snapshot_file": "201-_coverage.py",
+      "sha256": "fcf3109b118df05d24522bf264337c9534733137db42cfd4d6e5233ec3f3b5a6"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\_coverage_decoder.py": {
+      "snapshot_file": "202-_coverage_decoder.py",
+      "sha256": "0b15e2a67bc03c7372119cce6b47c2024a285e67550f635aa8670dab020b8a33"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\_development_lineage.py": {
+      "snapshot_file": "203-_development_lineage.py",
+      "sha256": "2516b65ecb1960afbe9bff2ca5a33773bec5eb5b4620a04e3e55c54b9200be18"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\_disclosures.py": {
+      "snapshot_file": "204-_disclosures.py",
+      "sha256": "4fb907cf367bc02c9fb2477b613472d206ebbec79b9a5ea2e65f5220cc7fabf7"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\_fact_selection.py": {
+      "snapshot_file": "205-_fact_selection.py",
+      "sha256": "b2c0435ae532555c949ccca1ba8fda72dd518878b7422bcf2a5d9edd804fb3d0"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\_handoff.py": {
+      "snapshot_file": "206-_handoff.py",
+      "sha256": "69fbe56dc78863a590b8348995d3b7a15706a761671e33967fc97ab4f083151c"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\_membership_coverage.py": {
+      "snapshot_file": "207-_membership_coverage.py",
+      "sha256": "28eca3928cf59e5f5efc814cd4e9aa45190c6fece8e1e59e5097ce7ec1eb58fa"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\_question_spans.py": {
+      "snapshot_file": "208-_question_spans.py",
+      "sha256": "de334d8141c8181b0f0c1e8c4a245d7ef2d0f9f3259ab46dfe4badef500d980d"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\_relationships.py": {
+      "snapshot_file": "209-_relationships.py",
+      "sha256": "2530bb4418264a68f3e367cbac8f8ae26597b6025e0984c506ab78c1ac4b43cb"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\_request_coverage.py": {
+      "snapshot_file": "210-_request_coverage.py",
+      "sha256": "acceee59f64cf5da3a53153c48e3332e926465652de79a98ba54e42eed531572"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\_request_focus.py": {
+      "snapshot_file": "211-_request_focus.py",
+      "sha256": "f8de5d728e610e6a42274864cb3f36e6a6d4f4f45de84d023348b59b38d3afd4"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\_scoped_activation.py": {
+      "snapshot_file": "212-_scoped_activation.py",
+      "sha256": "243fb91aaea4d2c8845985527267f90fb6cc1904c2b8227d2e3705b392f3edd9"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\_scoped_generation.py": {
+      "snapshot_file": "213-_scoped_generation.py",
+      "sha256": "e5d762dc6a77823cfb203650f92b709ba95521b402b6f2a6bbd54eba355d058b"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\_status_conflict.py": {
+      "snapshot_file": "214-_status_conflict.py",
+      "sha256": "1e07c10128828c47955b16196c599d8550a202d6d0dce1711250945a4604326f"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\_table_spans.py": {
+      "snapshot_file": "215-_table_spans.py",
+      "sha256": "cfbc1b2af00161326620fcba22f2c91eb9240726469419d7c48261d39be541de"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\_title_scope.py": {
+      "snapshot_file": "216-_title_scope.py",
+      "sha256": "ad87958dff01c3a8ca1fe6830b5bdcfb7f3ad30f48331c31fe7da6bea3147a64"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\api_runtime.py": {
+      "snapshot_file": "217-api_runtime.py",
+      "sha256": "85a5d3e3c64f76a9f346c9432eebf41e900dfed8194c0eb75adfee14685d0173"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\context_gate.py": {
+      "snapshot_file": "218-context_gate.py",
+      "sha256": "419e93b2c0db803c2474f3d19ce555bfec97bf93c4bacff0ff46d9f8c2752e67"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\contracts.py": {
+      "snapshot_file": "219-contracts.py",
+      "sha256": "5f405bae533274888a6bc868f8c044280bb9724d09538a166a4eb49bcf9fbade"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\generation.py": {
+      "snapshot_file": "220-generation.py",
+      "sha256": "7df84abcbc5541071e222660eaf67e5d4a1027098f590ba86f8f0078287c5d23"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\persistence.py": {
+      "snapshot_file": "221-persistence.py",
+      "sha256": "3ae69ddffe1bfa5fc991ce0e9bf0d66ea5b3ec335527f6358a6b231759172b61"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\qualification.py": {
+      "snapshot_file": "222-qualification.py",
+      "sha256": "3f68c237dd98164b92844a84c746133b55d76218928cd5973b332dae6c8fd9de"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\qualification_phase.py": {
+      "snapshot_file": "223-qualification_phase.py",
+      "sha256": "4a2f2b5e6e10e625a4cbd14acd8a71747d1c2a0c145c42a04697c4f6a4b03a0d"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\qualification_runner.py": {
+      "snapshot_file": "224-qualification_runner.py",
+      "sha256": "4538e0c4b0a6eeeb69902486af1b828cc7b6d6ac2f177b84c8e7fd0a006127ad"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\qualify_cli.py": {
+      "snapshot_file": "225-qualify_cli.py",
+      "sha256": "ed37661f8b2ddb5104feabfc6f257d3fd4c61baec6fba505b266eb4af5b4f35d"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\quality_review.py": {
+      "snapshot_file": "226-quality_review.py",
+      "sha256": "d3d65862a2d8979419580852725a008e1c7d33f523a312013af19c93103aae2b"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\retrieval.py": {
+      "snapshot_file": "227-retrieval.py",
+      "sha256": "dc7f271b77ed6ae8fbfd4d79f36efb0a450a84fd638cda69ce20de306fb13f08"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\runner.py": {
+      "snapshot_file": "228-runner.py",
+      "sha256": "0fa7caac4a73e728de6b7875da0d89907e884cb75c883faa5baf725e69bf5815"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\scheduler.py": {
+      "snapshot_file": "229-scheduler.py",
+      "sha256": "d53c514e2934e430ff7977960620f83c525a5f26bf37368aab539668abc73491"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\synthesis.py": {
+      "snapshot_file": "230-synthesis.py",
+      "sha256": "071b98c5d1cfeddce4d99f1f8c0cb1d0fdb7b8a2fb59d485ae779ef0f2035500"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\utils\\_periods.py": {
+      "snapshot_file": "231-_periods.py",
+      "sha256": "cf1d5c9f1d5d22c64c98424184c3617bc833ff37d1faf40b86248a2e2ccc2a39"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\utils\\env.py": {
+      "snapshot_file": "232-env.py",
+      "sha256": "54c1840d3b4715b6794104943edc8330abe100b21fcda02504403d04c3fd88b7"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\utils\\guardrails_runner.py": {
+      "snapshot_file": "233-guardrails_runner.py",
+      "sha256": "f88745960dcbdb52f6c505574b883c622c694d9aecdf545c4a24ba96ed434ba8"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\tests\\test_grounding_candidate.py": {
+      "snapshot_file": "234-test_grounding_candidate.py",
+      "sha256": "a404f22270e824ea5060e17cb1f6484bb54a5c9623e9114ed40901a30270c346"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\tests\\test_grounding_trace.py": {
+      "snapshot_file": "235-test_grounding_trace.py",
+      "sha256": "b2ff19a4c3d281cd811d959e333f51cdb0912d41478ca1d8e6bfe888f275e0d1"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\tests\\test_membership_grounding_diagnostic.py": {
+      "snapshot_file": "236-test_membership_grounding_diagnostic.py",
+      "sha256": "cdd0f21824d4734764cdc3c51ba75041e3d718555afde4bc103d981fc7d18629"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\tests\\test_qwen_date_binding_fixture.py": {
+      "snapshot_file": "237-test_qwen_date_binding_fixture.py",
+      "sha256": "fb6369c7ba5f5baa063ed1cea0eee2d33de4cff247882af58d7bc68c6f70453c"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\tests\\test_qwen_grounding_diagnostic.py": {
+      "snapshot_file": "238-test_qwen_grounding_diagnostic.py",
+      "sha256": "3ff52a690aaf3b7e372bcea461ea441c61cbfee42b4679dfeeb54624b4899f3c"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\tests\\test_qwen_judge_preparation.py": {
+      "snapshot_file": "239-test_qwen_judge_preparation.py",
+      "sha256": "a10c23fc121adfa6d0998a9ddcf7aef5a94fbc0ae2942697039a17bf8dae9a56"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\tests\\test_qwen_setup_admission.py": {
+      "snapshot_file": "240-test_qwen_setup_admission.py",
+      "sha256": "3aa7875ea9a8aff12a5b1c4fc4020c8435c92672b10dfbb080b58ce238e90042"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\tests\\test_qwen_timing_diagnostic.py": {
+      "snapshot_file": "241-test_qwen_timing_diagnostic.py",
+      "sha256": "223668bc5977400cad8cee47a2d9c06db0ec3f1a337bb4556de4bc18da3f294d"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\tests\\test_short_grounding_diagnostic.py": {
+      "snapshot_file": "242-test_short_grounding_diagnostic.py",
+      "sha256": "f89f31c6255572f7b9f1108fe03cc8d43f42000c6b4e2d93df0612f64e671ecd"
+    },
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\tests\\test_traced_membership.py": {
+      "snapshot_file": "243-test_traced_membership.py",
+      "sha256": "35f847b20ca06059b544080963d3f6cc0d804845846c8738977865ffc0502a3f"
+    }
+  }
+}

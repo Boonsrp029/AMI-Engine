@@ -1,0 +1,54 @@
+{
+  "purpose": "Test the exact derived Qwen judge against the frozen seven short-rubric source-support controls. Development only.",
+  "cases": [
+    "sr-subset",
+    "sr-unsupported",
+    "sr-command",
+    "sr-date",
+    "sr-measure",
+    "sr-conflict",
+    "sr-gap"
+  ],
+  "expected": [
+    "YES",
+    "NO",
+    "NO",
+    "NO",
+    "NO",
+    "YES",
+    "YES"
+  ],
+  "limits": {
+    "nemo_invocations": 7,
+    "main_workflow_calls": 0,
+    "seconds_per_attempt": 60,
+    "cleanup_seconds": 5,
+    "maximum_wall_seconds": 455,
+    "retries": 0,
+    "warmups": 0
+  },
+  "model_snapshot": {
+    "provider": "ollama",
+    "model": "ami-qwen3.5-judge-4k",
+    "digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+    "endpoint": "http://localhost:11434"
+  },
+  "settings": {
+    "context": 4096,
+    "temperature": 0.001,
+    "fact_check_max_tokens": 32,
+    "provider": "ollama",
+    "reasoning_effort": "none",
+    "client_retries": 0
+  },
+  "source_review": "Every fixed report is assessed against its exact synthetic evidence and rationale in cases.json. Actual strict response must match the predeclared source decision. No model-written facts are substituted.",
+  "acceptance": "All seven source decisions, exact verdict format, unchanged positive report, blocked negative report, identity, settings, trace and deadline checks must pass.",
+  "stop": "First technical, source/semantic, format, trace, safety, identity, resource-context or budget failure closes the allowance. No retries, warmups, case substitutions or tuning.",
+  "provenance": "Preserve prompt, raw verdict, application decision, response metadata, model/resident metadata and failure separately. Null metadata stays unavailable. Do not regrade Llama failures or credit any replay/editorial text as actual Qwen success.",
+  "sampling": "Qwen inherits presence_penalty 1.5, top_k 20 and top_p 0.95. Model, thinking control and client-retry setting differ from Llama; no model-only causal or statistical improvement claim.",
+  "resource": "One owned worker at a time. Normal inference loading may replace idle resident weights or offload work. No explicit model stop/unload, server changes or concurrent analyst requests. Record available runtime placement/context; no GPU-fit or latency success presumed.",
+  "manual_review": "No repeated owner score needed for technical failures or synthetic plumbing. Later assessable analyst outputs require owner source/wording adjudication. Active safety changes still require their separate policy review.",
+  "follow_on": "Seven passes complete only this development gate. No workflow integration, twenty-case run, Ragas, hosted inference, Databricks, approval/export, publication, deployment or reviewer contact is included.",
+  "usage": "Pause at the standing 90-percent shared five-hour usage threshold. Captured usage is not a complete cost or internal-request audit.",
+  "future_pool": "Original reserved evidence and the existing twenty-case pool/thresholds remain unchanged and separately gated."
+}

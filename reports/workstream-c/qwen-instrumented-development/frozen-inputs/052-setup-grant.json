@@ -1,0 +1,14 @@
+{
+  "contract_sha256": "e436c8f993dadabb9ccf3d65f97deaeb976b94e8709a842961daa1764db68cbc",
+  "human_reply": "Authorize local Qwen judge model setup only",
+  "limits": {
+    "model_create_commands": 1,
+    "command_seconds": 60,
+    "cleanup_seconds": 5,
+    "total_setup_seconds": 95,
+    "inference_requests": 0,
+    "retries": 0
+  },
+  "authorization_reference": "Direct user grant in this chat on 29 November 2026: Authorize local Qwen judge model setup only",
+  "recorded_at": "2026-11-29T10:14:17.640714+00:00"
+}

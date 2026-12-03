@@ -1,0 +1,8 @@
+{
+  "case_id": "sr-subset",
+  "passed": true,
+  "timed_out": false,
+  "launch_overhead_seconds": 0.04600000008940697,
+  "returncode": 0,
+  "elapsed_seconds": 22.608999999938533
+}

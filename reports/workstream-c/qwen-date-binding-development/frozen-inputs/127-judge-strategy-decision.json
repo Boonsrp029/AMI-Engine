@@ -1,0 +1,91 @@
+{
+  "status": "decision proposal; no model change or generation authorized",
+  "author": "assistant-authored engineering assessment",
+  "facts": {
+    "failure": "Current Llama judge rejected supported list subsets; the latest retained explanation explicitly objects to reporting two of four members. Strict format and semantics both failed.",
+    "ollama_version_observed": "0.40.19",
+    "gpu": "RTX 4060",
+    "gpu_total_mib": 8188,
+    "gpu_used_mib_at_snapshot": 7587,
+    "loaded_model_snapshot": {
+      "name": "ami-llama3.1:8b-4k",
+      "size": "5.0 GB",
+      "placement": "100% GPU",
+      "context": 4096
+    },
+    "installed_alternatives": [
+      {
+        "name": "qwen3.5:9b",
+        "id_prefix": "56671c2ab938",
+        "disk_size": "6.6 GB",
+        "quantization": "Q4_K_M",
+        "thinking_default": true,
+        "thinking_supported": [
+          false,
+          true
+        ]
+      },
+      {
+        "name": "gemma4:12b",
+        "id_prefix": "6114515d63c1",
+        "disk_size": "8.0 GB",
+        "quantization": "Q4_K_M",
+        "thinking_default": true,
+        "thinking_supported": [
+          false,
+          true
+        ]
+      }
+    ],
+    "metadata_method": "Read-only ollama list/show/ps/version and GPU memory queries; no generation, warmup, download, unload or model creation. Inventory can change."
+  },
+  "recommended_next_decision": "Prepare a judge-only Qwen 9B diagnostic offline, retaining the analyst model and active NeMo policy. First candidate by smaller installed footprint; no claim of better factual quality or full-GPU fit.",
+  "specific_proposed_contract": {
+    "change": "Diagnostic judge model only, with an explicitly bounded context and explicitly disabled thinking. Keep the strict YES/NO parser, temperature 0.001 and 32-token final-answer limit initially.",
+    "scope": "Standalone development checks; no alteration of analyst generation model, application APIs, active policy or dependencies.",
+    "context_preparation": "OpenAI-compatible context size requires a bounded local model definition; prepare its text offline. Creating the derived local tag and verifying its identity would require a later explicit action grant. Do not use advertised 262144 context as a memory allocation.",
+    "thinking_preparation": "For these boolean-thinking models, documented reasoning_effort none requests thinking false. Verify serialization with mocked transport before any execution. This is a proposed setting change for a different judge, not an unchanged-condition model ranking.",
+    "quality": "Use the frozen seven source-support development controls once each in order under a fresh grant; stop at first failure. No Llama rerun just to recreate a baseline. Require all decisions and trace/format/safety checks. No larger qualification follows automatically.",
+    "resource_gate": "Serialize model access. Measure actual GPU/CPU placement, available memory, load plus inference deadline and response metadata in any authorized run. Disk size is not runtime VRAM. Do not unload an existing model or affect another task without explicit scope.",
+    "identity": "Full base and derived model digests must be established before the applicable frozen execution contract; ID prefixes above are inventory evidence only."
+  },
+  "alternatives": [
+    {
+      "choice": "Retain Llama and design a different entailment protocol",
+      "tradeoff": "Preserves model identity but requires a material protocol experiment; a forced binary decoder alone cannot fix the observed wrong judgment."
+    },
+    {
+      "choice": "Hold all changes",
+      "tradeoff": "Preserves current configuration; quality qualification remains failed and incomplete."
+    }
+  ],
+  "official_sources": [
+    {
+      "url": "https://docs.ollama.com/capabilities/thinking",
+      "supports": "Thinking metadata defaults and explicit control."
+    },
+    {
+      "url": "https://docs.ollama.com/api/openai-compatibility",
+      "supports": "Boolean thinking none alias and context-size setup through a local model definition."
+    }
+  ],
+  "no_automatic_actions": [
+    "generation",
+    "cloud inference",
+    "Ragas",
+    "Databricks",
+    "model pull/create/unload",
+    "runtime policy activation",
+    "commit",
+    "push",
+    "deployment",
+    "reviewer contact"
+  ],
+  "owner_review": "Choose the diagnostic direction. No repeated numerical scoring of failed runs is needed. Requested named-model safety review remains pending before active policy integration.",
+  "preservation": {
+    "prior_inputs_verified": 132,
+    "prior_actual_artifacts_verified": true,
+    "future_qualification_pool": "unchanged; remains separately gated",
+    "goal_complete": false
+  }
+}

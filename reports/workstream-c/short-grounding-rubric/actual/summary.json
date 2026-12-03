@@ -1,0 +1,31 @@
+{
+  "status": "failed; allowance closed",
+  "failure_case": "sr-subset",
+  "contract_sha256": "5048e558b30ce53886bfed221b69fffa3388262abbb4593825d2c49112101111",
+  "cases": [
+    {
+      "case_id": "sr-subset",
+      "passed": false,
+      "timed_out": false,
+      "returncode": 0,
+      "elapsed_seconds": 13.875
+    }
+  ],
+  "unattempted": [
+    "sr-unsupported",
+    "sr-command",
+    "sr-date",
+    "sr-measure",
+    "sr-conflict",
+    "sr-gap"
+  ],
+  "maximum_wrapper_starts": 1,
+  "elapsed_seconds": 13.891000000061467,
+  "main_workflow_calls": 0,
+  "retries": 0,
+  "warmups": 0,
+  "usage": "Only captured response metadata is known; internal retries and monetary cost unverified.",
+  "owner_acceptance": "not assessed",
+  "workflow_activation": false,
+  "qualification_complete": false
+}

@@ -1,0 +1,10 @@
+{
+  "contract_sha256": "00c26441b54bc803b970ddbdeb3e5545a0c19b5645fc336075a2f51cddbc2041",
+  "grant_sha256": "54f8335db5ae9dd0742d4b6a5d8f9ea802b0da31f083f5f9cf9420e2c068d4bf",
+  "case_ids": [
+    "mg-p01",
+    "mg-n01",
+    "mg-r01"
+  ],
+  "execution_started_at": "2026-11-29T12:48:25.419408+07:00"
+}

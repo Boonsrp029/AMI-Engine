@@ -1,0 +1,19 @@
+{"event": "imports-start", "process_elapsed_seconds": 6.469000000040978}
+{"event": "imports-end", "process_elapsed_seconds": 13.702999999979511}
+{"event": "metadata-start", "process_elapsed_seconds": 13.719000000040978, "endpoint": "/api/tags"}
+{"event": "metadata-end", "process_elapsed_seconds": 15.844000000040978, "endpoint": "/api/tags"}
+{"event": "metadata-start", "process_elapsed_seconds": 15.844000000040978, "endpoint": "/api/show"}
+{"event": "metadata-end", "process_elapsed_seconds": 17.875, "endpoint": "/api/show"}
+{"event": "metadata-start", "process_elapsed_seconds": 17.875, "endpoint": "/api/ps"}
+{"event": "metadata-end", "process_elapsed_seconds": 19.891000000061467, "endpoint": "/api/ps"}
+{"event": "rails-start", "process_elapsed_seconds": 19.969000000040978}
+{"event": "rails-end", "process_elapsed_seconds": 21.469000000040978}
+{"event": "model-call-start", "process_elapsed_seconds": 21.469000000040978}
+{"event": "model-call-end", "process_elapsed_seconds": 22.031000000191852, "reasoning_present": false, "finish_reason": "stop"}
+{"event": "metadata-start", "process_elapsed_seconds": 22.031000000191852, "endpoint": "/api/tags"}
+{"event": "metadata-end", "process_elapsed_seconds": 24.141000000061467, "endpoint": "/api/tags"}
+{"event": "metadata-start", "process_elapsed_seconds": 24.141000000061467, "endpoint": "/api/show"}
+{"event": "metadata-end", "process_elapsed_seconds": 26.156000000191852, "endpoint": "/api/show"}
+{"event": "metadata-start", "process_elapsed_seconds": 26.156000000191852, "endpoint": "/api/ps"}
+{"event": "metadata-end", "process_elapsed_seconds": 28.17200000002049, "endpoint": "/api/ps"}
+{"event": "worker-end", "process_elapsed_seconds": 28.188000000081956, "returncode": 0}

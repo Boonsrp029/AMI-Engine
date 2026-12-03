@@ -1,0 +1,12 @@
+{
+  "offline_tests": 21,
+  "existing_deprecation_warnings": 7,
+  "frozen_inputs_verified": 156,
+  "snapshot_copies_verified": true,
+  "default_mode_makes_no_grant_or_claim": true,
+  "prior_engine_and_failure_unchanged": true,
+  "actual_model_creation_commands": 0,
+  "server_requests": 0,
+  "inference_requests": 0,
+  "goal_complete": false
+}

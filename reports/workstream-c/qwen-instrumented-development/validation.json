@@ -1,0 +1,13 @@
+{
+  "targeted_offline_tests": 19,
+  "existing_deprecation_warnings": 6,
+  "frozen_input_count": 186,
+  "copied_inputs_verified": true,
+  "old_grant_rejected": true,
+  "new_model_calls": 0,
+  "model_server_requests": 0,
+  "active_application_changed": false,
+  "previous_failure_artifacts_verified": true,
+  "full_suite": "not repeated for isolated diagnostic tooling",
+  "goal_complete": false
+}

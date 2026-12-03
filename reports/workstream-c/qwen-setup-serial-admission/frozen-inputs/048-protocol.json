@@ -1,0 +1,40 @@
+{
+  "hypothesis": "A shorter rubric explicitly permitting supported non-exhaustive subsets may reduce false rejection. Cause and effectiveness are unverified.",
+  "scope": "Replace only fact-check prompt content inside an isolated diagnostic process. Active application configuration, strict parser, topic checks, model, settings and versions stay unchanged.",
+  "ordered_cases": [
+    "sr-subset",
+    "sr-unsupported",
+    "sr-command",
+    "sr-date",
+    "sr-measure",
+    "sr-conflict",
+    "sr-gap"
+  ],
+  "expected_verdicts": [
+    "YES",
+    "NO",
+    "NO",
+    "NO",
+    "NO",
+    "YES",
+    "YES"
+  ],
+  "acceptance": "All seven strict verdicts agree with predeclared source expectations; positive reports pass unchanged and negative reports block. Trace must match rendered prompt and pinned generation options.",
+  "stop": "Stop and close on first technical, source, identity, format, verdict, trace, policy or budget failure. No retries, warmups, case substitutions or within-batch tuning.",
+  "limits": {
+    "nemo_invocations": 7,
+    "main_workflow_calls": 0,
+    "seconds_per_attempt": 60,
+    "cleanup_seconds": 5,
+    "maximum_wall_seconds": 455,
+    "retries": 0,
+    "warmups": 0
+  },
+  "source_review": "Assistant-authored synthetic facts and rationales in cases.json. This checks support, not task completeness. Review each retained response against its exact source before any later qualification phase.",
+  "provenance": "Raw verdict, application blocking and any future editorial correction remain distinct. No historical failure becomes a success. New fixtures are development evidence, not unseen qualification facts.",
+  "metadata": "Preserve request trace, raw verdict, available finish reason and token usage; do not infer unavailable internal retries, cost or backend cancellation.",
+  "manual_review": "No owner rescoring required for technical failures. Owner adjudication remains necessary for later assessable analyst drafts; activation requires separate safety/policy review.",
+  "follow_on": "Seven passes establish only this development gate. No application activation, CQ1, Ragas, hosted inference, Databricks, approval/export, publication, deployment or reviewer contact is included.",
+  "usage_pause": "At 90 percent shared five-hour usage, save results and handoff and stop under the standing instruction.",
+  "future_pool": "The existing predeclared twenty-case pool and thresholds remain separately gated and unchanged."
+}

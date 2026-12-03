@@ -1,0 +1,47 @@
+"""Identity checks for the inactive Qwen safety profile; never inference.
+
+Kept in src so an eventual owned-worker integration does not import diagnostic
+scripts or reports. The historical diagnostic implementation remains immutable.
+"""
+import json
+from urllib.request import Request, build_opener, ProxyHandler, HTTPRedirectHandler
+
+MODEL = 'ami-qwen3.5-judge-4k'
+DIGEST = '90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4'
+ENDPOINT = 'http://localhost:11434'
+SNAPSHOT = {'provider':'ollama','model':MODEL,'digest':DIGEST,'endpoint':ENDPOINT}
+PARAMETERS = {'num_ctx':4096,'num_predict':32,'temperature':0.001,
+              'presence_penalty':1.5,'top_k':20,'top_p':0.95}
+
+
+class _NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self,*args,**kwargs):
+        raise ValueError('Local judge metadata redirects forbidden')
+
+
+def _metadata(path,model=None):
+    if path not in ('/api/tags','/api/show','/api/ps'):
+        raise ValueError('Only identity metadata endpoints allowed')
+    data=json.dumps({'model':model}).encode() if model else None
+    opener=build_opener(ProxyHandler({}),_NoRedirect())
+    with opener.open(Request(ENDPOINT+path,data=data,headers={'Content-Type':'application/json'}),timeout=2) as response:
+        raw=response.read(2_000_001)
+    if len(raw)>2_000_000:
+        raise ValueError('Judge metadata too large')
+    return json.loads(raw)
+
+
+def verify_qwen():
+    tags=_metadata('/api/tags')
+    targets=[v for v in tags['models'] if v.get('name',v.get('model')) in (MODEL,MODEL+':latest')]
+    if len(targets)!=1 or targets[0].get('digest')!=DIGEST:
+        raise ValueError('Pinned judge identity unavailable or changed')
+    show=_metadata('/api/show',MODEL)
+    params={k:json.loads(v) for k,v in (line.split(None,1) for line in show['parameters'].splitlines())}
+    if params!=PARAMETERS or False not in show.get('thinking',{}).get('values',[]):
+        raise ValueError('Judge parameters or no-thinking capability changed')
+    resident=[v for v in _metadata('/api/ps').get('models',[])
+              if v.get('name',v.get('model')) in (MODEL,MODEL+':latest')]
+    if any(v.get('context_length',0)>4096 for v in resident):
+        raise ValueError('Judge runtime context exceeds 4K')
+    return {'identity':dict(SNAPSHOT),'parameters':params,'resident_target':resident}

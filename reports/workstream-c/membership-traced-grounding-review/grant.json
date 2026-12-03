@@ -1,0 +1,20 @@
+{
+  "contract_sha256": "00c26441b54bc803b970ddbdeb3e5545a0c19b5645fc336075a2f51cddbc2041",
+  "case_ids": [
+    "mg-p01",
+    "mg-n01",
+    "mg-r01"
+  ],
+  "limits": {
+    "main_workflow_calls": 0,
+    "nemo_invocations": 3,
+    "seconds_per_attempt": 60,
+    "cleanup_seconds": 5,
+    "maximum_wall_seconds": 195,
+    "retries": 0,
+    "warmups": 0
+  },
+  "human_reply": "Authorize three traced membership grounding checks",
+  "authorization_reference": "Direct user reply in this chat on 29 November 2026: Authorize three traced membership grounding checks",
+  "recorded_at": "2026-11-29T12:48:24.158709+07:00"
+}

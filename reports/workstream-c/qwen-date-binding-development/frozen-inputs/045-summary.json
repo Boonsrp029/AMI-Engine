@@ -1,0 +1,34 @@
+{
+  "status": "failed; allowance closed",
+  "failure_case": "sr-subset",
+  "contract_sha256": "cf217b00a9f7fe70393694a343c8583779767c4721a7e815e9cc392b16b7ff90",
+  "cases": [
+    {
+      "case_id": "sr-subset",
+      "passed": false,
+      "timed_out": true,
+      "error_type": "TimeoutExpired",
+      "cleanup_complete": true,
+      "owned_pid": 8256,
+      "backend_cancellation_verified": false,
+      "elapsed_seconds": 60.04600000008941
+    }
+  ],
+  "unattempted": [
+    "sr-unsupported",
+    "sr-command",
+    "sr-date",
+    "sr-measure",
+    "sr-conflict",
+    "sr-gap"
+  ],
+  "maximum_wrapper_starts": 1,
+  "elapsed_seconds": 60.25,
+  "main_workflow_calls": 0,
+  "retries": 0,
+  "warmups": 0,
+  "usage": "Only captured response metadata is known; internal retries and monetary cost unverified.",
+  "owner_acceptance": "not assessed",
+  "workflow_activation": false,
+  "qualification_complete": false
+}

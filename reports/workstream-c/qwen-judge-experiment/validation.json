@@ -1,0 +1,14 @@
+{
+  "offline_passes": 30,
+  "existing_nemo_deprecation_warnings": 24,
+  "frozen_inputs_verified": 147,
+  "prior_actual_hashes_verified": true,
+  "active_policy_changed": false,
+  "model_created_or_loaded": false,
+  "model_server_requests": 0,
+  "actual_generation_requests": 0,
+  "offline_base_identity_scope": "Selected manifest SHA-256, small metadata hashes and weight-file sizes. Server identity and multi-GB weight bytes not verified.",
+  "blocking_setup_prerequisite": "Full derived digest and confirmed 4K settings do not exist until separately authorized setup.",
+  "future_quality": "Seven development controls remain unexecuted for Qwen; full workflow and fresh qualification remain separately gated.",
+  "goal_complete": false
+}

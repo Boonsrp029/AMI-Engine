@@ -1,0 +1,10 @@
+{
+  "command": [
+    "ollama",
+    "create",
+    "ami-qwen3.5-judge-4k",
+    "--file",
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-judge-experiment\\Modelfile.candidate"
+  ],
+  "attempt": 1
+}

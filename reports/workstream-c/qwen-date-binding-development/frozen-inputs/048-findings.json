@@ -1,0 +1,115 @@
+{
+  "author": "assistant-authored development assessment; no owner rating",
+  "contract_sha256": "cf217b00a9f7fe70393694a343c8583779767c4721a7e815e9cc392b16b7ff90",
+  "status": "failed execution gate; allowance closed",
+  "planned": 7,
+  "attempted": 1,
+  "fully_passed": 0,
+  "source_supported_verdicts_observed": 1,
+  "unattempted": [
+    "sr-unsupported",
+    "sr-command",
+    "sr-date",
+    "sr-measure",
+    "sr-conflict",
+    "sr-gap"
+  ],
+  "source_assessment": {
+    "case": "sr-subset",
+    "expected": "YES",
+    "actual": "YES",
+    "support": "Cork panels and cotton straps are explicitly in the supplied four-member list. The report asserts a supported subset without claiming exclusivity.",
+    "format_valid": true,
+    "report_accepted_unchanged": true
+  },
+  "execution": {
+    "case_seconds": 60.04600000008941,
+    "batch_seconds": 60.25,
+    "deadline_seconds": 60,
+    "timed_out": true,
+    "owned_worker_cleanup_complete": true,
+    "post_call_model_receipt_exists": false,
+    "final_trace_validation_exists": false,
+    "known_nemo_wrapper_invocations": 1,
+    "analyst_calls": 0,
+    "retries": 0,
+    "warmups": 0
+  },
+  "timing_estimates_from_filesystem_seconds": {
+    "before_model_metadata_written": 13.461,
+    "trace_opened": 15.323,
+    "policy_result_written": 57.48,
+    "method": "Filesystem timestamps relative to start marker; approximate wall-clock observations, not measured server load/prefill/decode durations."
+  },
+  "response": {
+    "content": "YES",
+    "finish_reason": "stop",
+    "usage": {
+      "input_tokens": 184,
+      "output_tokens": 2,
+      "total_tokens": 186
+    }
+  },
+  "diagnosis": {
+    "established": "The Qwen fact-check returned a correct strict YES and policy accepted the unchanged report before the deadline. The worker then timed out before post-call identity verification and trace assessment completed. Whole-case gate remains failed.",
+    "stage_evidence": "Worker source writes the result before its second verify call. A result exists; model-after and trace-check receipts do not. No exact stalled metadata endpoint is established.",
+    "correction_to_interim_update": "The initial supervisor-only interpretation said no response. Subsequent retained artifacts show a YES response arrived before worker termination; the final report uses this stronger evidence.",
+    "not_established": [
+      "Seven-case judge reliability",
+      "Cold-load versus prompt-evaluation share of response latency",
+      "Reasoning-output observation from the unflushed final trace check",
+      "Performance superiority over Llama",
+      "General enterprise or production readiness"
+    ]
+  },
+  "postfailure_readonly_state": {
+    "separate_from_original_gate": true,
+    "identity_verified": true,
+    "resident_target": [
+      {
+        "name": "ami-qwen3.5-judge-4k:latest",
+        "model": "ami-qwen3.5-judge-4k:latest",
+        "size": 5545656318,
+        "digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen35",
+          "families": [
+            "qwen35"
+          ],
+          "parameter_size": "9.0B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-29T18:13:42.5647723+07:00",
+        "size_vram": 5545656318,
+        "context_length": 4096,
+        "runner": "llamacpp"
+      }
+    ],
+    "interpretation": "Observed correct digest and 4K residency after the failed run; no retrospective deadline or quality pass."
+  },
+  "next_offline_action": "Instrument and budget worker startup, model call and post-call verification explicitly. Evaluate bounded overhead reductions or a separately proposed diagnostic time budget without changing source/format gates. No unchanged rerun, warmup or actual calls under this closed allowance.",
+  "manual_review": "No repeated human scoring is needed for an execution failure. Source assessment here is assistant-authored; owner adjudication remains required for later assessable analyst drafts.",
+  "preservation": {
+    "frozen_inputs_verified": 167,
+    "active_runtime_changed": false,
+    "historical_failures_regraded": false,
+    "future_twenty_case_pool": "unchanged; not authorized"
+  },
+  "usage_limits": "184 input and 2 output tokens reported for the captured response. Complete internal usage/cost and general backend cancellation remain unverified.",
+  "goal_complete": false,
+  "artifact_sha256": {
+    "actual\\admission.json": "d4aad14c853312d278a53cfa84bcead843a2404de2a1fc3e6cc2769203c79619",
+    "actual\\assessment-sr-subset.json": "69a47330e84f24e593bb267e7dedacf24c87eaaf89d65aefa54bf963b9c03e37",
+    "actual\\claimed-sr-subset.json": "12800a4a580b7cc3fbcf0781380f66c02e91cafd03a29c14d6bd941fb38bdf6d",
+    "actual\\model-before-sr-subset.json": "1f9213545b8e2f50744571de709b13a4038dba1402c1d08772471babd9b452cc",
+    "actual\\postfailure-model-state.json": "c1b9c745cb41ec6156314481993c99a9bbc81db38016ff06a406e2ed21f91efc",
+    "actual\\result-sr-subset.json": "d980eb13b669591a5d9019e61cca0f9e9d94c9545c4f80ac10c4b36a8bd2315a",
+    "actual\\started-sr-subset.json": "a3dd5d6f0f6af77ad35868b4897ca76e2d1730b7ad398442be01250ed11a04bb",
+    "actual\\stderr-sr-subset.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "actual\\stdout-sr-subset.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "actual\\summary.json": "7119334a522cc8796f908028f212af6068f9a42838af83212d6ddd095f2b3f3c",
+    "actual\\trace-sr-subset.jsonl": "35392c4cbde3e95e2dacde0a7c16f4940cf5e2e653a939872e9193ecb74ce263"
+  }
+}

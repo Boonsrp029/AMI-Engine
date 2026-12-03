@@ -1,0 +1,60 @@
+{
+  "recorded_at": "2026-11-28T19:43:27.299565+07:00",
+  "author": "assistant-authored diagnostic assessment; no owner rating",
+  "contract_sha256": "8daf3a8e6e5c5bebf3018b403776cffef0a762cc40630c1f5f4bddc9b0a79fdd",
+  "actual_cases_attempted": 1,
+  "planned_cases": 3,
+  "passed_actual_cases": 0,
+  "unattempted_case_ids": [
+    "mg-n01",
+    "mg-r01"
+  ],
+  "allowance_status": "failed; allowance closed",
+  "failure_class": "Strictly formatted NO for a source-supported membership statement; no timeout or parse failure. Semantic cause unresolved.",
+  "source_support": {
+    "source_sentence": "Recovered manufacturing inputs include paper fibres, metal offcuts, glass cullet, and clean wood residues.",
+    "submitted_report": "Recovered manufacturing inputs include paper fibres and metal offcuts.",
+    "assessment": "Both reported members are explicitly present in the frozen synthetic source; omission of other members does not assert exclusivity.",
+    "full_submitted_evidence_in_recorded_rendering": true
+  },
+  "observed_verdict": [
+    "NO"
+  ],
+  "blocked_by": "self check facts",
+  "known_actual_nemo_wrapper_invocations": 1,
+  "actual_main_workflow_calls": 0,
+  "actual_retries": 0,
+  "actual_warmups": 0,
+  "actual_total_seconds": 25.186999999918044,
+  "worker_seconds": 25.125,
+  "internal_nemo_tokens_requests_cost": "unavailable or unmeasured; wrapper count is not a complete internal-call count",
+  "offline_replay": {
+    "fixed_response_cases": 2,
+    "provider_requests": 0,
+    "real_flow_prompt_matches_recorded_rendering": true,
+    "positive_unchanged_report_accepted": true,
+    "negative_report_blocked": true,
+    "harness_failures": "Two initial offline harness failures came from blocking Windows internal event-loop socket pairs; the final harness permits only those pairs and blocks other connections. Neither failure made a provider request."
+  },
+  "limitations": [
+    "Original provider wire request and finish reason were not captured.",
+    "Offline replay cannot prove exact original wire traffic or actual model reasoning.",
+    "Wrong-member negative and retained real-source checks were unattempted.",
+    "Evidence-leading format failed the first positive; discrimination and workflow improvement are unverified."
+  ],
+  "input_hashes_verified_after_run": 110,
+  "next_technical_action": "Prepare offline interception of the exact self-check request, provider options, stop tokens and response metadata. Freeze any later actual comparison separately and obtain a fresh grant; do not retry this allowance or integrate the proposed safety view on these results.",
+  "a_integration": "not activated; A retains ownership",
+  "manual_review": "No repeated human score requested for this failed technical diagnostic. Later assessable exact analyst drafts still require owner source/wording adjudication.",
+  "qualification": "failed development gate; not workflow or production qualification",
+  "artifacts_sha256": {
+    "actual\\admission.json": "523f73896769bee15771d72a4fea45559798f55a4b74e6cc0e24aff039b22fbc",
+    "actual\\assessment-mg-p01.json": "bb17bbdcbf2d0e3b5fb3e06ef0f8e0e023cc7fcfd0411d7ce8aa72cf16e7f85a",
+    "actual\\result-mg-p01.json": "de46b03d84355d19e8d28a67af3119d58b96ab051cfc0e01db7b635f8659c01e",
+    "actual\\started-mg-p01.json": "0eeef3223cd1e7ac91357bb35311bff64bf1b5526d67bcdb05b95e7753234685",
+    "actual\\stderr-mg-p01.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "actual\\stdout-mg-p01.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "actual\\summary.json": "f57f1d9b7ee0e83fccef19ae4aae843a41c2c83b79cc0a449ea376895b5d9882",
+    "actual\\worker-claimed-mg-p01.json": "70a3721232372476e1801099f7a54f7cf654a45bc497ded319a2957c96bf0899"
+  }
+}

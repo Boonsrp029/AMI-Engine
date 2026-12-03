@@ -1,0 +1,91 @@
+{
+  "files": {
+    "src/pilot/subtasks/_qwen_safety.py": {
+      "source_sha256": "6de7c4f0a0a4944f7c93c0be655d8211106b3708a82808e0c11a3fddda7546d9",
+      "snapshot_sha256": "6de7c4f0a0a4944f7c93c0be655d8211106b3708a82808e0c11a3fddda7546d9",
+      "snapshot_file": "review-snapshot-v2\\src\\pilot\\subtasks\\_qwen_safety.py"
+    },
+    "src/pilot/subtasks/_qwen_judge_identity.py": {
+      "source_sha256": "702935f4ca0ea75b1e430213a50bd04b8833f06075e9537884dccdd6e03516b7",
+      "snapshot_sha256": "702935f4ca0ea75b1e430213a50bd04b8833f06075e9537884dccdd6e03516b7",
+      "snapshot_file": "review-snapshot-v2\\src\\pilot\\subtasks\\_qwen_judge_identity.py"
+    },
+    "src/pilot/subtasks/_qwen_source_support.txt": {
+      "source_sha256": "a27d5aa66ef5637c7ad6dd3e52404eaeea30f7ef55e0b2d505ee552fd2b8f442",
+      "snapshot_sha256": "a27d5aa66ef5637c7ad6dd3e52404eaeea30f7ef55e0b2d505ee552fd2b8f442",
+      "snapshot_file": "review-snapshot-v2\\src\\pilot\\subtasks\\_qwen_source_support.txt"
+    },
+    "tests/test_qwen_safety_handoff.py": {
+      "source_sha256": "88b19526e0d6f63f23754572af22052add92acd178b7763e065ef2907599d8bf",
+      "snapshot_sha256": "88b19526e0d6f63f23754572af22052add92acd178b7763e065ef2907599d8bf",
+      "snapshot_file": "review-snapshot-v2\\tests\\test_qwen_safety_handoff.py"
+    },
+    "src/utils/guardrails_runner.py": {
+      "source_sha256": "f88745960dcbdb52f6c505574b883c622c694d9aecdf545c4a24ba96ed434ba8",
+      "snapshot_sha256": "f88745960dcbdb52f6c505574b883c622c694d9aecdf545c4a24ba96ed434ba8",
+      "snapshot_file": "review-snapshot-v2\\src\\utils\\guardrails_runner.py"
+    },
+    "src/pilot/subtasks/qualification_runner.py": {
+      "source_sha256": "4538e0c4b0a6eeeb69902486af1b828cc7b6d6ac2f177b84c8e7fd0a006127ad",
+      "snapshot_sha256": "4538e0c4b0a6eeeb69902486af1b828cc7b6d6ac2f177b84c8e7fd0a006127ad",
+      "snapshot_file": "review-snapshot-v2\\src\\pilot\\subtasks\\qualification_runner.py"
+    },
+    "src/pilot/subtasks/runner.py": {
+      "source_sha256": "0fa7caac4a73e728de6b7875da0d89907e884cb75c883faa5baf725e69bf5815",
+      "snapshot_sha256": "0fa7caac4a73e728de6b7875da0d89907e884cb75c883faa5baf725e69bf5815",
+      "snapshot_file": "review-snapshot-v2\\src\\pilot\\subtasks\\runner.py"
+    },
+    "src/pilot/subtasks/context_gate.py": {
+      "source_sha256": "419e93b2c0db803c2474f3d19ce555bfec97bf93c4bacff0ff46d9f8c2752e67",
+      "snapshot_sha256": "419e93b2c0db803c2474f3d19ce555bfec97bf93c4bacff0ff46d9f8c2752e67",
+      "snapshot_file": "review-snapshot-v2\\src\\pilot\\subtasks\\context_gate.py"
+    },
+    "docs/concurrency/c-qwen-safety-handoff.md": {
+      "source_sha256": "61edc073e42e889887326787dff0d8d96d0f02ca79e0802262a3fd9591ddca9a",
+      "snapshot_sha256": "61edc073e42e889887326787dff0d8d96d0f02ca79e0802262a3fd9591ddca9a",
+      "snapshot_file": "review-snapshot-v2\\docs\\concurrency\\c-qwen-safety-handoff.md"
+    },
+    "reports\\workstream-c\\qwen-date-binding-development\\findings.json": {
+      "source_sha256": "b01c1779c7c192f470162fb9f3a18f62a79464062a22d8bc752bc273f5f4124b",
+      "snapshot_sha256": "b01c1779c7c192f470162fb9f3a18f62a79464062a22d8bc752bc273f5f4124b",
+      "snapshot_file": "review-snapshot-v2\\reports\\workstream-c\\qwen-date-binding-development\\findings.json"
+    },
+    "reports\\workstream-c\\qwen-date-binding-development\\handoff-receipt-final.xml": {
+      "source_sha256": "3e6e57a68ba4093aac583b1545ca87877c9c22b1a6aa1cfee8ab7b8647f0e794",
+      "snapshot_sha256": "3e6e57a68ba4093aac583b1545ca87877c9c22b1a6aa1cfee8ab7b8647f0e794",
+      "snapshot_file": "review-snapshot-v2\\reports\\workstream-c\\qwen-date-binding-development\\handoff-receipt-final.xml"
+    },
+    "AGENTS.md": {
+      "source_sha256": "3cec0adfaa0d09dddf582f8ec7c6841250668ee6c4046797c691a923f1105af8",
+      "snapshot_sha256": "3cec0adfaa0d09dddf582f8ec7c6841250668ee6c4046797c691a923f1105af8",
+      "snapshot_file": "review-snapshot-v2\\AGENTS.md"
+    },
+    "README.md": {
+      "source_sha256": "da123944f277822ec8fed874d2e30a01b06952885b98554e697fb7534ead648d",
+      "snapshot_sha256": "12e7306dd51c0b4a6c0245a4975e5c7485cd3109d26fc72775bbf87a2bc2d2c3",
+      "snapshot_file": "review-snapshot-v2\\README.md",
+      "excerpt_lines": "1-35"
+    },
+    "docs/production/readiness.md": {
+      "source_sha256": "1e749d3907bc7436087f7152ba877aef20f969a971800e506a4e90df33b6f596",
+      "snapshot_sha256": "c74dbb48632850e32ff1af03de6ac780a950e24964742c0807950c8e894f4c7a",
+      "snapshot_file": "review-snapshot-v2\\docs\\production\\readiness.md",
+      "excerpt_lines": "1-28"
+    }
+  },
+  "review_scope": "Inactive C prototype and A handoff; isolated read-only snapshot instead of editable Git worktree, subject to explicit owner delegation.",
+  "offline_tests": 37,
+  "existing_warnings": 35,
+  "actual_development_gate": "7/7 standalone Qwen source controls, separate older adapter path",
+  "prior_actual_artifacts_unchanged": true,
+  "default_guard_modified": false,
+  "A_runner_modified": false,
+  "activation_blockers": [
+    "Qwen-specific trusted prompt counter/admission remains unimplemented.",
+    "A-owned profile integration and combined offline validation pending.",
+    "Owner policy approval and requested named-model review pending."
+  ],
+  "revision_note": "Earlier unexecuted review snapshot retained. Latest return record includes prompt admissions; regression asserts receipt is present in returned diagnostics.",
+  "current_usage_used_percent": 73,
+  "goal_complete": false
+}

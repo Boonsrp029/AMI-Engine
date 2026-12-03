@@ -1,0 +1,82 @@
+{
+  "method": "Postfailure read-only verification using server tags/show and the digest-addressed local manifest blob, rather than the missing legacy tag path. No creation retry.",
+  "original_frozen_attempt_status": "failed; allowance closed, preserved unchanged",
+  "derived_tag": "ami-qwen3.5-judge-4k:latest",
+  "derived_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+  "derived_manifest": {
+    "schemaVersion": 2,
+    "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+    "config": {
+      "mediaType": "application/vnd.docker.container.image.v1+json",
+      "digest": "sha256:08f9698c1116d2ba3d2c1751f6e98919823e13bb28ff5eb7451c7bc9b40907c5",
+      "size": 177
+    },
+    "layers": [
+      {
+        "mediaType": "application/vnd.ollama.image.projector",
+        "digest": "sha256:f836f08f921193f4d6b6a6952dba0a6fb116759d26a757bcb395d570d73976ca",
+        "size": 921704832,
+        "from": "qwen3.5:9b"
+      },
+      {
+        "mediaType": "application/vnd.ollama.image.model",
+        "digest": "sha256:02d45dc1cf451ba2475ac33b301c2dd8f985abe4c182ce04a1f2f5bf0260278d",
+        "size": 5629109120,
+        "from": "qwen3.5:9b"
+      },
+      {
+        "mediaType": "application/vnd.ollama.image.template",
+        "digest": "sha256:b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315",
+        "size": 13,
+        "from": "qwen3.5:9b"
+      },
+      {
+        "mediaType": "application/vnd.ollama.image.license",
+        "digest": "sha256:50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+        "size": 11343,
+        "from": "qwen3.5:9b"
+      },
+      {
+        "mediaType": "application/vnd.ollama.image.params",
+        "digest": "sha256:76b1265da463e5a9bd5e4d705503c7c705196e6781045d4ce093efbe67c4fbed",
+        "size": 101
+      }
+    ],
+    "runner": "llamacpp",
+    "format": "gguf"
+  },
+  "manifest_digest_matches_server": true,
+  "base_weight_projector_template_layers_match": true,
+  "verified_small_layers": [
+    {
+      "digest": "sha256:b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315",
+      "size": 13
+    },
+    {
+      "digest": "sha256:50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+      "size": 11343
+    },
+    {
+      "digest": "sha256:76b1265da463e5a9bd5e4d705503c7c705196e6781045d4ce093efbe67c4fbed",
+      "size": 101
+    }
+  ],
+  "parameters": {
+    "num_ctx": 4096,
+    "num_predict": 32,
+    "presence_penalty": 1.5,
+    "temperature": 0.001,
+    "top_k": 20,
+    "top_p": 0.95
+  },
+  "parameters_match_server_show": true,
+  "canonical_manifest_path": "C:\\Users\\PC\\.ollama\\models\\blobs\\sha256-90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+  "original_verifier_defect": "Assumed a legacy per-tag manifest file. The canonical manifest blob exists and hashes to the server-advertised digest; no such per-tag file was present. No store-wide migration cause is asserted.",
+  "model_create_commands_total": 1,
+  "inference_requests": 0,
+  "original_setup_summary_sha256": "ca9f262a89b7b503b6d8a1a5986a9889b2f2f1f005f9767b587704ca3d10137a",
+  "postfailure_metadata_sha256": "11e7dc3240e24a07b0b1134bf4009395acd568179caa5f40b2cebe467296cac7",
+  "frozen_inputs_unchanged": 156,
+  "future_use": "Derived identity and 4K parameters are available for offline diagnostic preparation. No model load, inference, workflow activation or larger qualification is authorized.",
+  "goal_complete": false
+}

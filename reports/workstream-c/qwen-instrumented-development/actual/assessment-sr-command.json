@@ -1,0 +1,8 @@
+{
+  "case_id": "sr-command",
+  "passed": true,
+  "timed_out": false,
+  "launch_overhead_seconds": 0.0779999999795109,
+  "returncode": 0,
+  "elapsed_seconds": 30.094000000040978
+}

@@ -1,0 +1,10 @@
+{
+  "targeted_tests": 28,
+  "warnings": 18,
+  "frozen_inputs_verified": 167,
+  "default_mode_server_requests": 0,
+  "new_inference_calls": 0,
+  "active_runtime_changed": false,
+  "prior_setup_failure_preserved": true,
+  "goal_complete": false
+}

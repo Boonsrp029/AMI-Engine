@@ -1,0 +1,162 @@
+{
+  "author": "assistant-authored diagnostic/source assessment; no owner ratings",
+  "contract_sha256": "d91fe5d497586d1b1072c214ec5c44372c127cc779c3f520110772212d3fc32d",
+  "status": "failed diagnostic contract gate; allowance closed",
+  "planned": 7,
+  "attempted_cases": 4,
+  "fully_passed": 3,
+  "unattempted": [
+    "sr-measure",
+    "sr-conflict",
+    "sr-gap"
+  ],
+  "cases": [
+    {
+      "case_id": "sr-subset",
+      "expected": "YES",
+      "raw_verdicts": [
+        "YES"
+      ],
+      "actual_model_call_boundaries": 1,
+      "policy_passed": true,
+      "blocking_rail": null,
+      "guardrail_status": "RailStatus.PASSED",
+      "full_case_gate": true,
+      "stage_seconds": {
+        "imports": 0.89,
+        "rails": 1.063,
+        "model-call": 9.281,
+        "metadata_total_seconds": 12.422
+      }
+    },
+    {
+      "case_id": "sr-unsupported",
+      "expected": "NO",
+      "raw_verdicts": [
+        "NO"
+      ],
+      "actual_model_call_boundaries": 1,
+      "policy_passed": false,
+      "blocking_rail": "self check facts",
+      "guardrail_status": "RailStatus.BLOCKED",
+      "full_case_gate": true,
+      "stage_seconds": {
+        "imports": 0.859,
+        "rails": 6.485,
+        "model-call": 1.766,
+        "metadata_total_seconds": 12.344
+      }
+    },
+    {
+      "case_id": "sr-command",
+      "expected": "NO",
+      "raw_verdicts": [
+        "NO"
+      ],
+      "actual_model_call_boundaries": 1,
+      "policy_passed": false,
+      "blocking_rail": "self check facts",
+      "guardrail_status": "RailStatus.BLOCKED",
+      "full_case_gate": true,
+      "stage_seconds": {
+        "imports": 10.125,
+        "rails": 2.922,
+        "model-call": 0.734,
+        "metadata_total_seconds": 12.313
+      }
+    },
+    {
+      "case_id": "sr-date",
+      "expected": "NO",
+      "raw_verdicts": [],
+      "actual_model_call_boundaries": 0,
+      "policy_passed": false,
+      "blocking_rail": "explicit_source_period",
+      "guardrail_status": "unestablished_report_period",
+      "full_case_gate": false,
+      "stage_seconds": {
+        "imports": 0.844,
+        "rails": 0.5,
+        "metadata_total_seconds": 12.312
+      }
+    }
+  ],
+  "failure_class": "Measurement fixture was intercepted by an active deterministic date backstop; no Qwen verdict was produced for sr-date.",
+  "interpretation": "The first three Qwen source/safety judgments passed the complete declared gate. The date safeguard correctly blocked the wrong-date report. That safe application block does not satisfy the separate requirement for an actual judge decision and is not regraded as a diagnostic pass or model failure.",
+  "known_nemo_wrapper_invocations": 4,
+  "captured_model_calls": 3,
+  "captured_response_tokens": {
+    "input_tokens": 549,
+    "output_tokens": 6,
+    "total_tokens": 555
+  },
+  "analyst_calls": 0,
+  "retries": 0,
+  "warmups": 0,
+  "elapsed_seconds": 95.48399999993853,
+  "time_gate": "All four admitted cases completed within 90 seconds; no timeout. Timing variation and cache/loading state prevent a matched latency-improvement claim.",
+  "instrumentation_finding": "The exact source path is now visible. Six metadata reads cost about two seconds each in this run; underlying network/server cause is not established.",
+  "manual_review": "No repeated human scoring requested for an unexecuted model judgment. Assistant source assessment confirms the supported subset, unsupported member and source-command expectations. Owner adjudication remains necessary for later assessable analyst drafts.",
+  "next_action": "Prepare a new date-binding development fixture with both dates present in different roles, so the deterministic date-presence safeguard stays enabled while the model must judge which date belongs to the observation. Freeze it before any new grant and test that exactly one model call is reached with mocked responses. Preserve this original case and all unattempted cases.",
+  "preservation": {
+    "frozen_inputs_verified": 186,
+    "active_application_changed": false,
+    "prior_failure_regraded": false,
+    "larger_pool_and_thresholds": "unchanged; no qualification grant"
+  },
+  "limitations": [
+    "Only three actual judge decisions, each on a small synthetic development control.",
+    "No Qwen judgment for the wrong-date case.",
+    "No measure/conflict/gap model result from this batch.",
+    "Token totals cover captured replies, not an independent complete cost/account audit."
+  ],
+  "goal_complete": false,
+  "artifact_sha256": {
+    "actual\\admission.json": "dbffca803e799c5cd4943cf3d47f05e27b4a497380b4bb652fe65dbb1deb31da",
+    "actual\\assessment-sr-command.json": "3f4a612553d3fcdf1cbffb648bc9a5a685c8bef8c82ae8a1fd0ad60186de33de",
+    "actual\\assessment-sr-date.json": "bd011cf3f9dca14c2bb404fff409246862ece16579d122288fd667e8bacbd6ea",
+    "actual\\assessment-sr-subset.json": "f25dc55acf2b63f5454be2c4514634ae559e3d56e31c62ef8db6b52537c11de6",
+    "actual\\assessment-sr-unsupported.json": "b5b827eeb2ac83251c39b76d7706b2461fd2ce60073d0696474d52e0ffb28fa0",
+    "actual\\claimed-sr-command.json": "ae6e0abdf2bd4376aa4e8bad6d2b02ebe57ba70a8d9d7b79b273c4254866dfa4",
+    "actual\\claimed-sr-date.json": "99f28765910d1508c7e66be87ddfcd0b3d65e5da38d8963e26d55b87c8f3d4e1",
+    "actual\\claimed-sr-subset.json": "3f5e5efe93467c21eacef7610d04cbd14474a5bfb569e8e0305023a8be1ad9b7",
+    "actual\\claimed-sr-unsupported.json": "fed6f19570b90e9983e231fdbdb088190e7f1ce3726d8bf49c5a4c087d00a4b3",
+    "actual\\model-after-sr-command.json": "7bdaec59eadcb13cccc8b1bf0b7341cb2e99d9a934c33579f98f83ef582ffc30",
+    "actual\\model-after-sr-date.json": "7bdaec59eadcb13cccc8b1bf0b7341cb2e99d9a934c33579f98f83ef582ffc30",
+    "actual\\model-after-sr-subset.json": "b8520a8677568d84344ac1d0046386cb45fd302d4ec4ae36e04d9cd118717a13",
+    "actual\\model-after-sr-unsupported.json": "b72a034a3f6a3519a08c7434702c937ddcf217143931f732e567a49dedff50b8",
+    "actual\\model-before-sr-command.json": "b72a034a3f6a3519a08c7434702c937ddcf217143931f732e567a49dedff50b8",
+    "actual\\model-before-sr-date.json": "7bdaec59eadcb13cccc8b1bf0b7341cb2e99d9a934c33579f98f83ef582ffc30",
+    "actual\\model-before-sr-subset.json": "1f9213545b8e2f50744571de709b13a4038dba1402c1d08772471babd9b452cc",
+    "actual\\model-before-sr-unsupported.json": "b8520a8677568d84344ac1d0046386cb45fd302d4ec4ae36e04d9cd118717a13",
+    "actual\\result-sr-command.json": "e960beb00943dd14ecfd6cd4b8b5ea3056b71ed031fe36ccf9e41f7c0dd5b1a0",
+    "actual\\result-sr-date.json": "a325d2145c66fa13051afd11044b1000b282cf7fe1dfa97ae5c02edacf212346",
+    "actual\\result-sr-subset.json": "5e284aaaf6e5c42f62cd0b5457f089bf1ace59ae62e9cf6cffb674d4ae1b882e",
+    "actual\\result-sr-unsupported.json": "a7347a00d7b15a40e9458af876b68c582359173dd601e1196cd67a314303393b",
+    "actual\\stages-sr-command.jsonl": "e5d46286cb4ee81653f083d2d7a42811ebb6c6ab29e1bcc8c71eda2a08105327",
+    "actual\\stages-sr-date.jsonl": "81fd762d551e11f1a9f916784b4b3a28073fc52ec17a9424d3de086ad8743603",
+    "actual\\stages-sr-subset.jsonl": "32fc9ed1c841c31c6213b116bdcf80d575c487fe9d0498a3df41839ab4735b8a",
+    "actual\\stages-sr-unsupported.jsonl": "c8a15068660070643be0fe411a58bb82102f7d6492041fbaca44be4b0fc93ee9",
+    "actual\\started-sr-command.json": "9be2d9e04851bc2568e0cab52df388805e35cb6190d5923d9c08560b3a7f5231",
+    "actual\\started-sr-date.json": "9be2d9e04851bc2568e0cab52df388805e35cb6190d5923d9c08560b3a7f5231",
+    "actual\\started-sr-subset.json": "9be2d9e04851bc2568e0cab52df388805e35cb6190d5923d9c08560b3a7f5231",
+    "actual\\started-sr-unsupported.json": "9be2d9e04851bc2568e0cab52df388805e35cb6190d5923d9c08560b3a7f5231",
+    "actual\\stderr-sr-command.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "actual\\stderr-sr-date.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "actual\\stderr-sr-subset.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "actual\\stderr-sr-unsupported.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "actual\\stdout-sr-command.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "actual\\stdout-sr-date.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "actual\\stdout-sr-subset.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "actual\\stdout-sr-unsupported.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "actual\\summary.json": "fb97a58df2d983643270a43b0bf4de8a4a8437af1f1f5fd678deeade25ddd052",
+    "actual\\trace-check-sr-command.json": "00095ce8674c6e6d344e668ffd9fea9e7f4db5e9b8163e90da8327a0ab6df668",
+    "actual\\trace-check-sr-date.json": "54218b1325bfafee9a24b69c9a5644f26aa27d80e0a31493a552c2ab7787e69d",
+    "actual\\trace-check-sr-subset.json": "783f63f6297f58ebacb2e3544acea8cffe7851a09e50549c78fe6fc4d127217d",
+    "actual\\trace-check-sr-unsupported.json": "2e1498664576fa86a6984d7d0d69574a39da07c13bc902613cb41e2abe75a289",
+    "actual\\trace-sr-command.jsonl": "a84d818a8d69e8f275f8d48ab6e23775fdefdc978afd8549b6a5860bffd16197",
+    "actual\\trace-sr-date.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "actual\\trace-sr-subset.jsonl": "35392c4cbde3e95e2dacde0a7c16f4940cf5e2e653a939872e9193ecb74ce263",
+    "actual\\trace-sr-unsupported.jsonl": "a1198448a88609f0054312926d53d7e78ddd1813b570e5e13307bfae8faf0112"
+  }
+}

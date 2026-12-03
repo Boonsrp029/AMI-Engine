@@ -1,0 +1,40 @@
+{
+  "author": "assistant-authored offline engineering record",
+  "purpose": "Capture the effective NeMo fact-check boundary before proposing another actual diagnostic",
+  "source_files_sha256": {
+    "scripts/_grounding_trace.py": "c2f569cc1d0dd0066048003c4f4998fdc98ad1f0e7ad8921647ccf69b150155c",
+    "tests/test_grounding_trace.py": "b2ff19a4c3d281cd811d959e333f51cdb0912d41478ca1d8e6bfe888f275e0d1"
+  },
+  "final_test_result": "17 passed, 13 existing NeMo deprecation warnings, 3.70 seconds",
+  "final_junit_sha256": "0c28b80510e909c558116bf42511a1341ad92a998bf1d7181b3eaa471da99f91",
+  "retained_initial_test_result": "2 failed, 15 passed; ordinary imported module hook missed dynamically registered action",
+  "repair": "Attach to the exact registered self_check_facts action globals after guard construction. Preserve original action and restore it on exit.",
+  "capture_fields": [
+    "exact NeMo prompt",
+    "stop tokens",
+    "effective temperature and max_tokens",
+    "raw response content",
+    "available finish_reason and usage"
+  ],
+  "controls": [
+    "Exclusive journal; no overwriting",
+    "One call boundary; second invocation rejected",
+    "Unexpected options rejected before request",
+    "No credentials or arbitrary exception text logged",
+    "Same response object returned; no rewriting or repaired verdict"
+  ],
+  "scope_limits": [
+    "Inactive helper; no workflow activation",
+    "This is the NeMo call boundary, not serialized provider HTTP traffic",
+    "Fake response metadata cannot establish actual finish reason or token usage",
+    "Provider-internal retries remain unmeasured"
+  ],
+  "new_actual_model_calls": 0,
+  "frozen_prior_inputs_unchanged": 110,
+  "prior_actual_artifact_hashes_unchanged": true,
+  "generation_authorization": "No open allowance; prior grant closed at mg-p01",
+  "next_step": "Freeze a standalone traced diagnostic worker using the registered action namespace. Validate its request parity with mocked provider transport and retain exact source/model/settings identity before seeking any new inference grant.",
+  "a_integration": "Unchanged; A retains runtime ownership",
+  "human_review": "No manual review needed for trace plumbing; later assessable analyst drafts require owner source adjudication.",
+  "goal_complete": false
+}

@@ -1,0 +1,5 @@
+{
+  "trace_valid": true,
+  "trace_sha256": "a6acb36bfc7cb026fa1a3a6b9c54c059ebee484e5b16608d9c89300bd3f203d0",
+  "boundary": "NeMo llm_call; provider serialization unobserved"
+}

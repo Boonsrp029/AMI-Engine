@@ -1,0 +1,23 @@
+{
+  "status": "technical orchestration failure; setup allowance closed without model creation",
+  "contract_sha256": "e436c8f993dadabb9ccf3d65f97deaeb976b94e8709a842961daa1764db68cbc",
+  "grant_sha256": "7f02abc0052c0f4134d7c983cfae8518f2223121beb6fc481b893cef3ed996ef",
+  "execution_script_sha256": "9762edb344dd6249e5c170cd03bab74f66ea8cae8355bef7794b962d45982e4b",
+  "failed_process_exit_code": 1,
+  "error_type": "FileNotFoundError",
+  "missing_file": "setup-grant.json at verifier launch time",
+  "cause": "Grant-recording exec_command returned live session 44526; dependent setup process was launched before that session completed. Grant writer subsequently completed successfully.",
+  "confirmed_state": {
+    "grant_writer_session": "44526 completed exit 0",
+    "setup_execution_session": "Completed exit 1 before admission",
+    "setup_admission_directory_exists": false,
+    "model_creation_commands": 0,
+    "model_server_requests": 0,
+    "inference_requests": 0,
+    "target_local_manifest_exists": false
+  },
+  "automatic_retry_performed": false,
+  "interpretation": "Execution ordering error by assistant; no evidence of a model or Databricks failure.",
+  "next_action": "Prepare a fresh setup allowance with durable admission/failure recording and mocked preflight checks. Before any dependent action, poll the exact grant-recording handle to terminal success and verify admission artifacts. Do not reuse this closed allowance.",
+  "goal_complete": false
+}

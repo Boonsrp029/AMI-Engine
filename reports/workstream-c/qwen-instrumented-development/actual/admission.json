@@ -1,0 +1,14 @@
+{
+  "contract_sha256": "d91fe5d497586d1b1072c214ec5c44372c127cc779c3f520110772212d3fc32d",
+  "grant_sha256": "8409ed678c26e959b50ff51d4ab6fa108d41b08bd284cf8b900b58f42b7af5c6",
+  "started_at": "2026-11-29T11:20:33.377552+00:00",
+  "limits": {
+    "nemo_invocations": 7,
+    "main_workflow_calls": 0,
+    "seconds_per_attempt": 90,
+    "cleanup_seconds": 5,
+    "maximum_wall_seconds": 665,
+    "retries": 0,
+    "warmups": 0
+  }
+}

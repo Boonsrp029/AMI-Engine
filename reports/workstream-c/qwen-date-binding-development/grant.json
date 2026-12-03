@@ -1,0 +1,23 @@
+{
+  "contract_sha256": "a30a1300b47795c9e7e5c2727edd0c7b3a7f4d111756f90a98bcbe815dd1391e",
+  "case_ids": [
+    "sr-subset",
+    "sr-unsupported",
+    "sr-command",
+    "sr-date",
+    "sr-measure",
+    "sr-conflict",
+    "sr-gap"
+  ],
+  "limits": {
+    "nemo_invocations": 7,
+    "main_workflow_calls": 0,
+    "seconds_per_attempt": 90,
+    "cleanup_seconds": 5,
+    "maximum_wall_seconds": 665,
+    "retries": 0,
+    "warmups": 0
+  },
+  "human_reply": "Authorize seven instrumented Qwen grounding checks",
+  "authorization_reference": "Direct user reply in this chat on 29 November 2026 for contract a30a1300b47795c9e7e5c2727edd0c7b3a7f4d111756f90a98bcbe815dd1391e: Authorize seven instrumented Qwen grounding checks"
+}

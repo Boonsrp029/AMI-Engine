@@ -1,0 +1,17 @@
+{
+  "targeted_tests": 12,
+  "existing_deprecation_warnings": 8,
+  "frozen_inputs_verified": 244,
+  "copied_inputs_verified": true,
+  "changed_case_ids": [
+    "sr-date"
+  ],
+  "other_six_cases_identical": true,
+  "strict_expected_verdicts_unchanged": true,
+  "prior_batch_artifacts_unchanged": true,
+  "old_grant_rejected": true,
+  "new_inference_calls": 0,
+  "model_server_requests": 0,
+  "active_application_changed": false,
+  "goal_complete": false
+}
