@@ -1,0 +1,22 @@
+{
+  "status": "saved at threshold; Goal pause requested under standing instruction",
+  "five_hour_used_percent": 90,
+  "review_completed": true,
+  "review_agent": "/root/integrated_qwen_review",
+  "review_grant_closed": true,
+  "new_findings_unresolved": [
+    "P1 callback case/output/query binding",
+    "P2 partial judge contract bypass",
+    "P2 confirmed provider input-token contradiction"
+  ],
+  "offline_tests": 2206,
+  "targeted_tests": 176,
+  "AMI_model_or_server_calls": 0,
+  "source_changed_after_review": false,
+  "next_step": "Check usage/source then reproduce and repair exact findings per pause-handoff.md; offline authorization persists, generation held.",
+  "saved_sha256": {
+    "integrated-astra-review.md": "07b6d16bc0aed96d4a4f5ca881f9d9a92147d86971679411f98f85956c2bff4d",
+    "pause-handoff.md": "79d1907f7b207072031f2d55229d9edf52e8a3911b3be1f849fc26c925382548",
+    "final-review-manifest-v2.json": "908cba8bb1c1e135897cc8b1b4f7ea8bd3b76f286535679dd27072e882336191"
+  }
+}

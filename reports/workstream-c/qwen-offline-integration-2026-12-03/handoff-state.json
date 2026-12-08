@@ -1,0 +1,22 @@
+{
+  "grant": "Authorize this chat\u2019s offline Qwen integration",
+  "offline_integration": "complete",
+  "targeted_tests": 176,
+  "full_windows_offline_tests": 2206,
+  "pip_check": "no broken requirements",
+  "source_snapshot_files": 27,
+  "review_manifest_sha256": "908cba8bb1c1e135897cc8b1b4f7ea8bd3b76f286535679dd27072e882336191",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "runtime_parity": "not qualified; no real report created",
+  "active_profile": null,
+  "new_AMI_calls": 0,
+  "extra_agents_spawned": 0,
+  "ownership_blocker_resolved": true,
+  "pending": [
+    "Final integrated static safety review (fresh delegation grant required)",
+    "Actual current-runtime parity and packaged assets/connectivity",
+    "Separate active-policy and bounded generation authorization",
+    "Actual development/qualification quality gates and required human adjudication"
+  ],
+  "human_source_scoring_needed_now": false
+}

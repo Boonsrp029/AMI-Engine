@@ -1,0 +1,138 @@
+{
+  "status": "frozen for requested read-only review; delegation not yet authorized",
+  "files": {
+    "src/pilot/subtasks/_qwen_prompt_admission.py": {
+      "source_sha256": "6b74018a28ebb7d50d8b24fca9f98f64ee8af030dda756b9f08c0961ee8b009c",
+      "snapshot_sha256": "6b74018a28ebb7d50d8b24fca9f98f64ee8af030dda756b9f08c0961ee8b009c",
+      "bytes": 5358,
+      "snapshot_file": "review-v3-snapshot\\src\\pilot\\subtasks\\_qwen_prompt_admission.py"
+    },
+    "src/pilot/subtasks/_qwen_safety.py": {
+      "source_sha256": "3f0e3b167bdb7029aa1e74c6073207c09e91591fbe02134cfb146155a42f1b1f",
+      "snapshot_sha256": "3f0e3b167bdb7029aa1e74c6073207c09e91591fbe02134cfb146155a42f1b1f",
+      "bytes": 10219,
+      "snapshot_file": "review-v3-snapshot\\src\\pilot\\subtasks\\_qwen_safety.py"
+    },
+    "src/pilot/subtasks/_qwen_judge_identity.py": {
+      "source_sha256": "9e5a9d98b55000d272b59785b9d0ff60ab4748d2e046adc15767412ca4f55eee",
+      "snapshot_sha256": "9e5a9d98b55000d272b59785b9d0ff60ab4748d2e046adc15767412ca4f55eee",
+      "bytes": 2598,
+      "snapshot_file": "review-v3-snapshot\\src\\pilot\\subtasks\\_qwen_judge_identity.py"
+    },
+    "src/pilot/subtasks/_qwen_source_support.txt": {
+      "source_sha256": "a27d5aa66ef5637c7ad6dd3e52404eaeea30f7ef55e0b2d505ee552fd2b8f442",
+      "snapshot_sha256": "a27d5aa66ef5637c7ad6dd3e52404eaeea30f7ef55e0b2d505ee552fd2b8f442",
+      "bytes": 729,
+      "snapshot_file": "review-v3-snapshot\\src\\pilot\\subtasks\\_qwen_source_support.txt"
+    },
+    "src/utils/guardrails_runner.py": {
+      "source_sha256": "f88745960dcbdb52f6c505574b883c622c694d9aecdf545c4a24ba96ed434ba8",
+      "snapshot_sha256": "f88745960dcbdb52f6c505574b883c622c694d9aecdf545c4a24ba96ed434ba8",
+      "bytes": 5330,
+      "snapshot_file": "review-v3-snapshot\\src\\utils\\guardrails_runner.py"
+    },
+    "tests/test_qwen_prompt_admission.py": {
+      "source_sha256": "146f8a507a0fa7b316b9959dda2d440f2bfe7086651e218db2c357120e72629b",
+      "snapshot_sha256": "146f8a507a0fa7b316b9959dda2d440f2bfe7086651e218db2c357120e72629b",
+      "bytes": 5879,
+      "snapshot_file": "review-v3-snapshot\\tests\\test_qwen_prompt_admission.py"
+    },
+    "tests/test_qwen_safety_handoff.py": {
+      "source_sha256": "1222d959d44ee40e52e3c9d4f29afb1280512b2e707c8a4db7e7aded7b3a6a97",
+      "snapshot_sha256": "1222d959d44ee40e52e3c9d4f29afb1280512b2e707c8a4db7e7aded7b3a6a97",
+      "bytes": 20158,
+      "snapshot_file": "review-v3-snapshot\\tests\\test_qwen_safety_handoff.py"
+    },
+    "tests/test_qwen_prompt_assets.py": {
+      "source_sha256": "ce9c7872644fa5ad176925eff71a8de1bdb98f4c14c080afca23af2598313469",
+      "snapshot_sha256": "ce9c7872644fa5ad176925eff71a8de1bdb98f4c14c080afca23af2598313469",
+      "bytes": 2263,
+      "snapshot_file": "review-v3-snapshot\\tests\\test_qwen_prompt_assets.py"
+    },
+    "scripts/prepare_qwen_counter_assets.py": {
+      "source_sha256": "27dbf8ecfe50336703ea65ff729a487bf6725f56935f514bb646249b434f2fdc",
+      "snapshot_sha256": "27dbf8ecfe50336703ea65ff729a487bf6725f56935f514bb646249b434f2fdc",
+      "bytes": 2656,
+      "snapshot_file": "review-v3-snapshot\\scripts\\prepare_qwen_counter_assets.py"
+    },
+    "scripts/audit_qwen_prompt_assets.py": {
+      "source_sha256": "18a422596445302964731b406e5b3680254dda6d1b6fb6a622645dcdb3298a99",
+      "snapshot_sha256": "18a422596445302964731b406e5b3680254dda6d1b6fb6a622645dcdb3298a99",
+      "bytes": 6054,
+      "snapshot_file": "review-v3-snapshot\\scripts\\audit_qwen_prompt_assets.py"
+    },
+    "docs/concurrency/c-qwen-safety-handoff.md": {
+      "source_sha256": "0dd3875355379b0e5580551c0d369674327df8601594c5979cc67e02c3fb6a98",
+      "snapshot_sha256": "0dd3875355379b0e5580551c0d369674327df8601594c5979cc67e02c3fb6a98",
+      "bytes": 13041,
+      "snapshot_file": "review-v3-snapshot\\docs\\concurrency\\c-qwen-safety-handoff.md"
+    },
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-prototype-report.md": {
+      "source_sha256": "d214a928f0e4ce11e7373f8d9a050f9fde80594059b9001055ed6e850a5c8a49",
+      "snapshot_sha256": "d214a928f0e4ce11e7373f8d9a050f9fde80594059b9001055ed6e850a5c8a49",
+      "bytes": 5459,
+      "snapshot_file": "review-v3-snapshot\\reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-prototype-report.md"
+    },
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\prompt-assets-v2.json": {
+      "source_sha256": "5f53d9c6179b0d347c6ee94fa0edfea2eee5561f5e59f35f3c6b20fcdd04b2cf",
+      "snapshot_sha256": "5f53d9c6179b0d347c6ee94fa0edfea2eee5561f5e59f35f3c6b20fcdd04b2cf",
+      "bytes": 12376,
+      "snapshot_file": "review-v3-snapshot\\reports\\workstream-c\\qwen-safety-repair-2026-12-03\\prompt-assets-v2.json"
+    },
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-offline-comparison.json": {
+      "source_sha256": "b9bcc0e62b1d20a4be5d00c1518f00e404469db651712852e8bdc9e83ba4106d",
+      "snapshot_sha256": "b9bcc0e62b1d20a4be5d00c1518f00e404469db651712852e8bdc9e83ba4106d",
+      "bytes": 118763,
+      "snapshot_file": "review-v3-snapshot\\reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-offline-comparison.json"
+    },
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-rendering-fixtures.json": {
+      "source_sha256": "3821bd6f47f56e29d5d0dae76197daaf3e331d843bec4282329600ff642fdd73",
+      "snapshot_sha256": "3821bd6f47f56e29d5d0dae76197daaf3e331d843bec4282329600ff642fdd73",
+      "bytes": 2868,
+      "snapshot_file": "review-v3-snapshot\\reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-rendering-fixtures.json"
+    },
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-and-safety-final.xml": {
+      "source_sha256": "f080ca9ddc3840b41a71863c3cbc9d5c01470f37594a19005c7b083c0a274f00",
+      "snapshot_sha256": "f080ca9ddc3840b41a71863c3cbc9d5c01470f37594a19005c7b083c0a274f00",
+      "bytes": 13376,
+      "snapshot_file": "review-v3-snapshot\\reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-and-safety-final.xml"
+    },
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-assets.json": {
+      "source_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+      "snapshot_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+      "bytes": 7968573,
+      "snapshot_file": "review-v3-snapshot\\reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-assets.json"
+    },
+    "AGENTS.md": {
+      "source_sha256": "3cec0adfaa0d09dddf582f8ec7c6841250668ee6c4046797c691a923f1105af8",
+      "snapshot_sha256": "3cec0adfaa0d09dddf582f8ec7c6841250668ee6c4046797c691a923f1105af8",
+      "bytes": 12057,
+      "snapshot_file": "review-v3-snapshot\\AGENTS.md"
+    },
+    "README.md": {
+      "source_sha256": "da123944f277822ec8fed874d2e30a01b06952885b98554e697fb7534ead648d",
+      "snapshot_sha256": "da123944f277822ec8fed874d2e30a01b06952885b98554e697fb7534ead648d",
+      "bytes": 23237,
+      "snapshot_file": "review-v3-snapshot\\README.md"
+    },
+    "docs/production/readiness.md": {
+      "source_sha256": "1e749d3907bc7436087f7152ba877aef20f969a971800e506a4e90df33b6f596",
+      "snapshot_sha256": "1e749d3907bc7436087f7152ba877aef20f969a971800e506a4e90df33b6f596",
+      "bytes": 23399,
+      "snapshot_file": "review-v3-snapshot\\docs\\production\\readiness.md"
+    },
+    "reports/workstream-c/qwen-safety-handoff/astra-review-v2-2026-11-29.md": {
+      "source_sha256": "572dfd1fef333b1848c903df40c0af1894d87e83a4aa58306be2a48ed8df6c40",
+      "snapshot_sha256": "572dfd1fef333b1848c903df40c0af1894d87e83a4aa58306be2a48ed8df6c40",
+      "bytes": 4403,
+      "snapshot_file": "review-v3-snapshot\\reports\\workstream-c\\qwen-safety-handoff\\astra-review-v2-2026-11-29.md"
+    }
+  },
+  "review_scope": "Repaired inactive Qwen adapter and new private counter; no activation or runtime-parity claim. Parse/hash large tokenizer JSON; never dump full arrays into context.",
+  "unresolved": [
+    "Actual installed runtime tokenizer/renderer parity",
+    "A opt-in integration and combined-revision validation",
+    "Actual generation qualification and human adjudication"
+  ],
+  "inference_calls": 0
+}

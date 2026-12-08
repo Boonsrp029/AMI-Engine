@@ -1,0 +1,9 @@
+........................................................................ [ 62%]
+...........................................                              [100%]
+============================== warnings summary ===============================
+tests/test_qwen_safety_handoff.py: 71 warnings
+  D:\Learning for jobs\Autonomous-Market-Intelligence-Engine-main\AMI-Engine\.venv-pilot-clean\Lib\site-packages\nemoguardrails\rails\llm\config.py:934: DeprecationWarning: Use 'nim_base_url' instead. This field will be removed in a future version.
+    if self.nim_url and not self.nim_base_url:
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+115 passed, 71 warnings in 11.39s

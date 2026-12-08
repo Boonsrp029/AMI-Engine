@@ -1,0 +1,41 @@
+{
+  "status": "Astra v3 review complete; three follow-up findings repaired offline; inactive; Goal incomplete",
+  "review_grant_closed": true,
+  "review": "astra-review-v3.md",
+  "repair_snapshot": "repair-manifest-v4.json",
+  "offline_tests": 134,
+  "existing_warnings": 67,
+  "counter_input_replay": {
+    "matching_ordinary_inputs": 34,
+    "expected_control_marker_rejection": 1
+  },
+  "historical_server_token_totals": {
+    "matching": 7,
+    "total": 7,
+    "new_calls": 0,
+    "current_runtime_verified": false
+  },
+  "protected_tracked_files_unchanged": 8752,
+  "requirements_unchanged": true,
+  "A_owned_files_changed": false,
+  "new_AMI_calls": 0,
+  "new_source_adjudication_needed_now": false,
+  "next_step": "A reviews/integrates C private counter and guard with frozen expected pins; establish current runtime identity/native parity, preserve exact revision controls and failure artifacts; run integrated checks/final review before separate policy and actual workflow grants.",
+  "later_fixes_independently_reviewed": false,
+  "pending": [
+    "A integration",
+    "Current runtime identity/native parity and packaging",
+    "Combined-revision validation and final review",
+    "Active-policy approval and bounded inference grant",
+    "Actual quality gates and required human adjudication"
+  ],
+  "evidence_sha256": {
+    "astra-review-v3.md": "584a0e0e3274eb0e61f68a99e2b4cb78c4ba0eebea91f81d4fb896865e1f6e0b",
+    "repair-manifest-v4.json": "064a504c733e48ec96826f860bb2b8fc68555e5100f50ab9ddd472c74e9ec42b",
+    "integrity-v4.json": "4a9bd13584b42ae720f7de78b42d77cfecd5f4c21c9be7581a3fe8da28366ca4",
+    "v4-counter-and-safety-final.xml": "67d5e7ab27c51e93004bb9709c1036e5f77f80b3ce8a6ff8cccb52dd54af8270",
+    "counter-v4-replay.json": "7c7e9101f6330a982fb038553e0402a4f3087d693cdd7dbb278a879ffba1580b",
+    "historical-input-token-replay.json": "6e7c502f0a28231b1f53f105187e0826c27e32ed245e9a4324525fa0ff56f5b9",
+    "historical-input-token-replay.md": "9ca45fbdaffe05c5d294d873f3da7e8c823a6aa55bad7d4deb7854b2664980d4"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "grant": "Authorize one Astra v3 snapshot review",
+  "purpose": "One read-only static GPT-6.2 Astra review of the frozen inactive counter and repaired safety adapter",
+  "manifest_sha256": "50462e7a45e77f1480ab8d7f70be00f15b69210f322cc5de3c3200ef6add5cc1",
+  "snapshot_files": 21,
+  "status": "review delegated; result pending",
+  "agent": "/root/qwen_safety_review_v3",
+  "edits_authorized": false,
+  "ami_generation_authorized": false,
+  "server_access_authorized": false,
+  "activation_authorized": false
+}

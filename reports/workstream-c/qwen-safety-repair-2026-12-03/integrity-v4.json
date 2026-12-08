@@ -1,0 +1,15 @@
+{
+  "tracked_baseline": 8756,
+  "unchanged": 8752,
+  "changed": [
+    "docs/concurrency/c-qwen-safety-handoff.md",
+    "src/pilot/subtasks/_qwen_judge_identity.py",
+    "src/pilot/subtasks/_qwen_safety.py",
+    "tests/test_qwen_safety_handoff.py"
+  ],
+  "missing": [],
+  "unexpected_changes": [],
+  "requirements_unchanged": true,
+  "head_unchanged": true,
+  "passed": true
+}

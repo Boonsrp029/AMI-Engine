@@ -1,0 +1,39 @@
+{
+  "baseline_tracked_files": 8756,
+  "unchanged_tracked_files": 8750,
+  "changed": [
+    "docs/concurrency/c-qwen-safety-handoff.md",
+    "docs/concurrency/workstream-a.md",
+    "src/pilot/subtasks/_qwen_judge_identity.py",
+    "src/pilot/subtasks/_qwen_safety.py",
+    "src/pilot/subtasks/qualification_runner.py",
+    "tests/test_qwen_safety_handoff.py"
+  ],
+  "missing": [],
+  "unexpected_changes": [],
+  "owner_csv_and_four_exports": [
+    {
+      "path": "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workflow_pilot\\owner-decisions-2026-10-26\\approved\\d01-revision-2.md",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workflow_pilot\\owner-decisions-2026-10-26\\approved\\d03-revision-2.md",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workflow_pilot\\owner-decisions-2026-10-26\\approved\\d04-revision-2.md",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workflow_pilot\\owner-decisions-2026-10-26\\approved\\d02-revision-3.md",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workflow_pilot\\comparison-2026-10-21\\human_review.csv",
+      "unchanged": true
+    }
+  ],
+  "requirements_unchanged": true,
+  "head_unchanged": true,
+  "passed": true
+}

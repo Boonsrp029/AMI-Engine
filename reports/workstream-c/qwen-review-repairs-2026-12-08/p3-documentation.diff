@@ -1,0 +1,64 @@
+--- reviewed/docs/concurrency/qwen-qualification-profile.md
++++ documented/docs/concurrency/qwen-qualification-profile.md
+@@ -121,12 +121,17 @@
+ 
+ For this non-streaming local profile, a positive integer native `input_tokens`
+ count is compared with the admitted complete prompt count. Confirmed disagreement
+-or malformed counts fail closed, with the raw count and comparison retained.
++or malformed parsed counts fail closed, with the parsed count and comparison retained.
+ Cached prompt tokens remain part of the complete input count, not a subtraction.
+ The installed parser uses `None` for absent usage and zero for a missing prompt
+ count inside a usage object; these are labeled `unavailable`, never `matched`.
+ An explicit null, negative, boolean or noninteger input count inside a usage
+-object is malformed and rejected before framework statistics consume it.
++object is malformed and rejected before framework statistics consume it, when
++the SDK has returned a response. A native null count without a total can fail
++earlier during SDK parsing (`None + completion_tokens`). That path fails closed
++with an error and no parsed response/count comparison; raw malformed wire usage
++is not captured. Response-retention guarantees apply only after successful SDK
++parsing, not to every upstream transport/parser failure.
+ Unavailable usage alone does not manufacture a mismatch or prove runtime parity.
+ 
+ See [the repair evidence](../../reports/workstream-c/qwen-review-repairs-2026-12-08/report.md).
+--- reviewed/tests/test_qwen_safety_handoff.py
++++ documented/tests/test_qwen_safety_handoff.py
+@@ -535,3 +535,39 @@
+         # Cached input remains part of the complete prompt, not a subtraction.
+         assert observations[0]['usage']['cached_tokens']==40
+         assert observations[0]['input_token_comparison']['reported_input_tokens']==100
++
++
++@pytest.mark.parametrize('raw_usage',[
++    {'prompt_tokens':None,'completion_tokens':2},
++    {'prompt_tokens':None,'completion_tokens':2,'total_tokens':0},
++])
++def test_native_null_prompt_count_fails_before_boundary_observation(raw_usage,monkeypatch):
++    import httpx
++    calls=[]
++    def respond(request):
++        calls.append(request)
++        return httpx.Response(200,json={
++            'choices':[{'message':{'content':'YES'},'finish_reason':'stop'}],
++            'usage':raw_usage})
++    original=httpx.AsyncClient.__init__
++    def initialize(client,*args,**kwargs):
++        kwargs['transport']=httpx.MockTransport(respond)
++        original(client,*args,**kwargs)
++    monkeypatch.setattr(httpx.AsyncClient,'__init__',initialize)
++    identities=[]
++    def identity_check(**kwargs):
++        identities.append(kwargs)
++        return {'synthetic':True}
++    instance=adapter.QwenGroundingGuard(prompt_admission=synthetic_admission,
++        identity_check=identity_check)
++    try:
++        with pytest.raises((TypeError,LLMCallException)):
++            instance.validate_output('Growth is 7%.','Growth is 7%.')
++        # SDK parsing fails before the boundary can observe parsed usage/content.
++        # Retain an error and request start, without fabricating a raw count.
++        assert len(calls)==instance.boundary.calls==1
++        assert instance.diagnostics['responses']==[]
++        assert instance.diagnostics['error_type'] in ('TypeError','LLMCallException')
++        assert identities==[{'require_resident':False},{'require_resident':True}]
++    finally:
++        asyncio.get_event_loop().run_until_complete(instance._framework.aclose())

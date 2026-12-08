@@ -1,0 +1,17 @@
+ M docs/concurrency/c-qwen-safety-handoff.md
+ M docs/concurrency/workstream-a.md
+ M src/pilot/subtasks/_qwen_judge_identity.py
+ M src/pilot/subtasks/_qwen_safety.py
+ M src/pilot/subtasks/qualification_runner.py
+ M tests/test_qwen_safety_handoff.py
+?? docs/concurrency/qwen-qualification-profile.md
+?? reports/workstream-c/qwen-offline-integration-2026-12-03/
+?? reports/workstream-c/qwen-review-repairs-2026-12-08/
+?? reports/workstream-c/qwen-safety-repair-2026-12-03/
+?? scripts/audit_qwen_prompt_assets.py
+?? scripts/prepare_qwen_counter_assets.py
+?? src/pilot/subtasks/_qwen_prompt_admission.py
+?? src/pilot/subtasks/_qwen_qualification.py
+?? tests/test_qwen_prompt_admission.py
+?? tests/test_qwen_prompt_assets.py
+?? tests/test_qwen_qualification_integration.py

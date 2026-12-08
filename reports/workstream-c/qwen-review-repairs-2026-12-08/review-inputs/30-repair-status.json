@@ -1,0 +1,59 @@
+{
+  "status": "Offline repair checks and preservation passed; final repaired-revision review pending; actual quality held",
+  "purpose": "Repair all three findings in the completed integrated Astra review",
+  "owner": "root under the existing offline Qwen integration grant; no delegation",
+  "passes": [
+    {
+      "behavior": "A callback could carry another case, question or artifact directory",
+      "change": "Bind LocalSafety to admitted case, exact validated plan query and resolved ledger output before Store/client creation",
+      "checks": "six mismatches across generic/Qwen profiles; equivalent directory; zero starts"
+    },
+    {
+      "behavior": "A contract-only ledger could select a generic safety callback",
+      "change": "Reject partial frozen judge pairs for every callback type",
+      "checks": "four partial pairs; default generic path retained"
+    },
+    {
+      "behavior": "A YES response with contradictory input-token usage could pass",
+      "change": "Retain and compare positive native input counts; reject contradiction/malformed fields; label absent/default-zero unavailable",
+      "checks": "native parser conventions, cached tokens, raw completion retention and post-failure identity"
+    }
+  ],
+  "targeted_final": {
+    "passed": 115,
+    "warnings": 69,
+    "seconds": 17.67
+  },
+  "targeted_prior": {
+    "passed": 114,
+    "failed": 1,
+    "reason": "Explicit null input count in a usage object reached framework statistics; now rejected before that path"
+  },
+  "isolated_final": {
+    "passed": 12,
+    "scope": "AST-extracted definitions and installed parser methods with stdlib stand-ins; supplementary only"
+  },
+  "pip_check": "No broken requirements found.",
+  "environment_correction": "Python 3.12.10 is installed at the original path. Sandbox access denial caused the misleading No Python launcher message. Version and tests work with required tool permission; no reinstall or environment change.",
+  "actual_model_calls": 0,
+  "generation": "held; previous allowances closed",
+  "source_sha256": {
+    "src/pilot/subtasks/qualification_runner.py": "e54d33745910d4a64e26aec4a3e4e9a08ec3aff75ec5f14fdce52ae4841f928c",
+    "src/pilot/subtasks/_qwen_safety.py": "4d4427ee3be07a830797c2bdc0e3f9a632d159f6ee6dd700c1d0135eca69e6ad",
+    "tests/test_qwen_safety_handoff.py": "0794d10c417dafc480eb9ecee0fe15209be2ec21f58cb1b61627768cb4037163",
+    "tests/test_qwen_qualification_integration.py": "226181739741bc7561e45650918d598b3949f30c8d30b5a165169e3118b67f84"
+  },
+  "full_offline": {
+    "tests": "2231",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "time": "505.805",
+    "warnings": 131
+  },
+  "diff_check_exit_code": 0,
+  "integrity_final": "integrity-final.json",
+  "actual_model_quality": "unqualified; generation held",
+  "owner_acceptance": "historical judgments unchanged; no new generated output",
+  "production_qualification": "incomplete"
+}

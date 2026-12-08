@@ -1,0 +1,23 @@
+{
+  "previous_40_snapshot_inputs_unchanged": true,
+  "previous_reviewed_production_files_unchanged": [
+    "src/pilot/subtasks/qualification_runner.py",
+    "src/pilot/subtasks/qualification.py",
+    "src/pilot/subtasks/_qwen_qualification.py",
+    "src/pilot/subtasks/_qwen_safety.py",
+    "src/pilot/subtasks/_qwen_prompt_admission.py",
+    "src/pilot/subtasks/_qwen_judge_identity.py",
+    "src/pilot/subtasks/_qwen_source_support.txt",
+    "src/utils/guardrails_runner.py",
+    "src/pilot/subtasks/runner.py",
+    "src/pilot/subtasks/_handoff.py"
+  ],
+  "new_implementation_files": [
+    "scripts/diagnose_qwen_native_render.py",
+    "tests/test_qwen_native_render.py"
+  ],
+  "versions_constraints_changed": false,
+  "live_attempts": 0,
+  "grant_present": false,
+  "native_output_present": false
+}

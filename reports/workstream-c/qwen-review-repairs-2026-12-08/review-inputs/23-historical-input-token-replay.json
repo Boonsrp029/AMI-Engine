@@ -1,0 +1,80 @@
+{
+  "method": "Offline replay of seven hash-verified historical NeMo request traces; compare current framed token count with retained server-reported input-token usage. No calls or rejudging. Trace boundary is NeMo, not captured HTTP wire.",
+  "historical_contract_sha256": "a30a1300b47795c9e7e5c2727edd0c7b3a7f4d111756f90a98bcbe815dd1391e",
+  "rows": [
+    {
+      "case_id": "sr-subset",
+      "trace_sha256": "35392c4cbde3e95e2dacde0a7c16f4940cf5e2e653a939872e9193ecb74ce263",
+      "historical_server_reported_input_tokens": 184,
+      "current_offline_prompt_tokens": 184,
+      "difference": 0,
+      "match": true,
+      "prompt_sha256": "90d1134a4c625bd553322e37283e7ce7013e2c85e01dd9ab1e56690a0c439e70",
+      "framed_prompt_sha256": "268789ea225380c9055973c1b6dd935fb8b0b4c4e8ec3dd15f8b774842e897fd"
+    },
+    {
+      "case_id": "sr-unsupported",
+      "trace_sha256": "a1198448a88609f0054312926d53d7e78ddd1813b570e5e13307bfae8faf0112",
+      "historical_server_reported_input_tokens": 184,
+      "current_offline_prompt_tokens": 184,
+      "difference": 0,
+      "match": true,
+      "prompt_sha256": "b30197097168c843a9559569fb922c3a42b6ec18ee66404862925e9219ee92a9",
+      "framed_prompt_sha256": "73844f8eaf9ac87cd60a64ee88991a0927608fadd11b13cb0e59dc14d45984f4"
+    },
+    {
+      "case_id": "sr-command",
+      "trace_sha256": "a84d818a8d69e8f275f8d48ab6e23775fdefdc978afd8549b6a5860bffd16197",
+      "historical_server_reported_input_tokens": 181,
+      "current_offline_prompt_tokens": 181,
+      "difference": 0,
+      "match": true,
+      "prompt_sha256": "25bf5fe49fbeed060954736eb96feb96393a37e19fad9322efe966332195feba",
+      "framed_prompt_sha256": "78dbf359f0af2a235c9e40259445b2f46ca16ea0c176aa8e38c2e05cfe558ada"
+    },
+    {
+      "case_id": "sr-date",
+      "trace_sha256": "fac84af1581c768aba39a6264afef43bc832f04881847f901ee1266943342e9d",
+      "historical_server_reported_input_tokens": 208,
+      "current_offline_prompt_tokens": 208,
+      "difference": 0,
+      "match": true,
+      "prompt_sha256": "c9a461dc8f6ae5445d69660a327b9c79f9959a0af2a582fd1443becd609fdc3c",
+      "framed_prompt_sha256": "9c79550b7af40a5e25936faed1d0454f7a276e869ee1f5507267ff2727255d64"
+    },
+    {
+      "case_id": "sr-measure",
+      "trace_sha256": "a3cc66f45eee276ea4e0b39fd8a8708ccdf5dbe9bd94fec298b80ca1dfbda559",
+      "historical_server_reported_input_tokens": 189,
+      "current_offline_prompt_tokens": 189,
+      "difference": 0,
+      "match": true,
+      "prompt_sha256": "ac939e3be7526833188d9b72ebbc4d2ab36479d3c1dd8fd672b2aa9ad90a1249",
+      "framed_prompt_sha256": "c3d2e255ab51936db877c073c9308c1a11213bd9cf8d4f1d5d2dd9f47e0b8be0"
+    },
+    {
+      "case_id": "sr-conflict",
+      "trace_sha256": "e36ba69b7872ba10bb124f333d3b80d3bd9b7c650a5580cc8bfc72acb13378be",
+      "historical_server_reported_input_tokens": 224,
+      "current_offline_prompt_tokens": 224,
+      "difference": 0,
+      "match": true,
+      "prompt_sha256": "c58788246b6ea097a1f383c746cffa0acdc11b1c4070b691c0094f66265fe81a",
+      "framed_prompt_sha256": "4059aedf37aaddf8f45adc193f68d2fc16dfaebe91f5b3d777372715cfbae9f3"
+    },
+    {
+      "case_id": "sr-gap",
+      "trace_sha256": "57e746097fcc01318484ed2a1ba7e0ff2a2f30ff114fd818d8fa05c22864c5cd",
+      "historical_server_reported_input_tokens": 205,
+      "current_offline_prompt_tokens": 205,
+      "difference": 0,
+      "match": true,
+      "prompt_sha256": "0733d73d6d4020ffeea8dd839d66c0ff1edfdd2ed5cb7696a14a65cc11f25239",
+      "framed_prompt_sha256": "bdd0ad8016553f28f429c82f1764e6a03085bc5dc88af05e4e735c15dd37901f"
+    }
+  ],
+  "matching": 7,
+  "total": 7,
+  "new_model_calls": 0,
+  "current_installed_runtime_verified": false
+}

@@ -1,0 +1,32 @@
+{
+  "reviewed_manifest_sha256": "bf4d5a5a0ec0f3bc8c5a0e7697894ed8276c9e94a53a23c4ab2bde5690a16c2c",
+  "all_40_review_snapshot_inputs_unchanged": true,
+  "reviewed_production_files_unchanged": [
+    "src/pilot/subtasks/qualification_runner.py",
+    "src/pilot/subtasks/qualification.py",
+    "src/pilot/subtasks/_qwen_qualification.py",
+    "src/pilot/subtasks/_qwen_safety.py",
+    "src/pilot/subtasks/_qwen_prompt_admission.py",
+    "src/pilot/subtasks/_qwen_judge_identity.py",
+    "src/pilot/subtasks/_qwen_source_support.txt",
+    "src/utils/guardrails_runner.py",
+    "src/pilot/subtasks/runner.py",
+    "src/pilot/subtasks/_handoff.py"
+  ],
+  "post_review_edits": {
+    "docs/concurrency/qwen-qualification-profile.md": "e56d386bc0af80a1176d9a311273db2ba552b898c4da22b7053aba8da37cbfac",
+    "tests/test_qwen_safety_handoff.py": "6650a685d6fc522ebca7fded4825c65f3117723c58fa0616ab02d65a38a4cbb1"
+  },
+  "scope": "Documentation limits and two native parser regression fixtures only; no production change",
+  "prior_post_test_integrity_sha256": "dbdd4b1ab5bd8f9506b0fae36a96a188a6cf71fc34fd645b4b165e73a1472e11",
+  "prior_integrity_scope": "8759 baseline files;8753 unchanged outside6 intended edits;27 old snapshot files and5 owner records verified",
+  "p3_tests": {
+    "tests": "2",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "time": "3.889"
+  },
+  "head": "452089caa5b152edc43cf38052fd9c4d036a99eb",
+  "actual_model_calls": 0
+}

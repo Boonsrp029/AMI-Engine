@@ -1,0 +1,28 @@
+{
+  "tracked_count": 8756,
+  "unchanged_count": 8752,
+  "changed": {
+    "docs/concurrency/c-qwen-safety-handoff.md": {
+      "before": "61edc073e42e889887326787dff0d8d96d0f02ca79e0802262a3fd9591ddca9a",
+      "after": "43e27fc7d319f9eaa2a34d164dceb4825c6ebd16f384feb30993c3beec071a22"
+    },
+    "src/pilot/subtasks/_qwen_judge_identity.py": {
+      "before": "702935f4ca0ea75b1e430213a50bd04b8833f06075e9537884dccdd6e03516b7",
+      "after": "9e5a9d98b55000d272b59785b9d0ff60ab4748d2e046adc15767412ca4f55eee"
+    },
+    "src/pilot/subtasks/_qwen_safety.py": {
+      "before": "6de7c4f0a0a4944f7c93c0be655d8211106b3708a82808e0c11a3fddda7546d9",
+      "after": "3f0e3b167bdb7029aa1e74c6073207c09e91591fbe02134cfb146155a42f1b1f"
+    },
+    "tests/test_qwen_safety_handoff.py": {
+      "before": "88b19526e0d6f63f23754572af22052add92acd178b7763e065ef2907599d8bf",
+      "after": "1222d959d44ee40e52e3c9d4f29afb1280512b2e707c8a4db7e7aded7b3a6a97"
+    }
+  },
+  "missing": [],
+  "unexpected_changes": [],
+  "frozen_astra_v2_snapshot_unchanged": true,
+  "requirements_unchanged": true,
+  "head_unchanged": true,
+  "passed": true
+}

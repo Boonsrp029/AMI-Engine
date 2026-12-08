@@ -1,0 +1,72 @@
+{
+  "schema": "ami-qwen-render-preflight-v1",
+  "case_ids": [
+    "qr-p01",
+    "qr-p02"
+  ],
+  "limits": {
+    "render_posts": 2,
+    "identity_requests": 16,
+    "main_workflow_calls": 0,
+    "nemo_invocations": 0,
+    "intended_completion_calls": 0,
+    "maximum_inference_capable_posts": 2,
+    "maximum_unexpected_output_tokens": 64,
+    "seconds_per_attempt": 90,
+    "cleanup_seconds": 5,
+    "maximum_wall_seconds": 195,
+    "retries": 0,
+    "warmups": 0
+  },
+  "runtime_version": "0.40.19",
+  "judge_identity": {
+    "provider": "ollama",
+    "model": "ami-qwen3.5-judge-4k",
+    "digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+    "endpoint": "http://localhost:11434"
+  },
+  "model_parameters": {
+    "num_ctx": 4096,
+    "num_predict": 32,
+    "temperature": 0.001,
+    "presence_penalty": 1.5,
+    "top_k": 20,
+    "top_p": 0.95
+  },
+  "authorization_reply": "Authorize two Qwen native-render preflights",
+  "project_root": "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine",
+  "output_directory": "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\native-observations-v1",
+  "fixtures": "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\fixtures.json",
+  "asset_path": "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-assets.json",
+  "asset_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+  "metadata_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+  "package_versions": {
+    "Jinja2": "3.1.6",
+    "httpx": "0.28.1",
+    "nemoguardrails": "0.23.0",
+    "tokenizers": "0.23.1"
+  },
+  "input_sha256": {
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\scripts\\diagnose_qwen_native_render.py": "95a9acded4ce657a56e92f4e3a03d8c2a178e23df0b2d6007442474fecb1b43c",
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\tests\\test_qwen_native_render.py": "5c81d70d8d6260a84ebdb1b42bb53541ef4ba4cd4f9d290a560cafaec4ca1f7d",
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\fixtures.json": "4553760c8353f2e632f34d8f6734e7820173d1780b3ff0b278e7c690755a2c1e",
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-assets.json": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\_qwen_judge_identity.py": "f94d1181089def3da7d8c3b4e5bc4c8e65203b3996975d9303b9fac4cb9368a2",
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\_qwen_prompt_admission.py": "957ea6c8bc38050893e2997200f7327572c19d7ca6c05f55931465f039a72f84",
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\_qwen_safety.py": "4d4427ee3be07a830797c2bdc0e3f9a632d159f6ee6dd700c1d0135eca69e6ad",
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\src\\pilot\\subtasks\\_qwen_source_support.txt": "a27d5aa66ef5637c7ad6dd3e52404eaeea30f7ef55e0b2d505ee552fd2b8f442",
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\scripts\\diagnose_membership_grounding.py": "330b17c38e8b984a1f02c2045e8d3110cdd8083609cbd10194845095c58ee5ce",
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\reference-manifest.json": "47d324d4d008b0c589f74e5187418585f662cf1d6c4379719b9e239b8af95e4d",
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\references\\api-types.go": "e1924ee5e34d215484f99df1660e3bdf4c53ea0f76260bd99a7587e36409e46b",
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\references\\middleware-openai.go": "0ed9b45187eae0b3149610160da5085eea7de098909950798d082a43f721aa19",
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\references\\openai.go": "09156ca7867181c1997862eccaa6d353e1703ded39c764ba6a045d0a80f58de7",
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\references\\qwen35.go": "69bca99b53a3db8d599bb9ec8eadf65ce9a72868566a89bfac44d31fe3b565e0",
+    "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\references\\routes.go": "e2caec2f6b041342f33dda8b3fed43f5936408a066dcc626b45bedd13e8b42ae"
+  },
+  "purpose": "Obtain two current-origin native rendered prompt observations only; no token-count/quality qualification",
+  "upstream_version_reference": "0.40.19; installed server version not yet inspected",
+  "non_authorization": "A contract-shaped record is not user authorization; all live model/server access held",
+  "supersedes_unexecuted_contract_sha256": "cd76ef5a6f193d848f25260c6850e1dcc8839458b99edc4dd5ed641f4892b7f8",
+  "supersession_reason": "Make offline tests self-contained and independent of ignored reports/local model assets. Runtime controller and declared limits unchanged; no execution grant or live attempt.",
+  "contract_sha256": "c3f178faa08ea8c98e6fd47ab8681e63e4c179dac29aa891dc27aab1d9be78b9"
+}

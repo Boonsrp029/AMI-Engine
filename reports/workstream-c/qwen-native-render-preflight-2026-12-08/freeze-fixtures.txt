@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\Learning for jobs\Autonomous-Market-Intelligence-Engine-main\AMI-Engine\reports\workstream-c\qwen-native-render-preflight-2026-12-08\freeze_fixtures.py", line 4, in <module>
+    from src.pilot.subtasks._qwen_safety import _expected_prompt
+ModuleNotFoundError: No module named 'src'

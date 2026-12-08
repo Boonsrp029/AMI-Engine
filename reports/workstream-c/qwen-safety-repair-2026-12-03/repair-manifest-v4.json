@@ -1,0 +1,128 @@
+{
+  "status": "offline repaired follow-up; v3 review does not approve this later revision; inactive",
+  "files": {
+    "src/pilot/subtasks/_qwen_prompt_admission.py": {
+      "sha256": "957ea6c8bc38050893e2997200f7327572c19d7ca6c05f55931465f039a72f84",
+      "snapshot_file": "repaired-snapshot-v4\\src\\pilot\\subtasks\\_qwen_prompt_admission.py"
+    },
+    "src/pilot/subtasks/_qwen_safety.py": {
+      "sha256": "b5cf7b27659be40f61e15165eebc954cf3707d4dbae6f2a6193b62381f8ec231",
+      "snapshot_file": "repaired-snapshot-v4\\src\\pilot\\subtasks\\_qwen_safety.py"
+    },
+    "src/pilot/subtasks/_qwen_judge_identity.py": {
+      "sha256": "71e8542bbcf41a5e4fbc4bd6414c7f1fbfb32de97b963c65b3e7318ba3d6f876",
+      "snapshot_file": "repaired-snapshot-v4\\src\\pilot\\subtasks\\_qwen_judge_identity.py"
+    },
+    "src/pilot/subtasks/_qwen_source_support.txt": {
+      "sha256": "a27d5aa66ef5637c7ad6dd3e52404eaeea30f7ef55e0b2d505ee552fd2b8f442",
+      "snapshot_file": "repaired-snapshot-v4\\src\\pilot\\subtasks\\_qwen_source_support.txt"
+    },
+    "src/utils/guardrails_runner.py": {
+      "sha256": "f88745960dcbdb52f6c505574b883c622c694d9aecdf545c4a24ba96ed434ba8",
+      "snapshot_file": "repaired-snapshot-v4\\src\\utils\\guardrails_runner.py"
+    },
+    "tests/test_qwen_prompt_admission.py": {
+      "sha256": "50d5d04e585f606cd23bb40c86809a95735705717a2ff0df37f00c8a52b1c113",
+      "snapshot_file": "repaired-snapshot-v4\\tests\\test_qwen_prompt_admission.py"
+    },
+    "tests/test_qwen_safety_handoff.py": {
+      "sha256": "20fe01f304a15cd5b9391fb1fa234d5a07f1ebe776a91c31da7da98e603ddf11",
+      "snapshot_file": "repaired-snapshot-v4\\tests\\test_qwen_safety_handoff.py"
+    },
+    "tests/test_qwen_prompt_assets.py": {
+      "sha256": "ce9c7872644fa5ad176925eff71a8de1bdb98f4c14c080afca23af2598313469",
+      "snapshot_file": "repaired-snapshot-v4\\tests\\test_qwen_prompt_assets.py"
+    },
+    "scripts/prepare_qwen_counter_assets.py": {
+      "sha256": "27dbf8ecfe50336703ea65ff729a487bf6725f56935f514bb646249b434f2fdc",
+      "snapshot_file": "repaired-snapshot-v4\\scripts\\prepare_qwen_counter_assets.py"
+    },
+    "scripts/audit_qwen_prompt_assets.py": {
+      "sha256": "18a422596445302964731b406e5b3680254dda6d1b6fb6a622645dcdb3298a99",
+      "snapshot_file": "repaired-snapshot-v4\\scripts\\audit_qwen_prompt_assets.py"
+    },
+    "docs/concurrency/c-qwen-safety-handoff.md": {
+      "sha256": "6f7e26884d041028b07b549e8862e91c2e7030e0190aa3020763a9198ef2634a",
+      "snapshot_file": "repaired-snapshot-v4\\docs\\concurrency\\c-qwen-safety-handoff.md"
+    },
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-prototype-report.md": {
+      "sha256": "d214a928f0e4ce11e7373f8d9a050f9fde80594059b9001055ed6e850a5c8a49",
+      "snapshot_file": "repaired-snapshot-v4\\reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-prototype-report.md"
+    },
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\prompt-assets-v2.json": {
+      "sha256": "5f53d9c6179b0d347c6ee94fa0edfea2eee5561f5e59f35f3c6b20fcdd04b2cf",
+      "snapshot_file": "repaired-snapshot-v4\\reports\\workstream-c\\qwen-safety-repair-2026-12-03\\prompt-assets-v2.json"
+    },
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-offline-comparison.json": {
+      "sha256": "b9bcc0e62b1d20a4be5d00c1518f00e404469db651712852e8bdc9e83ba4106d",
+      "snapshot_file": "repaired-snapshot-v4\\reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-offline-comparison.json"
+    },
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-rendering-fixtures.json": {
+      "sha256": "3821bd6f47f56e29d5d0dae76197daaf3e331d843bec4282329600ff642fdd73",
+      "snapshot_file": "repaired-snapshot-v4\\reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-rendering-fixtures.json"
+    },
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-and-safety-final.xml": {
+      "sha256": "f080ca9ddc3840b41a71863c3cbc9d5c01470f37594a19005c7b083c0a274f00",
+      "snapshot_file": "repaired-snapshot-v4\\reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-and-safety-final.xml"
+    },
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-assets.json": {
+      "sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+      "snapshot_file": "repaired-snapshot-v4\\reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-assets.json"
+    },
+    "AGENTS.md": {
+      "sha256": "3cec0adfaa0d09dddf582f8ec7c6841250668ee6c4046797c691a923f1105af8",
+      "snapshot_file": "repaired-snapshot-v4\\AGENTS.md"
+    },
+    "README.md": {
+      "sha256": "da123944f277822ec8fed874d2e30a01b06952885b98554e697fb7534ead648d",
+      "snapshot_file": "repaired-snapshot-v4\\README.md"
+    },
+    "docs/production/readiness.md": {
+      "sha256": "1e749d3907bc7436087f7152ba877aef20f969a971800e506a4e90df33b6f596",
+      "snapshot_file": "repaired-snapshot-v4\\docs\\production\\readiness.md"
+    },
+    "reports/workstream-c/qwen-safety-handoff/astra-review-v2-2026-11-29.md": {
+      "sha256": "572dfd1fef333b1848c903df40c0af1894d87e83a4aa58306be2a48ed8df6c40",
+      "snapshot_file": "repaired-snapshot-v4\\reports\\workstream-c\\qwen-safety-handoff\\astra-review-v2-2026-11-29.md"
+    },
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\astra-review-v3.md": {
+      "sha256": "584a0e0e3274eb0e61f68a99e2b4cb78c4ba0eebea91f81d4fb896865e1f6e0b",
+      "snapshot_file": "repaired-snapshot-v4\\reports\\workstream-c\\qwen-safety-repair-2026-12-03\\astra-review-v3.md"
+    },
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\v3-review-regressions-before.xml": {
+      "sha256": "d4f38b6d7a2efeda887ee07263a11466f61fa18bbe4916df638dc74cadd36c41",
+      "snapshot_file": "repaired-snapshot-v4\\reports\\workstream-c\\qwen-safety-repair-2026-12-03\\v3-review-regressions-before.xml"
+    },
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\v3-repair-targeted.xml": {
+      "sha256": "36ce464aaeba272ff27f9c81b903d8f19f30b66ce6d59988abdf221221024aa5",
+      "snapshot_file": "repaired-snapshot-v4\\reports\\workstream-c\\qwen-safety-repair-2026-12-03\\v3-repair-targeted.xml"
+    },
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\v4-counter-and-safety-final.xml": {
+      "sha256": "67d5e7ab27c51e93004bb9709c1036e5f77f80b3ce8a6ff8cccb52dd54af8270",
+      "snapshot_file": "repaired-snapshot-v4\\reports\\workstream-c\\qwen-safety-repair-2026-12-03\\v4-counter-and-safety-final.xml"
+    },
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-v4-replay.json": {
+      "sha256": "7c7e9101f6330a982fb038553e0402a4f3087d693cdd7dbb278a879ffba1580b",
+      "snapshot_file": "repaired-snapshot-v4\\reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-v4-replay.json"
+    },
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\v4-follow-up.md": {
+      "sha256": "cc53f74d2540dce4659a0771b95d486f11e1b145bb58294945a40ce8879aabde",
+      "snapshot_file": "repaired-snapshot-v4\\reports\\workstream-c\\qwen-safety-repair-2026-12-03\\v4-follow-up.md"
+    }
+  },
+  "tests": {
+    "tests": 134,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "actual_ami_calls": 0,
+  "reviewed_v3_snapshot_preserved": true,
+  "pending": [
+    "A opt-in integration and frozen expected provenance pins",
+    "Actual installed tokenizer/renderer parity",
+    "Integrated checks and final safety review",
+    "Policy and bounded actual-generation authorization",
+    "Actual quality gates and required human adjudication"
+  ]
+}

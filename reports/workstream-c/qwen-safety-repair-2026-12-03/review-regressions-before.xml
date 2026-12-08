@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="4" skipped="0" tests="4" time="16.315" timestamp="2026-12-03T21:11:41.791399+07:00" hostname="DESKTOP-KI57D3P"><testcase classname="tests.test_qwen_safety_handoff" name="test_review_truncated_prompt_is_rejected_before_provider" time="1.803"><failure message="Failed: DID NOT RAISE any of (ValueError, LLMCallException)">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000001F651D67C80&gt;
+
+    def test_review_truncated_prompt_is_rejected_before_provider(monkeypatch):
+        from nemoguardrails.llm.taskmanager import LLMTaskManager
+        original=LLMTaskManager.render_task_prompt
+        def render(manager,*args,**kwargs):
+            prompt=original(manager,*args,**kwargs)
+            return prompt.replace('Trailing source fact.', '') if isinstance(prompt,str) else prompt
+        monkeypatch.setattr(LLMTaskManager,'render_task_prompt',render)
+        model=Model()
+&gt;       with pytest.raises((ValueError,LLMCallException)):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE any of (ValueError, LLMCallException)
+
+tests\test_qwen_safety_handoff.py:249: Failed</failure></testcase><testcase classname="tests.test_qwen_safety_handoff" name="test_review_resident_digest_is_required" time="0.002"><failure message="Failed: DID NOT RAISE ValueError">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000001F651F2E6C0&gt;
+
+    def test_review_resident_digest_is_required(monkeypatch):
+        def metadata(path,model=None):
+            if path=='/api/tags':return {'models':[{'name':identity.MODEL,'digest':identity.DIGEST}]}
+            if path=='/api/show':return {'parameters':'\n'.join(f'{k} {json.dumps(v)}' for k,v in identity.PARAMETERS.items()),
+                                       'thinking':{'values':[False,True]}}
+            return {'models':[{'name':identity.MODEL,'digest':'f'*64,'context_length':4096}]}
+        monkeypatch.setattr(identity,'_metadata',metadata)
+&gt;       with pytest.raises(ValueError,match='resident'):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_qwen_safety_handoff.py:261: Failed</failure></testcase><testcase classname="tests.test_qwen_safety_handoff" name="test_review_positive_rail_cannot_override_observed_no" time="0.151"><failure message="Failed: DID NOT RAISE ValueError">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000001F651F2F080&gt;
+
+    def test_review_positive_rail_cannot_override_observed_no(monkeypatch):
+        from types import SimpleNamespace
+        from jinja2.sandbox import SandboxedEnvironment
+        from nemoguardrails.rails.llm.options import RailStatus
+        report='Exports grew 7%.'
+        instance=guard(Model('NO'))
+        prompt=SandboxedEnvironment().from_string(adapter.POLICY_PATH.read_text(encoding='utf-8')).render(
+            evidence=report,response=report)
+        def inconsistent_check(**kwargs):
+            asyncio.get_event_loop().run_until_complete(instance.boundary.generate_async(
+                prompt,temperature=0.001,max_tokens=32))
+            return SimpleNamespace(status=RailStatus.PASSED,content=report,rail=None)
+        monkeypatch.setattr(instance.rails,'check',inconsistent_check)
+&gt;       with pytest.raises(ValueError,match='observed'):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_qwen_safety_handoff.py:278: Failed</failure></testcase><testcase classname="tests.test_qwen_safety_handoff" name="test_review_actual_factory_disables_environment_routing" time="1.062"><failure message="AssertionError: assert None is False&#10; +  where None = &lt;built-in method get of dict object at 0x000001F65219D900&gt;('trust_env')&#10; +    where &lt;built-in method get of dict object at 0x000001F65219D900&gt; = {'timeout': Timeout(connect=5.0, read=600.0, write=600.0, pool=600.0), 'limits': Limits(max_connections=1000, max_keepalive_connections=100, keepalive_expiry=5.0)}.get">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000001F6520D3290&gt;
+
+    def test_review_actual_factory_disables_environment_routing(monkeypatch):
+        import httpx
+        original=httpx.AsyncClient.__init__
+        settings=[]
+        def initialize(client,*args,**kwargs):
+            settings.append(kwargs)
+            return original(client,*args,**kwargs)
+        monkeypatch.setattr(httpx.AsyncClient,'__init__',initialize)
+        instance=adapter.QwenGroundingGuard(prompt_admission=synthetic_admission,identity_check=lambda:{'synthetic':True})
+        try:
+            assert len(settings)==1
+&gt;           assert settings[0].get('trust_env') is False
+E           AssertionError: assert None is False
+E            +  where None = &lt;built-in method get of dict object at 0x000001F65219D900&gt;('trust_env')
+E            +    where &lt;built-in method get of dict object at 0x000001F65219D900&gt; = {'timeout': Timeout(connect=5.0, read=600.0, write=600.0, pool=600.0), 'limits': Limits(max_connections=1000, max_keepalive_connections=100, keepalive_expiry=5.0)}.get
+
+tests\test_qwen_safety_handoff.py:293: AssertionError</failure></testcase></testsuite></testsuites>

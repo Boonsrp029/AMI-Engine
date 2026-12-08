@@ -1,0 +1,219 @@
+--- reviewed/src/pilot/subtasks/qualification_runner.py
++++ repaired/src/pilot/subtasks/qualification_runner.py
+@@ -77,6 +77,12 @@
+         if self.judge_profile is not None or self.judge_contract is not None:
+             from ._qwen_qualification import validate_contract
+             object.__setattr__(self,'_judge_contract_json',validate_contract(self.judge_profile,self.judge_contract))
++
++    def validate_case(self,case_id,output,query):
++        # Bind the artifact and the exact question before clients or Store exist.
++        if (self.case_id!=case_id or self.query!=query
++                or Path(self.output).resolve()!=Path(output).resolve()):
++            raise ValueError('Safety callback differs from admitted case, question or output')
+ 
+     def validate_frozen_judge(self,contract):
+         if (contract.get('judge_profile')!=self.judge_profile
+@@ -151,11 +157,17 @@
+     error = None
+     try:
+         frozen = ledger.contract["cases"][case_id]
++        profile=ledger.contract.get('judge_profile')
++        judge_contract=ledger.contract.get('judge_contract')
++        if (profile is None)!=(judge_contract is None):
++            raise ValueError('Frozen judge profile and contract must be provided together')
+         if isinstance(safety,LocalSafety):
+             safety.validate_frozen_judge(ledger.contract)
+-        elif ledger.contract.get('judge_profile') is not None:
++        elif profile is not None:
+             raise ValueError('Frozen judge profile requires its qualification safety callback')
+         plan = Plan.model_validate_json(json.dumps(frozen["plan"]))
++        if isinstance(safety,LocalSafety):
++            safety.validate_case(case_id,ledger.output,plan.query)
+         verify_identity(ledger.contract["model_snapshot"])
+         remaining = 180 - (time.monotonic() - started)
+         if remaining <= 0:
+--- reviewed/src/pilot/subtasks/_qwen_safety.py
++++ repaired/src/pilot/subtasks/_qwen_safety.py
+@@ -153,11 +153,27 @@
+         content=response.content
+         reasoning=bool(response.reasoning) or bool(isinstance(content,str) and re.search(r'</?think\b',content,re.I))
+         usage=response.usage
+-        valid=not reasoning and not response.tool_calls and response.finish_reason=='stop' and isinstance(content,str)
++        reported=getattr(usage,'input_tokens',None)
++        # The installed OpenAI-compatible parser defaults an absent prompt count
++        # to zero. Neither that default nor absent usage is a measured count.
++        if usage is None or (type(reported) is int and reported==0):
++            status='unavailable'
++        elif type(reported) is not int or reported<0:
++            status='invalid'
++        else:
++            status='matched' if reported==receipt['prompt_tokens'] else 'mismatch'
++        comparison={'status':status,'admitted_prompt_tokens':receipt['prompt_tokens'],
++                    'reported_input_tokens':reported}
++        valid=(not reasoning and not response.tool_calls and response.finish_reason=='stop'
++               and isinstance(content,str) and status not in ('mismatch','invalid'))
+         self.observations.append({'content':content,'reasoning_present':reasoning,'valid_completion':valid,
+-            'finish_reason':response.finish_reason,'usage':{
+-                key:getattr(usage,key,None) for key in ('input_tokens','output_tokens','total_tokens')
+-            } if usage else None})
++            'finish_reason':response.finish_reason,'input_token_comparison':comparison,'usage':{
++                key:getattr(usage,key,None) for key in ('input_tokens','output_tokens','total_tokens','cached_tokens')
++            } if usage is not None else None})
++        if status=='mismatch':
++            raise ValueError('Judge input-token count differs from admission')
++        if status=='invalid':
++            raise ValueError('Invalid judge input-token usage')
+         if not valid:
+             raise ValueError('Invalid judge completion metadata')
+         return response
+--- reviewed/tests/test_qwen_qualification_integration.py
++++ repaired/tests/test_qwen_qualification_integration.py
+@@ -287,3 +287,62 @@
+     draft={'claims':[{'text':'The minimum total payload capacity is 3 kilograms (or 3,000 grams).','source_ids':['s1']}]}
+     assert safety(draft,{'s1':{'content':quote},'s2':{'content':'Unrelated complete source.'}})
+     assert FixedGuard.instances[0].inputs['context']==f'Selected source excerpt:\n{quote}\n\nComplete retrieved evidence:\n{quote}\nUnrelated complete source.'
++
++
++@pytest.mark.parametrize('field',['case_id','query','output'])
++@pytest.mark.parametrize('qwen',[False,True])
++def test_admitted_case_binding_precedes_store_and_identity(tmp_path,monkeypatch,field,qwen):
++    from dataclasses import replace
++    from src.pilot.subtasks import qualification_runner as runner
++    l=ledger(tmp_path)
++    contract=pins(tmp_path) if qwen else None
++    if qwen:bind_test_contract(l,contract)
++    safety=LocalSafety(l.contract['cases']['p01']['plan']['query'],'synthetic-analyst',
++        str(l.output),'p01',model_snapshot=l.contract['model_snapshot'],
++        judge_profile=wiring.PROFILE if qwen else None,judge_contract=contract)
++    wrong={'case_id':'p02','query':'Different question','output':str(tmp_path/'wrong-output')}
++    safety=replace(safety,**{field:wrong[field]})
++    starts=[]
++    def forbidden(*args,**kwargs):
++        starts.append(True)
++        raise AssertionError('No Store or identity client before binding')
++    monkeypatch.setattr(runner,'Store',forbidden)
++    with pytest.raises(ValueError,match='execution gate'):
++        execute_development(l,'p01',FixedTransport(),safety,forbidden)
++    result=json.loads((l.output/'p01.result.json').read_text())
++    assert result['failure_type']=='ValueError'
++    assert result['main_calls']==result['nemo_invocations']==0
++    assert starts==[] and FixedGuard.instances==[]
++    assert not list(tmp_path.rglob('*.safety.json'))
++    assert not list(tmp_path.rglob('*.sqlite3'))
++    assert not (l.output/'p01.review.json').exists()
++
++
++def test_admitted_case_accepts_equivalent_resolved_directory(tmp_path):
++    safety=LocalSafety('Exact question','analyst',str(tmp_path/'child'/'..'),'p01')
++    safety.validate_case('p01',tmp_path,'Exact question')
++
++
++@pytest.mark.parametrize('fields',[
++    {'judge_contract':{}}, {'judge_profile':None,'judge_contract':{}},
++    {'judge_profile':wiring.PROFILE}, {'judge_profile':wiring.PROFILE,'judge_contract':None},
++])
++def test_partial_frozen_pair_cannot_use_generic_callback(tmp_path,monkeypatch,fields):
++    from src.pilot.subtasks import qualification_runner as runner
++    l=ledger(tmp_path)
++    l.contract.update(fields)
++    encoded={k:v for k,v in l.contract.items() if k!='contract_sha256'}
++    l.contract['contract_sha256']=sha(json.dumps(encoded,sort_keys=True,separators=(',',':')).encode())
++    l.grant['contract_sha256']=l.contract['contract_sha256']
++    calls=[]
++    def forbidden(*args,**kwargs):
++        calls.append(True)
++        raise AssertionError('Malformed pair started execution')
++    monkeypatch.setattr(runner,'Store',forbidden)
++    with pytest.raises(ValueError,match='execution gate'):
++        execute_development(l,'p01',FixedTransport(),forbidden,forbidden)
++    result=json.loads((l.output/'p01.result.json').read_text())
++    assert result['failure_type']=='ValueError'
++    assert result['main_calls']==result['nemo_invocations']==0
++    assert calls==[] and FixedGuard.instances==[]
++    assert not list(l.output.glob('*.sqlite3'))
+--- reviewed/tests/test_qwen_safety_handoff.py
++++ repaired/tests/test_qwen_safety_handoff.py
+@@ -32,7 +32,7 @@
+     provider_url=identity.ENDPOINT+'/v1'
+     def __init__(self,content='YES',*,reasoning=None,finish='stop'):
+         self.response=LLMResponse(content=content,reasoning=reasoning,finish_reason=finish,
+-                                 usage=UsageInfo(input_tokens=10,output_tokens=2,total_tokens=12))
++                                 usage=UsageInfo(input_tokens=100,output_tokens=2,total_tokens=102))
+         self.calls=[]
+     async def generate_async(self,prompt,*,stop=None,**kwargs):
+         self.calls.append((prompt,stop,kwargs))
+@@ -464,3 +464,74 @@
+         assert instance.diagnostics['identity_after_error_type']=='ValueError'
+     else:
+         assert instance.diagnostics['identity_after']=={'synthetic':True}
++
++
++@pytest.mark.parametrize('verdict',['YES','NO'])
++def test_confirmed_prompt_count_mismatch_is_retained_and_rejected(verdict):
++    model=Model(verdict)
++    model.response.usage=UsageInfo(input_tokens=10,output_tokens=2,total_tokens=12)
++    instance=guard(model)
++    with pytest.raises((ValueError,LLMCallException)):
++        instance.validate_output('Growth is 7%.','Growth is 7%.')
++    observation=instance.diagnostics['responses'][0]
++    assert not observation['valid_completion']
++    assert observation['content']==verdict and observation['usage']['input_tokens']==10
++    assert observation['input_token_comparison']=={
++        'status':'mismatch','admitted_prompt_tokens':100,'reported_input_tokens':10}
++    assert len(model.calls)==1 and 'identity_after' in instance.diagnostics
++
++
++@pytest.mark.parametrize('usage',[None,UsageInfo()])
++def test_unavailable_input_usage_is_explicit_not_a_match(usage):
++    model=Model()
++    model.response.usage=usage
++    result=guard(model).validate_output('Growth is 7%.','Growth is 7%.')
++    assert result['passed_guardrails']
++    observed=result['judge_diagnostics']['responses'][0]
++    assert observed['input_token_comparison']['status']=='unavailable'
++    if usage is None:
++        assert observed['usage'] is None
++    else:
++        assert observed['usage']['input_tokens']==usage.input_tokens
++
++
++@pytest.mark.parametrize('count',[None,-1,True,100.0,'100'])
++def test_malformed_input_usage_cannot_be_accepted(count):
++    model=Model()
++    model.response.usage=UsageInfo(input_tokens=count)
++    instance=guard(model)
++    with pytest.raises((ValueError,LLMCallException)):
++        instance.validate_output('Growth is 7%.','Growth is 7%.')
++    assert instance.diagnostics['responses'][0]['input_token_comparison']['status']=='invalid'
++
++
++@pytest.mark.parametrize('raw_usage,status',[
++    (None,'unavailable'), ({},'unavailable'), ({'completion_tokens':2},'unavailable'),
++    ({'prompt_tokens':100,'completion_tokens':2,'prompt_tokens_details':{'cached_tokens':40}},'matched'),
++    ({'prompt_tokens':10,'completion_tokens':2},'mismatch'),
++])
++def test_installed_native_parser_usage_conventions_without_network(raw_usage,status):
++    from nemoguardrails.llm.models.openai_chat import OpenAIChatModel
++    from nemoguardrails.llm.clients.base import HTTPResponse
++    # Parsing only: no HTTP client construction, transport, metadata or inference.
++    from types import SimpleNamespace
++    parser=OpenAIChatModel(SimpleNamespace(provider_url=identity.ENDPOINT+'/v1'),
++                           'synthetic-model',provider_name='ollama')
++    body={'choices':[{'message':{'content':'YES'},'finish_reason':'stop'}]}
++    if raw_usage is not None:body['usage']=raw_usage
++    model=Model()
++    model.response=parser._parse_response(HTTPResponse(body=body))
++    instance=guard(model)
++    if status=='mismatch':
++        with pytest.raises((ValueError,LLMCallException)):
++            instance.validate_output('Growth is 7%.','Growth is 7%.')
++        observations=instance.diagnostics['responses']
++    else:
++        result=instance.validate_output('Growth is 7%.','Growth is 7%.')
++        assert result['passed_guardrails']
++        observations=result['judge_diagnostics']['responses']
++    assert observations[0]['input_token_comparison']['status']==status
++    if status=='matched':
++        # Cached input remains part of the complete prompt, not a subtraction.
++        assert observations[0]['usage']['cached_tokens']==40
++        assert observations[0]['input_token_comparison']['reported_input_tokens']==100

@@ -1,0 +1,8 @@
+{
+  "user_grant": "Authorize one Astra repair review",
+  "agent": "/root/qwen_repair_review",
+  "model": "gpt-6.2-astra",
+  "manifest_sha256": "bf4d5a5a0ec0f3bc8c5a0e7697894ed8276c9e94a53a23c4ab2bde5690a16c2c",
+  "scope": "One concise read-only static review of frozen snapshot; no edits, tests, model/server access, activation or extra agents",
+  "generation_authorized": false
+}

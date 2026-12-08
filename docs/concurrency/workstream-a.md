@@ -4,6 +4,13 @@ Workstream A adds a private, opt-in programmatic path for independent read-only 
 
 The shared [ami-subtasks-v1 contract](contract-v1.md) defines the interface for B–F. A caller provides an explicit validated plan; there is no model-based planner. Default retrieval concurrency is two (configurable to one), local model access remains serialized, and concurrent complete analyst requests are outside this scope.
 
+Under the owner's explicit 3 December 2026 transfer, this chat applied the
+specific offline [Qwen qualification profile](qwen-qualification-profile.md).
+It adds an opt-in safety callback path while retaining the original defaults,
+ledger bounds and review/export guarantees. The integrated Windows offline suite
+passes 2,206 tests; no current-runtime qualification or generation is claimed.
+This narrow transfer does not delegate the remaining A work or activate policy.
+
 ## Integration interfaces and ownership
 
 | Owner | Owned implementation / integration interface |

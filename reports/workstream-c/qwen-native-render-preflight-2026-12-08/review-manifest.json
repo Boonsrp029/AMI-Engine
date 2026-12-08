@@ -1,0 +1,146 @@
+{
+  "status": "Frozen inactive controller; safety review and live render grant both pending",
+  "contract_sha256": "87dcec3a464ccdca62ac7fa23e45203578e8dbb9439f76497020152a6110f01f",
+  "files": {
+    "scripts\\diagnose_qwen_native_render.py": {
+      "snapshot_file": "review-inputs/00-diagnose_qwen_native_render.py",
+      "bytes": 16600,
+      "sha256": "2e202e27843ca348655699d3a8e82edde7cd39a3a66f3bf0976cba264595217f"
+    },
+    "tests\\test_qwen_native_render.py": {
+      "snapshot_file": "review-inputs/01-test_qwen_native_render.py",
+      "bytes": 13897,
+      "sha256": "808c85c64a785dcc74e55567845e2026774cdd2eefdf67614efe6ab3699e5411"
+    },
+    "reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\fixtures.json": {
+      "snapshot_file": "review-inputs/02-fixtures.json",
+      "bytes": 6289,
+      "sha256": "4553760c8353f2e632f34d8f6734e7820173d1780b3ff0b278e7c690755a2c1e"
+    },
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-assets.json": {
+      "snapshot_file": "review-inputs/03-counter-assets.json",
+      "bytes": 7968573,
+      "sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d"
+    },
+    "src\\pilot\\subtasks\\_qwen_judge_identity.py": {
+      "snapshot_file": "review-inputs/04-_qwen_judge_identity.py",
+      "bytes": 3700,
+      "sha256": "f94d1181089def3da7d8c3b4e5bc4c8e65203b3996975d9303b9fac4cb9368a2"
+    },
+    "src\\pilot\\subtasks\\_qwen_prompt_admission.py": {
+      "snapshot_file": "review-inputs/05-_qwen_prompt_admission.py",
+      "bytes": 5459,
+      "sha256": "957ea6c8bc38050893e2997200f7327572c19d7ca6c05f55931465f039a72f84"
+    },
+    "src\\pilot\\subtasks\\_qwen_safety.py": {
+      "snapshot_file": "review-inputs/06-_qwen_safety.py",
+      "bytes": 13737,
+      "sha256": "4d4427ee3be07a830797c2bdc0e3f9a632d159f6ee6dd700c1d0135eca69e6ad"
+    },
+    "src\\pilot\\subtasks\\_qwen_source_support.txt": {
+      "snapshot_file": "review-inputs/07-_qwen_source_support.txt",
+      "bytes": 729,
+      "sha256": "a27d5aa66ef5637c7ad6dd3e52404eaeea30f7ef55e0b2d505ee552fd2b8f442"
+    },
+    "scripts\\diagnose_membership_grounding.py": {
+      "snapshot_file": "review-inputs/08-diagnose_membership_grounding.py",
+      "bytes": 10571,
+      "sha256": "330b17c38e8b984a1f02c2045e8d3110cdd8083609cbd10194845095c58ee5ce"
+    },
+    "reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\reference-manifest.json": {
+      "snapshot_file": "review-inputs/09-reference-manifest.json",
+      "bytes": 1261,
+      "sha256": "47d324d4d008b0c589f74e5187418585f662cf1d6c4379719b9e239b8af95e4d"
+    },
+    "reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\references\\api-types.go": {
+      "snapshot_file": "review-inputs/10-api-types.go",
+      "bytes": 47836,
+      "sha256": "e1924ee5e34d215484f99df1660e3bdf4c53ea0f76260bd99a7587e36409e46b"
+    },
+    "reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\references\\middleware-openai.go": {
+      "snapshot_file": "review-inputs/11-middleware-openai.go",
+      "bytes": 40868,
+      "sha256": "0ed9b45187eae0b3149610160da5085eea7de098909950798d082a43f721aa19"
+    },
+    "reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\references\\openai.go": {
+      "snapshot_file": "review-inputs/12-openai.go",
+      "bytes": 29720,
+      "sha256": "09156ca7867181c1997862eccaa6d353e1703ded39c764ba6a045d0a80f58de7"
+    },
+    "reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\references\\qwen35.go": {
+      "snapshot_file": "review-inputs/13-qwen35.go",
+      "bytes": 11201,
+      "sha256": "69bca99b53a3db8d599bb9ec8eadf65ce9a72868566a89bfac44d31fe3b565e0"
+    },
+    "reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\references\\routes.go": {
+      "snapshot_file": "review-inputs/14-routes.go",
+      "bytes": 110364,
+      "sha256": "e2caec2f6b041342f33dda8b3fed43f5936408a066dcc626b45bedd13e8b42ae"
+    },
+    "AGENTS.md": {
+      "snapshot_file": "review-inputs/15-AGENTS.md",
+      "bytes": 12057,
+      "sha256": "3cec0adfaa0d09dddf582f8ec7c6841250668ee6c4046797c691a923f1105af8"
+    },
+    "README.md": {
+      "snapshot_file": "review-inputs/16-README.md",
+      "bytes": 23237,
+      "sha256": "da123944f277822ec8fed874d2e30a01b06952885b98554e697fb7534ead648d"
+    },
+    "docs\\production\\readiness.md": {
+      "snapshot_file": "review-inputs/17-readiness.md",
+      "bytes": 23399,
+      "sha256": "1e749d3907bc7436087f7152ba877aef20f969a971800e506a4e90df33b6f596"
+    },
+    "src\\utils\\guardrails_runner.py": {
+      "snapshot_file": "review-inputs/18-guardrails_runner.py",
+      "bytes": 5330,
+      "sha256": "f88745960dcbdb52f6c505574b883c622c694d9aecdf545c4a24ba96ed434ba8"
+    },
+    "src\\pilot\\subtasks\\qualification.py": {
+      "snapshot_file": "review-inputs/19-qualification.py",
+      "bytes": 5850,
+      "sha256": "3f68c237dd98164b92844a84c746133b55d76218928cd5973b332dae6c8fd9de"
+    },
+    "src\\pilot\\subtasks\\_development_lineage.py": {
+      "snapshot_file": "review-inputs/20-_development_lineage.py",
+      "bytes": 7196,
+      "sha256": "2516b65ecb1960afbe9bff2ca5a33773bec5eb5b4620a04e3e55c54b9200be18"
+    },
+    "reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\contract-v4.json": {
+      "snapshot_file": "review-inputs/21-contract-v4.json",
+      "bytes": 5992,
+      "sha256": "931890df3840727fef4a0c8ae01c310e194a23b0704e7e30f0b0996ac34ad5bc"
+    },
+    "reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\report.md": {
+      "snapshot_file": "review-inputs/22-report.md",
+      "bytes": 7360,
+      "sha256": "c4297aa14d1fb84155802b4ce3c2a28214440552c2968b3f3d978cb1049b7781"
+    },
+    "reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\implementation-plan.md": {
+      "snapshot_file": "review-inputs/23-implementation-plan.md",
+      "bytes": 3329,
+      "sha256": "1cfeeded04e745bbe5b1c69b91f6124674dddc3c4f5445e05d4e7583089ffedb"
+    },
+    "reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\preservation.json": {
+      "snapshot_file": "review-inputs/24-preservation.json",
+      "bytes": 825,
+      "sha256": "b51c46841dff020c134f1043ade93e525a53ade26a4054d0f4e2a083d629ebac"
+    },
+    "reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\offline-frozen.xml": {
+      "snapshot_file": "review-inputs/25-offline-frozen.xml",
+      "bytes": 17250,
+      "sha256": "532b70bd161eec12411d60fabf9db037ee4b4e816ba793447ee63074796e8bf5"
+    },
+    "reports\\workstream-c\\qwen-native-render-preflight-2026-12-08\\socket-blocked-inspect-v4.txt": {
+      "snapshot_file": "review-inputs/26-socket-blocked-inspect-v4.txt",
+      "bytes": 73,
+      "sha256": "6927d6347b81ba7f29b9ccd075fcf8911e124e3f1d256dde6ba555505be65d29"
+    },
+    "reports\\workstream-c\\qwen-review-repairs-2026-12-08\\astra-repair-review.md": {
+      "snapshot_file": "review-inputs/27-astra-repair-review.md",
+      "bytes": 2492,
+      "sha256": "776fc88834a7ef77ddb4810529e38994629edc3de33cda8db5b6f31a27b6d7e0"
+    }
+  }
+}

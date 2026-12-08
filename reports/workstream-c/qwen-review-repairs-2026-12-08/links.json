@@ -1,0 +1,49 @@
+{
+  "resolved": 11,
+  "links": [
+    {
+      "document": "docs\\concurrency\\qwen-qualification-profile.md",
+      "target": "../../reports/workstream-c/qwen-review-repairs-2026-12-08/report.md"
+    },
+    {
+      "document": "docs\\concurrency\\c-qwen-safety-handoff.md",
+      "target": "qwen-qualification-profile.md"
+    },
+    {
+      "document": "docs\\concurrency\\c-qwen-safety-handoff.md",
+      "target": "../../reports/workstream-c/qwen-review-repairs-2026-12-08/report.md"
+    },
+    {
+      "document": "reports\\workstream-c\\qwen-review-repairs-2026-12-08\\report.md",
+      "target": "../qwen-offline-integration-2026-12-03/integrated-astra-review.md"
+    },
+    {
+      "document": "reports\\workstream-c\\qwen-review-repairs-2026-12-08\\report.md",
+      "target": "review-authorization.md"
+    },
+    {
+      "document": "reports\\workstream-c\\qwen-review-repairs-2026-12-08\\report.md",
+      "target": "astra-repair-review.md"
+    },
+    {
+      "document": "reports\\workstream-c\\qwen-review-repairs-2026-12-08\\report.md",
+      "target": "astra-repair-review.md"
+    },
+    {
+      "document": "reports\\workstream-c\\qwen-review-repairs-2026-12-08\\review-authorization.md",
+      "target": "review-manifest.json"
+    },
+    {
+      "document": "reports\\workstream-c\\qwen-review-repairs-2026-12-08\\review-authorization.md",
+      "target": "review-repair.diff"
+    },
+    {
+      "document": "reports\\workstream-c\\qwen-review-repairs-2026-12-08\\review-authorization.md",
+      "target": "report.md"
+    },
+    {
+      "document": "reports\\workstream-c\\qwen-review-repairs-2026-12-08\\review-authorization.md",
+      "target": "integrity-final.json"
+    }
+  ]
+}

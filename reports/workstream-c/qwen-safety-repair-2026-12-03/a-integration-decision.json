@@ -1,0 +1,15 @@
+{
+  "status": "ownership decision pending; no A edits made",
+  "source_sha256": {
+    "src/pilot/subtasks/qualification_runner.py": "4538e0c4b0a6eeeb69902486af1b828cc7b6d6ac2f177b84c8e7fd0a006127ad",
+    "src/pilot/subtasks/qualification.py": "3f68c237dd98164b92844a84c746133b55d76218928cd5973b332dae6c8fd9de",
+    "tests/test_subtask_qualification_runner.py": "a878ed456cd2b396c41e06e925ddacd7023efa175d4cd4e4582e5cf2f69336c7",
+    "docs/concurrency/workstream-a.md": "615dd8cb596a2ad8c45231cd766c42ef252656d08afeba58764301246d596a35",
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\a-integration-decision.md": "2136e8693d11326ff2c2ccd5c8b0f5046eebd0911f629bd038372fdfe85f3ef7",
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\repair-manifest-v4.json": "064a504c733e48ec96826f860bb2b8fc68555e5100f50ab9ddd472c74e9ec42b",
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\historical-input-token-replay.json": "6e7c502f0a28231b1f53f105187e0826c27e32ed245e9a4324525fa0ff56f5b9"
+  },
+  "scope": "Specific offline Qwen integration and checks only; no delegation or model/server access",
+  "existing_owner": "A",
+  "previous_goal_turn": "progress: authorized review, three repaired findings, preserved evidence and historical token replay"
+}

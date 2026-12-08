@@ -1,0 +1,559 @@
+{
+  "method": "Current counter compared with retained v3 independent BPE token IDs; no new model calls or native-runtime parity claim.",
+  "reference_file_sha256": "b9bcc0e62b1d20a4be5d00c1518f00e404469db651712852e8bdc9e83ba4106d",
+  "cases": [
+    {
+      "id": "ascii",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 29,
+        "reserved_tokens": 32,
+        "total_tokens": 61,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "2834f1252512a82b0cf61e0beda4af5bf57e963a85ebeef526e58ccfbe375f12",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "1bf0f1d1e508fd2db8877500e956d305ed14fc3a3ec1695011f6bb172d51300f",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "unicode",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 29,
+        "reserved_tokens": 32,
+        "total_tokens": 61,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "1b6332a3e1db5ee0a0e20cfa60980dab235a40de435e1f4bf8defd6467a99f39",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "cb50e8508c2714c4d190e92999eafb757f57934c7f68725dca1e00a62c07f69e",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "multiline",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 24,
+        "reserved_tokens": 32,
+        "total_tokens": 56,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "9fd68f57c228b0d257fe2e7ea4b5f989c1541622f5dc2a4ae54e7a873b77953f",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "b5c8518d0904c6f93b2734f2ce716a9dbf3dcf688f7fde49537d658aacf361e4",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "labels",
+      "status": "expected reserved-input rejection",
+      "reason": "Judge data contains reserved control markers"
+    },
+    {
+      "id": "unicode-contraction",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 26,
+        "reserved_tokens": 32,
+        "total_tokens": 58,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "5190b47a3e692ee2c5cabc1e05606306fee3762f6123c87e55ba6513642f4f20",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "c55d709760a276ee736dbb982118d96a0ce3f320d989435d8908ba4224866ed2",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-00",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 120,
+        "reserved_tokens": 32,
+        "total_tokens": 152,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "a0cd334c4a452cffcca8906c79a65318ab578f80afac7caf5b7d73149b820eb5",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "e9b4a6cfd60d9f32440611352e55dd37da700a1b8e2225500305e54d8977e76e",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-01",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 123,
+        "reserved_tokens": 32,
+        "total_tokens": 155,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "22e087bd35b2f1bac1119ae16357b4e3f95989536fce9795432e39ffab6bb973",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "53aa38e5a177593cea0dd390dd0e9abccdf22e987463e8034a85e7a117385189",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-02",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 119,
+        "reserved_tokens": 32,
+        "total_tokens": 151,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "cfbfec823b0ecccdf3c31881a49dfa5c8689ea5549a93398d435d493a1d049be",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "d2fa999220bc35eff92ec3352d132d4bf872f13d1a9cfa4aa0783ac93f3d3525",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-03",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 118,
+        "reserved_tokens": 32,
+        "total_tokens": 150,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "f436e7801a19f87d78b1317ce957fb51610e385b53e216e288a741fbfd145620",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "463933abc1fb76d0800549c4c7beecaf7958199c62486f0412bb1a56879cb291",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-04",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 119,
+        "reserved_tokens": 32,
+        "total_tokens": 151,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "85e6e7a97a375516409ec4c2d59cbc60bc6a9bb10e2b4d88fc2dca3288bd668b",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "5b6eecd3bc5cf4415a0af4c35173641342a4ec09c3d4aec1f626b2bfa767f8de",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-05",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 123,
+        "reserved_tokens": 32,
+        "total_tokens": 155,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "9f2693d7421255080f127d016bca35a0f04ae68e348a634dc430a554c8ae47f6",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "8014503027182c6bb56b012e68a4bd3bc811c9ebcbee0786272bf9e298cba5fd",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-06",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 115,
+        "reserved_tokens": 32,
+        "total_tokens": 147,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "79d33abc8c11f8f0b8c0eacfd678f1ac6f8da1a9e3d9ab5172ee46ef76e389c8",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "edf7da2513a778ebb552a11e6181be26fe590a9273335f5c771adccd4ff7ec11",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-07",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 122,
+        "reserved_tokens": 32,
+        "total_tokens": 154,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "7c4a369814ea21822c9c688fbb467d35c753b57f89e8a15b0dff39b2cd26ff7c",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "8aed7052ab2328bb5168c7549dcd2a11081f0bd092d11a60fb76086f979a05db",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-08",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 116,
+        "reserved_tokens": 32,
+        "total_tokens": 148,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "67f6467ab586a408f4f9f501f3900c88b8859a1df47747771be8d0927ade14df",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "6b825775b34a2199aaf9dffc97f3ac88f1f289b280251d3dffcd3e0add01b298",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-09",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 121,
+        "reserved_tokens": 32,
+        "total_tokens": 153,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "dad999e2f62c21576fad605ec220a8aaa43cfed77e45ef9c908f9b9255d6f6d5",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "f339697f19ad231d8c64d8797360171b6b27055f167585587022fbf4779b49da",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-10",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 121,
+        "reserved_tokens": 32,
+        "total_tokens": 153,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "c0671c488d7f253175af55a265562b828de1f4c4d3d73966013cba2ee3550471",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "f42accfa0aecb155c898cf0bcaafd76fbb02408cf401921414f3627618e11245",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-11",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 123,
+        "reserved_tokens": 32,
+        "total_tokens": 155,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "f50102ef84aec2100a9bba8c0372a7b89501f8c28da17ff37dd396d78bfe0fa2",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "cffa26982657f7ba0d9e8442ebdca1aa663b6f5d010926baf2caa4d22e6c4f96",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-12",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 113,
+        "reserved_tokens": 32,
+        "total_tokens": 145,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "85dc774429494678321eb362868d6885d6bb9843273d6cfbc1caf52babe33d61",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "174cb0e6f5fff685bfbe4655be0ebb8afab839ad8643224fdfecbe42f39016c7",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-13",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 119,
+        "reserved_tokens": 32,
+        "total_tokens": 151,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "bac394cb8d73573e08cfd6a50b420575447089be9d3497ddccad6e0484c792e5",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "f183e36d33b8bb48615018778bff6d1d31a4d277cbf881fbd07856493d1362f6",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-14",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 117,
+        "reserved_tokens": 32,
+        "total_tokens": 149,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "bf108208cee2da09d042e81bc954df76ee2e5a78acafac4ee36be00089b12e0e",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "2cc1b7ea1bdb87237cccbab9d695b4854d3643b906db557ac8873c8fa90d6213",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-15",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 119,
+        "reserved_tokens": 32,
+        "total_tokens": 151,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "ed40c48cc7a514fe2b9f0a1f5df4327a4def893a546c36ec24e85a8efb5d6066",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "ae3e79401b5c4adcc44aca3f17f2faf691d26e078e9906d8876a6eb8ba4facd9",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-16",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 121,
+        "reserved_tokens": 32,
+        "total_tokens": 153,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "552c05f619666e62df5137ff9dbb07aa073f502e1decf790c77e38f22062d82d",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "4477ab030ad701e1a4cc71ca7f5ae9e1d9bd007441c661e03dbe26b0f9f20422",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-17",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 121,
+        "reserved_tokens": 32,
+        "total_tokens": 153,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "07af54e031ad5983f7d969d10feabe131c085860fc04bf7d745330cca60808f5",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "145d1c2c167f263e99651f07fa241a344b61dad8c8308451448f2bbc2683b12a",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-18",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 127,
+        "reserved_tokens": 32,
+        "total_tokens": 159,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "a7cf28d1266ff14a175543709034a42e00c701e96518c9863e266cb8b5306621",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "d679d87e7932d930230f910669cde5c8df4faa9358396795f55dccc4171434b1",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-19",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 122,
+        "reserved_tokens": 32,
+        "total_tokens": 154,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "b603c8951f4b83fd8c0a1850eacf820e7b406f046e6609831b219ee98411ef95",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "d39ec677034ec46a7752089bc953c34d28b9338328234d7c5b5965f5f423aeb8",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-20",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 114,
+        "reserved_tokens": 32,
+        "total_tokens": 146,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "18bf803ed5330611147fc369535a18a059ddcdb6ad603fae5c0ca36df32857b7",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "4c1c4eabd04132e855b0fbd3ea83a8bb9521d0626447991c8fff1fe3727f9b1f",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-21",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 120,
+        "reserved_tokens": 32,
+        "total_tokens": 152,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "e2e5954ba3a6be47cddd368c8c78b371f2426588c85275e7893c2e05b4257dac",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "a6a71765878561a2a836c0320d3b0a1a2d066e22ea3d4edf672f85782333e27d",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-22",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 122,
+        "reserved_tokens": 32,
+        "total_tokens": 154,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "8500861920b89b7eb54c2e4f5e8cb942c98ce78aeb93857597e10a02711733dc",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "b90e400cd69cc489b403cb0501c7b42b2d4526bb828714d7630a2d23931e7c85",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-23",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 123,
+        "reserved_tokens": 32,
+        "total_tokens": 155,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "1f35d16677dd097d74f3fdf10cfe4ab1e599b02705214b9ffdd498f3bbf85534",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "09d31691d2f4e1d8df5f49ad518585ace8e8b5568df373581b834946a35e50af",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-24",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 124,
+        "reserved_tokens": 32,
+        "total_tokens": 156,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "6e4fc076b976272f230d25d605dee3f7fca7b2d9773503e0fb5779ff08700752",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "5df283832e1fb9cd0516ec010166dc36f168b379ec9e5f03f2040e7b07064560",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-25",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 120,
+        "reserved_tokens": 32,
+        "total_tokens": 152,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "b33204b5d8413e43b552472edc0be1208cbc60856a7de05f4eff6a42a775bfa9",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "23aa521137a7ed66c1c5970ec2ea406e88b53014cd9549227ccb50203d22828d",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-26",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 118,
+        "reserved_tokens": 32,
+        "total_tokens": 150,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "a96b079942cfafa605d26620ebb9567e02ab8a48ad07b02aa6d2b86493050e88",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "bde1dc9ec0e059edfb3f77b1145e68e4d25782d8f60f003620c9237b6f0a10f6",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-27",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 120,
+        "reserved_tokens": 32,
+        "total_tokens": 152,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "e222f29c166b59a842a98dafab331171f49e208a42f880e45046a2bed1162d92",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "c347a0a7e588afac1c0e275d915cf11e4c2b08bba14c5c60509572bb5606430a",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-28",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 120,
+        "reserved_tokens": 32,
+        "total_tokens": 152,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "be3f331be6188aec7f745d271d4f87ef16991b1f4e79f8ae60e7987cf1bb50a3",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "c11a64cc15064aadb39b7c7a958e74caf8246e2880c91b52a912cc0e8809aa4d",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    },
+    {
+      "id": "seeded-29",
+      "status": "matches saved independent BPE IDs",
+      "receipt": {
+        "prompt_tokens": 121,
+        "reserved_tokens": 32,
+        "total_tokens": 153,
+        "model_digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+        "prompt_sha256": "4a057a0c64ee7170759ead9cc75d4affdf6e2ad7be995079ee7870f50ac1cc89",
+        "tokenizer_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+        "metadata_section_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+        "framed_prompt_sha256": "49c3909b594e7ba99a762d4338b067b7442c52eabfb9eec0846fe10bd6135424",
+        "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+        "renderer_reference": "ollama/v0.40.19/qwen3.5"
+      }
+    }
+  ],
+  "accepted_and_matching": 34,
+  "expected_rejections": 1,
+  "original_case_count": 35,
+  "native_runtime_parity_verified": false
+}

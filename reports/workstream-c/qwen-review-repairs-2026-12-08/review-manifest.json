@@ -1,0 +1,207 @@
+{
+  "status": "frozen repaired revision; follow-up review not yet authorized; no activation",
+  "purpose": "Static follow-up on all three integrated Astra findings; no edits, tests or server access",
+  "files": {
+    "AGENTS.md": {
+      "snapshot_file": "review-inputs/00-AGENTS.md",
+      "bytes": 12057,
+      "sha256": "3cec0adfaa0d09dddf582f8ec7c6841250668ee6c4046797c691a923f1105af8"
+    },
+    "src/pilot/subtasks/qualification_runner.py": {
+      "snapshot_file": "review-inputs/01-qualification_runner.py",
+      "bytes": 10346,
+      "sha256": "e54d33745910d4a64e26aec4a3e4e9a08ec3aff75ec5f14fdce52ae4841f928c"
+    },
+    "src/pilot/subtasks/qualification.py": {
+      "snapshot_file": "review-inputs/02-qualification.py",
+      "bytes": 5850,
+      "sha256": "3f68c237dd98164b92844a84c746133b55d76218928cd5973b332dae6c8fd9de"
+    },
+    "src/pilot/subtasks/_qwen_qualification.py": {
+      "snapshot_file": "review-inputs/03-_qwen_qualification.py",
+      "bytes": 8536,
+      "sha256": "6d21a166b1a12f8e2e848558001b9d0843c5c1820d9125d54fc3b2a6d1b410b5"
+    },
+    "src/pilot/subtasks/_qwen_safety.py": {
+      "snapshot_file": "review-inputs/04-_qwen_safety.py",
+      "bytes": 13737,
+      "sha256": "4d4427ee3be07a830797c2bdc0e3f9a632d159f6ee6dd700c1d0135eca69e6ad"
+    },
+    "src/pilot/subtasks/_qwen_prompt_admission.py": {
+      "snapshot_file": "review-inputs/05-_qwen_prompt_admission.py",
+      "bytes": 5459,
+      "sha256": "957ea6c8bc38050893e2997200f7327572c19d7ca6c05f55931465f039a72f84"
+    },
+    "src/pilot/subtasks/_qwen_judge_identity.py": {
+      "snapshot_file": "review-inputs/06-_qwen_judge_identity.py",
+      "bytes": 3700,
+      "sha256": "f94d1181089def3da7d8c3b4e5bc4c8e65203b3996975d9303b9fac4cb9368a2"
+    },
+    "src/pilot/subtasks/_qwen_source_support.txt": {
+      "snapshot_file": "review-inputs/07-_qwen_source_support.txt",
+      "bytes": 729,
+      "sha256": "a27d5aa66ef5637c7ad6dd3e52404eaeea30f7ef55e0b2d505ee552fd2b8f442"
+    },
+    "src/utils/guardrails_runner.py": {
+      "snapshot_file": "review-inputs/08-guardrails_runner.py",
+      "bytes": 5330,
+      "sha256": "f88745960dcbdb52f6c505574b883c622c694d9aecdf545c4a24ba96ed434ba8"
+    },
+    "src/pilot/subtasks/runner.py": {
+      "snapshot_file": "review-inputs/09-runner.py",
+      "bytes": 11401,
+      "sha256": "0fa7caac4a73e728de6b7875da0d89907e884cb75c883faa5baf725e69bf5815"
+    },
+    "src/pilot/subtasks/_handoff.py": {
+      "snapshot_file": "review-inputs/10-_handoff.py",
+      "bytes": 5290,
+      "sha256": "69fbe56dc78863a590b8348995d3b7a15706a761671e33967fc97ab4f083151c"
+    },
+    "tests/test_qwen_qualification_integration.py": {
+      "snapshot_file": "review-inputs/11-test_qwen_qualification_integration.py",
+      "bytes": 17530,
+      "sha256": "226181739741bc7561e45650918d598b3949f30c8d30b5a165169e3118b67f84"
+    },
+    "tests/test_subtask_qualification_runner.py": {
+      "snapshot_file": "review-inputs/12-test_subtask_qualification_runner.py",
+      "bytes": 8524,
+      "sha256": "a878ed456cd2b396c41e06e925ddacd7023efa175d4cd4e4582e5cf2f69336c7"
+    },
+    "tests/test_qwen_safety_handoff.py": {
+      "snapshot_file": "review-inputs/13-test_qwen_safety_handoff.py",
+      "bytes": 26514,
+      "sha256": "0794d10c417dafc480eb9ecee0fe15209be2ec21f58cb1b61627768cb4037163"
+    },
+    "tests/test_qwen_prompt_admission.py": {
+      "snapshot_file": "review-inputs/14-test_qwen_prompt_admission.py",
+      "bytes": 6121,
+      "sha256": "50d5d04e585f606cd23bb40c86809a95735705717a2ff0df37f00c8a52b1c113"
+    },
+    "docs/concurrency/qwen-qualification-profile.md": {
+      "snapshot_file": "review-inputs/15-qwen-qualification-profile.md",
+      "bytes": 8314,
+      "sha256": "5702179a14146a9041f81e9d207bfee850db8751386236c8787a8999363bfe0d"
+    },
+    "docs/concurrency/c-qwen-safety-handoff.md": {
+      "snapshot_file": "review-inputs/16-c-qwen-safety-handoff.md",
+      "bytes": 16698,
+      "sha256": "bcebc0c1b72c1b29d874668eb904d149a7bd0e1cede0ac1e60738aeecd42d865"
+    },
+    "reports\\workstream-c\\qwen-offline-integration-2026-12-03\\report.md": {
+      "snapshot_file": "review-inputs/17-report.md",
+      "bytes": 4815,
+      "sha256": "6c6adddb82e9824db38840648887855dd145ba28101eb4a8d8cb231b8390c0f6"
+    },
+    "reports\\workstream-c\\qwen-offline-integration-2026-12-03\\validation.json": {
+      "snapshot_file": "review-inputs/18-validation.json",
+      "bytes": 283,
+      "sha256": "78a8e70cb1727fe2b9fe8cf706ddf00ddd33b2fa5b01df13a37923b61206da7d"
+    },
+    "reports\\workstream-c\\qwen-offline-integration-2026-12-03\\integrity.json": {
+      "snapshot_file": "review-inputs/19-integrity.json",
+      "bytes": 1617,
+      "sha256": "3b342a1382cb2a54304cec81a05e0d1c0b02c65fa7428acc4a238523402a55ec"
+    },
+    "reports\\workstream-c\\qwen-offline-integration-2026-12-03\\full-offline.xml": {
+      "snapshot_file": "review-inputs/20-full-offline.xml",
+      "bytes": 366643,
+      "sha256": "29736c9cbd751c3cd98086a904d959791ca38d6fddcde8155a92f1e5c8b7d825"
+    },
+    "reports/workstream-c/qwen-safety-repair-2026-12-03/astra-review-v3.md": {
+      "snapshot_file": "review-inputs/21-astra-review-v3.md",
+      "bytes": 4637,
+      "sha256": "584a0e0e3274eb0e61f68a99e2b4cb78c4ba0eebea91f81d4fb896865e1f6e0b"
+    },
+    "reports/workstream-c/qwen-safety-repair-2026-12-03/prompt-assets-v2.json": {
+      "snapshot_file": "review-inputs/22-prompt-assets-v2.json",
+      "bytes": 12376,
+      "sha256": "5f53d9c6179b0d347c6ee94fa0edfea2eee5561f5e59f35f3c6b20fcdd04b2cf"
+    },
+    "reports/workstream-c/qwen-safety-repair-2026-12-03/historical-input-token-replay.json": {
+      "snapshot_file": "review-inputs/23-historical-input-token-replay.json",
+      "bytes": 3786,
+      "sha256": "6e7c502f0a28231b1f53f105187e0826c27e32ed245e9a4324525fa0ff56f5b9"
+    },
+    "reports/workstream-c/qwen-safety-repair-2026-12-03/counter-assets.json": {
+      "snapshot_file": "review-inputs/24-counter-assets.json",
+      "bytes": 7968573,
+      "sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d"
+    },
+    "README.md": {
+      "snapshot_file": "review-inputs/25-README.md",
+      "bytes": 23237,
+      "sha256": "da123944f277822ec8fed874d2e30a01b06952885b98554e697fb7534ead648d"
+    },
+    "docs/production/readiness.md": {
+      "snapshot_file": "review-inputs/26-readiness.md",
+      "bytes": 23399,
+      "sha256": "1e749d3907bc7436087f7152ba877aef20f969a971800e506a4e90df33b6f596"
+    },
+    "reports/workstream-c/qwen-offline-integration-2026-12-03/integrated-astra-review.md": {
+      "snapshot_file": "review-inputs/27-integrated-astra-review.md",
+      "bytes": 4375,
+      "sha256": "07b6d16bc0aed96d4a4f5ca881f9d9a92147d86971679411f98f85956c2bff4d"
+    },
+    "reports\\workstream-c\\qwen-review-repairs-2026-12-08\\review-repair.diff": {
+      "snapshot_file": "review-inputs/28-review-repair.diff",
+      "bytes": 12001,
+      "sha256": "28ded4e3907a0e10e1f6f1b8b74ce443a59f4d49b00318d0eef0b9608cb36d6b"
+    },
+    "reports\\workstream-c\\qwen-review-repairs-2026-12-08\\report.md": {
+      "snapshot_file": "review-inputs/29-report.md",
+      "bytes": 5950,
+      "sha256": "df793cbd94859af65b48bc7566056992bcca731356e0f2abe28ea62ff07c6c0b"
+    },
+    "reports\\workstream-c\\qwen-review-repairs-2026-12-08\\repair-status.json": {
+      "snapshot_file": "review-inputs/30-repair-status.json",
+      "bytes": 2984,
+      "sha256": "ad1854473139cc0ba53385a762f95cafac0773e733db27b1bed020de8cb77916"
+    },
+    "reports\\workstream-c\\qwen-review-repairs-2026-12-08\\integrity-final.json": {
+      "snapshot_file": "review-inputs/31-integrity-final.json",
+      "bytes": 1657,
+      "sha256": "dbdd4b1ab5bd8f9506b0fae36a96a188a6cf71fc34fd645b4b165e73a1472e11"
+    },
+    "reports\\workstream-c\\qwen-review-repairs-2026-12-08\\targeted-repaired.xml": {
+      "snapshot_file": "review-inputs/32-targeted-repaired.xml",
+      "bytes": 17340,
+      "sha256": "8d845ba6489bf90a240d0354e4c887a58aff4fb2bf0578d3e49bcfe9f6c23c40"
+    },
+    "reports\\workstream-c\\qwen-review-repairs-2026-12-08\\full-offline.xml": {
+      "snapshot_file": "review-inputs/33-full-offline.xml",
+      "bytes": 370288,
+      "sha256": "c4ff8446881d8424046e3aaa1bb4393b8b2c8d575458f35efd9a9f4c3ab31ff0"
+    },
+    "reports\\workstream-c\\qwen-review-repairs-2026-12-08\\pip-check.txt": {
+      "snapshot_file": "review-inputs/34-pip-check.txt",
+      "bytes": 31,
+      "sha256": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf"
+    },
+    "reports\\workstream-c\\qwen-review-repairs-2026-12-08\\targeted.txt": {
+      "snapshot_file": "review-inputs/35-targeted.txt",
+      "bytes": 223712,
+      "sha256": "1b273d60953232da58b93b3ee0679c5dc1a17e7408f27ba1ffa753c0a7a3da10"
+    },
+    "reports\\workstream-c\\qwen-review-repairs-2026-12-08\\isolated_checks.py": {
+      "snapshot_file": "review-inputs/36-isolated_checks.py",
+      "bytes": 8099,
+      "sha256": "4b1a7800869c2dd3ad5ce4dd1850b5629ab74e93aee56b15bcc3020bab208218"
+    },
+    "reports\\workstream-c\\qwen-review-repairs-2026-12-08\\isolated-final.txt": {
+      "snapshot_file": "review-inputs/37-isolated-final.txt",
+      "bytes": 928,
+      "sha256": "c12bbd1cedc0fd092f9fe5e65f3371e9ce92b304f8820f15cd249eb911aa1b2e"
+    },
+    ".venv-pilot-clean/Lib/site-packages/nemoguardrails/llm/models/openai_chat.py": {
+      "snapshot_file": "review-inputs/38-openai_chat.py",
+      "bytes": 12628,
+      "sha256": "ab171ba8792e90f7ec2563bee3de1ae5f15a3afd4735febab72c8cf3e920b72b"
+    },
+    ".venv-pilot-clean/Lib/site-packages/nemoguardrails/types.py": {
+      "snapshot_file": "review-inputs/39-types.py",
+      "bytes": 10465,
+      "sha256": "49deadb1fbc2e846742d6bd8ba49397accb1d8c8cbe317a12e2998b19da5a6f9"
+    }
+  },
+  "prior_review_manifest_sha256": "908cba8bb1c1e135897cc8b1b4f7ea8bd3b76f286535679dd27072e882336191"
+}

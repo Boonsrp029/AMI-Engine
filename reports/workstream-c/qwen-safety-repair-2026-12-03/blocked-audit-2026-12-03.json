@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-03",
+  "blocking_condition": "A integration is reserved under the existing ownership decision; no transfer answer or A implementation has arrived. All inference allowances remain closed.",
+  "consecutive_goal_turns_with_condition": 3,
+  "previous_goal_turn_classification": "no progress: unchanged source and unanswered required decision",
+  "A_files_unchanged": {
+    "src/pilot/subtasks/qualification_runner.py": true,
+    "src/pilot/subtasks/qualification.py": true,
+    "tests/test_subtask_qualification_runner.py": true
+  },
+  "ownership_transfer_received": false,
+  "new_inference_authorization_received": false,
+  "completed_evidence": {
+    "offline_tests": 134,
+    "historical_token_count_matches": "7/7; offline replay, not current-runtime verification",
+    "review": "astra-review-v3.md",
+    "follow_up": "v4-follow-up.md"
+  },
+  "next_action": "Owner authorizes this specific offline Qwen integration in this chat, or A applies the prepared packet; resume the Goal after that decision/state change. No generation is included.",
+  "decision_packet": "a-integration-decision.md"
+}

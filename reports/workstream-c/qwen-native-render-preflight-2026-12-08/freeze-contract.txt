@@ -1,0 +1,1 @@
+{"contract_sha256": "f69b7831940aab1f1e0c6b536144f0a838e9f7c1c4f01eb6fc2e78f912413415", "input_files": 15, "execution_authorized": false}

@@ -1,0 +1,34 @@
+{
+  "baseline_files": 8759,
+  "unchanged": 8753,
+  "changed": [
+    "docs/concurrency/c-qwen-safety-handoff.md",
+    "src/pilot/subtasks/_qwen_safety.py",
+    "src/pilot/subtasks/qualification_runner.py",
+    "tests/test_qwen_safety_handoff.py",
+    "tests/test_qwen_qualification_integration.py",
+    "docs/concurrency/qwen-qualification-profile.md"
+  ],
+  "unexpected_changes": [],
+  "missing": [],
+  "modified_source_sha256": {
+    "docs/concurrency/c-qwen-safety-handoff.md": "e443d78ba78b97c14ee5e43b44fb21f3584bad250f5205c05bbefce4b7642589",
+    "src/pilot/subtasks/_qwen_safety.py": "232c336786a67254cd1c8962cc30824c513deb5c5e7168a01b95fe2f35136970",
+    "src/pilot/subtasks/qualification_runner.py": "e54d33745910d4a64e26aec4a3e4e9a08ec3aff75ec5f14fdce52ae4841f928c",
+    "tests/test_qwen_safety_handoff.py": "d0c3a686e951a97bdd0f18912d829341f0c3416b5dae474c2303326d4512c7dc",
+    "tests/test_qwen_qualification_integration.py": "226181739741bc7561e45650918d598b3949f30c8d30b5a165169e3118b67f84",
+    "docs/concurrency/qwen-qualification-profile.md": "aaba8996331b716462b731afbece77697663ab0afb2e2e7f633d9f404da67dbe"
+  },
+  "frozen_review_manifest_sha256": "908cba8bb1c1e135897cc8b1b4f7ea8bd3b76f286535679dd27072e882336191",
+  "frozen_review_files_verified": 27,
+  "owner_records_verified": 5,
+  "syntax_checked_for_python_312": [
+    "tests/test_qwen_qualification_integration.py",
+    "src/pilot/subtasks/qualification_runner.py",
+    "tests/test_qwen_safety_handoff.py",
+    "src/pilot/subtasks/_qwen_safety.py"
+  ],
+  "checker_runtime": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+  "framework_tests": "blocked: missing Python 3.12.10 base executable",
+  "actual_model_calls": 0
+}

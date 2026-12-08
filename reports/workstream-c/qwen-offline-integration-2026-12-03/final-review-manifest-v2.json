@@ -1,0 +1,154 @@
+{
+  "status": "frozen integrated revision; final review not yet authorized; no activation",
+  "files": {
+    "AGENTS.md": {
+      "sha256": "3cec0adfaa0d09dddf582f8ec7c6841250668ee6c4046797c691a923f1105af8",
+      "bytes": 12057,
+      "snapshot_file": "final-review-inputs\\00-AGENTS.md"
+    },
+    "src/pilot/subtasks/qualification_runner.py": {
+      "sha256": "1b87c0a5adcd50ac008e1f2058e77d8a0fe93c364b2ac9bc0c3c518e174b7d85",
+      "bytes": 9839,
+      "snapshot_file": "final-review-inputs\\01-qualification_runner.py"
+    },
+    "src/pilot/subtasks/qualification.py": {
+      "sha256": "3f68c237dd98164b92844a84c746133b55d76218928cd5973b332dae6c8fd9de",
+      "bytes": 5850,
+      "snapshot_file": "final-review-inputs\\02-qualification.py"
+    },
+    "src/pilot/subtasks/_qwen_qualification.py": {
+      "sha256": "6d21a166b1a12f8e2e848558001b9d0843c5c1820d9125d54fc3b2a6d1b410b5",
+      "bytes": 8536,
+      "snapshot_file": "final-review-inputs\\03-_qwen_qualification.py"
+    },
+    "src/pilot/subtasks/_qwen_safety.py": {
+      "sha256": "b5cf7b27659be40f61e15165eebc954cf3707d4dbae6f2a6193b62381f8ec231",
+      "bytes": 12777,
+      "snapshot_file": "final-review-inputs\\04-_qwen_safety.py"
+    },
+    "src/pilot/subtasks/_qwen_prompt_admission.py": {
+      "sha256": "957ea6c8bc38050893e2997200f7327572c19d7ca6c05f55931465f039a72f84",
+      "bytes": 5459,
+      "snapshot_file": "final-review-inputs\\05-_qwen_prompt_admission.py"
+    },
+    "src/pilot/subtasks/_qwen_judge_identity.py": {
+      "sha256": "f94d1181089def3da7d8c3b4e5bc4c8e65203b3996975d9303b9fac4cb9368a2",
+      "bytes": 3700,
+      "snapshot_file": "final-review-inputs\\06-_qwen_judge_identity.py"
+    },
+    "src/pilot/subtasks/_qwen_source_support.txt": {
+      "sha256": "a27d5aa66ef5637c7ad6dd3e52404eaeea30f7ef55e0b2d505ee552fd2b8f442",
+      "bytes": 729,
+      "snapshot_file": "final-review-inputs\\07-_qwen_source_support.txt"
+    },
+    "src/utils/guardrails_runner.py": {
+      "sha256": "f88745960dcbdb52f6c505574b883c622c694d9aecdf545c4a24ba96ed434ba8",
+      "bytes": 5330,
+      "snapshot_file": "final-review-inputs\\08-guardrails_runner.py"
+    },
+    "src/pilot/subtasks/runner.py": {
+      "sha256": "0fa7caac4a73e728de6b7875da0d89907e884cb75c883faa5baf725e69bf5815",
+      "bytes": 11401,
+      "snapshot_file": "final-review-inputs\\09-runner.py"
+    },
+    "src/pilot/subtasks/_handoff.py": {
+      "sha256": "69fbe56dc78863a590b8348995d3b7a15706a761671e33967fc97ab4f083151c",
+      "bytes": 5290,
+      "snapshot_file": "final-review-inputs\\10-_handoff.py"
+    },
+    "tests/test_qwen_qualification_integration.py": {
+      "sha256": "69db4235254130c368e03dbee257db28fbea957aa40d4623af437dfcdedccdf9",
+      "bytes": 14552,
+      "snapshot_file": "final-review-inputs\\11-test_qwen_qualification_integration.py"
+    },
+    "tests/test_subtask_qualification_runner.py": {
+      "sha256": "a878ed456cd2b396c41e06e925ddacd7023efa175d4cd4e4582e5cf2f69336c7",
+      "bytes": 8524,
+      "snapshot_file": "final-review-inputs\\12-test_subtask_qualification_runner.py"
+    },
+    "tests/test_qwen_safety_handoff.py": {
+      "sha256": "20fe01f304a15cd5b9391fb1fa234d5a07f1ebe776a91c31da7da98e603ddf11",
+      "bytes": 22984,
+      "snapshot_file": "final-review-inputs\\13-test_qwen_safety_handoff.py"
+    },
+    "tests/test_qwen_prompt_admission.py": {
+      "sha256": "50d5d04e585f606cd23bb40c86809a95735705717a2ff0df37f00c8a52b1c113",
+      "bytes": 6121,
+      "snapshot_file": "final-review-inputs\\14-test_qwen_prompt_admission.py"
+    },
+    "docs/concurrency/qwen-qualification-profile.md": {
+      "sha256": "8473563b92d442754db1bbe8744340e306e4183827025d8dcd5442006374f727",
+      "bytes": 6542,
+      "snapshot_file": "final-review-inputs\\15-qwen-qualification-profile.md"
+    },
+    "docs/concurrency/c-qwen-safety-handoff.md": {
+      "sha256": "65d01dac7adef8a03d01e1a9e65466f1a6451531a8a8a6c6c3204d1e88332062",
+      "bytes": 16124,
+      "snapshot_file": "final-review-inputs\\16-c-qwen-safety-handoff.md"
+    },
+    "reports\\workstream-c\\qwen-offline-integration-2026-12-03\\report.md": {
+      "sha256": "6c6adddb82e9824db38840648887855dd145ba28101eb4a8d8cb231b8390c0f6",
+      "bytes": 4815,
+      "snapshot_file": "final-review-inputs\\17-report.md"
+    },
+    "reports\\workstream-c\\qwen-offline-integration-2026-12-03\\validation.json": {
+      "sha256": "78a8e70cb1727fe2b9fe8cf706ddf00ddd33b2fa5b01df13a37923b61206da7d",
+      "bytes": 283,
+      "snapshot_file": "final-review-inputs\\18-validation.json"
+    },
+    "reports\\workstream-c\\qwen-offline-integration-2026-12-03\\integrity.json": {
+      "sha256": "3b342a1382cb2a54304cec81a05e0d1c0b02c65fa7428acc4a238523402a55ec",
+      "bytes": 1617,
+      "snapshot_file": "final-review-inputs\\19-integrity.json"
+    },
+    "reports\\workstream-c\\qwen-offline-integration-2026-12-03\\full-offline.xml": {
+      "sha256": "29736c9cbd751c3cd98086a904d959791ca38d6fddcde8155a92f1e5c8b7d825",
+      "bytes": 366643,
+      "snapshot_file": "final-review-inputs\\20-full-offline.xml"
+    },
+    "reports/workstream-c/qwen-safety-repair-2026-12-03/astra-review-v3.md": {
+      "sha256": "584a0e0e3274eb0e61f68a99e2b4cb78c4ba0eebea91f81d4fb896865e1f6e0b",
+      "bytes": 4637,
+      "snapshot_file": "final-review-inputs\\21-astra-review-v3.md"
+    },
+    "reports/workstream-c/qwen-safety-repair-2026-12-03/prompt-assets-v2.json": {
+      "sha256": "5f53d9c6179b0d347c6ee94fa0edfea2eee5561f5e59f35f3c6b20fcdd04b2cf",
+      "bytes": 12376,
+      "snapshot_file": "final-review-inputs\\22-prompt-assets-v2.json"
+    },
+    "reports/workstream-c/qwen-safety-repair-2026-12-03/historical-input-token-replay.json": {
+      "sha256": "6e7c502f0a28231b1f53f105187e0826c27e32ed245e9a4324525fa0ff56f5b9",
+      "bytes": 3786,
+      "snapshot_file": "final-review-inputs\\23-historical-input-token-replay.json"
+    },
+    "reports/workstream-c/qwen-safety-repair-2026-12-03/counter-assets.json": {
+      "sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+      "bytes": 7968573,
+      "snapshot_file": "final-review-inputs\\24-counter-assets.json"
+    },
+    "README.md": {
+      "source_sha256": "da123944f277822ec8fed874d2e30a01b06952885b98554e697fb7534ead648d",
+      "sha256": "a35cfadc488c37920c429a7e9423d0a70f5c55f4a2c71224f35655e0dfbbb0cf",
+      "bytes": 4015,
+      "snapshot_file": "final-review-inputs\\25-README.md",
+      "excerpt_lines": [
+        1,
+        35
+      ]
+    },
+    "docs/production/readiness.md": {
+      "source_sha256": "1e749d3907bc7436087f7152ba877aef20f969a971800e506a4e90df33b6f596",
+      "sha256": "fb2fff9d595605efd56ff6f5d470415dab054a49308a511aaec4b390e0437bee",
+      "bytes": 3717,
+      "snapshot_file": "final-review-inputs\\26-readiness.md",
+      "excerpt_lines": [
+        1,
+        28
+      ]
+    }
+  },
+  "scope": "Read-only static integrated-Qwen safety review; verify hashes, parse large JSON/XML without dumping; no execution/server access.",
+  "offline_tests": 2206,
+  "inference_calls": 0,
+  "actual_runtime_parity_verified": false
+}

@@ -1,0 +1,9 @@
+{
+  "user_grant": "Authorize one native-render Astra review",
+  "scope": "One read-only static review of28-file frozen snapshot when shared usage permits; no edits/tests/model-server access/activation/extra agents",
+  "manifest_sha256": "49530e22c6ed42aa0da4805303313149b6a994e397c5c5a846ec12da341f3729",
+  "model": "gpt-6.2-astra",
+  "status": "started but interrupted at94% shared usage; same single review unfinished",
+  "live_render_authorized": false,
+  "agent": "/root/native_render_safety_review"
+}

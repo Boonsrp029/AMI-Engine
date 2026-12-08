@@ -1,0 +1,18 @@
+{
+  "status": "offline counter prerequisites prepared; A implementation and runtime parity pending",
+  "source_and_evidence_sha256": {
+    "scripts\\audit_qwen_prompt_assets.py": "18a422596445302964731b406e5b3680254dda6d1b6fb6a622645dcdb3298a99",
+    "tests\\test_qwen_prompt_assets.py": "ce9c7872644fa5ad176925eff71a8de1bdb98f4c14c080afca23af2598313469",
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\prompt-assets.json": "b7683b1ebbb8581e6b09f3bae49ee54e650521dd55813f6e3ede704d04b4e205",
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\prompt-assets-v2.json": "5f53d9c6179b0d347c6ee94fa0edfea2eee5561f5e59f35f3c6b20fcdd04b2cf",
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-rendering-fixtures.json": "3821bd6f47f56e29d5d0dae76197daaf3e331d843bec4282329600ff642fdd73",
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\counter-prerequisites.md": "89162ebcdd633e2ddddf88fbbe0cf5d55694159e0375401de08318a93a729efc",
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\asset-reader.xml": "e69d871ed2ce4c1fc7d3df67a6d2e1ee15fa78677ef47dbb44731a4a13b5f2d0",
+    "reports\\workstream-c\\qwen-safety-repair-2026-12-03\\asset-reader-final.xml": "3691236730dc4308363c5da5da7b0aa74ab99a05ec85716297f9a2f9eeef6a31"
+  },
+  "server_calls": 0,
+  "generation_calls": 0,
+  "model_loads": 0,
+  "goal_complete": false,
+  "owner_review_needed_now": false
+}

@@ -1,0 +1,155 @@
+test_case (__main__.Binding.test_case) ... ERROR
+test_output (__main__.Binding.test_output) ... ERROR
+test_partial_pair (__main__.Binding.test_partial_pair) ... 
+  test_partial_pair (__main__.Binding.test_partial_pair) (present=False) ... FAIL
+  test_partial_pair (__main__.Binding.test_partial_pair) (present=True) ... FAIL
+test_query (__main__.Binding.test_query) ... ERROR
+test_valid (__main__.Binding.test_valid) ... ERROR
+test_invalid (__main__.Usage.test_invalid) ... 
+  test_invalid (__main__.Usage.test_invalid) (count=-1) ... FAIL
+  test_invalid (__main__.Usage.test_invalid) (count=True) ... FAIL
+  test_invalid (__main__.Usage.test_invalid) (count=100.0) ... FAIL
+  test_invalid (__main__.Usage.test_invalid) (count='100') ... FAIL
+test_match (__main__.Usage.test_match) ... ERROR
+test_mismatch (__main__.Usage.test_mismatch) ... FAIL
+test_unavailable (__main__.Usage.test_unavailable) ... ERROR
+
+======================================================================
+ERROR: test_case (__main__.Binding.test_case)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Learning for jobs\Autonomous-Market-Intelligence-Engine-main\AMI-Engine\reports\workstream-c\qwen-review-repairs-2026-12-08\isolated_checks.py", line 18, in test_case
+    with self.assertRaises(ValueError):Safety('q','m','.','wrong').validate_case('case',Path('.'),'q')
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LocalSafety' object has no attribute 'validate_case'
+
+======================================================================
+ERROR: test_output (__main__.Binding.test_output)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Learning for jobs\Autonomous-Market-Intelligence-Engine-main\AMI-Engine\reports\workstream-c\qwen-review-repairs-2026-12-08\isolated_checks.py", line 22, in test_output
+    with self.assertRaises(ValueError):Safety('q','m','wrong','case').validate_case('case',Path('.'),'q')
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LocalSafety' object has no attribute 'validate_case'
+
+======================================================================
+ERROR: test_query (__main__.Binding.test_query)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Learning for jobs\Autonomous-Market-Intelligence-Engine-main\AMI-Engine\reports\workstream-c\qwen-review-repairs-2026-12-08\isolated_checks.py", line 20, in test_query
+    with self.assertRaises(ValueError):Safety('wrong','m','.','case').validate_case('case',Path('.'),'q')
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LocalSafety' object has no attribute 'validate_case'
+
+======================================================================
+ERROR: test_valid (__main__.Binding.test_valid)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Learning for jobs\Autonomous-Market-Intelligence-Engine-main\AMI-Engine\reports\workstream-c\qwen-review-repairs-2026-12-08\isolated_checks.py", line 24, in test_valid
+    Safety('q','m',str(Path('.').resolve()),'case').validate_case('case',Path('.'),'q')
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LocalSafety' object has no attribute 'validate_case'
+
+======================================================================
+ERROR: test_match (__main__.Usage.test_match)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Learning for jobs\Autonomous-Market-Intelligence-Engine-main\AMI-Engine\reports\workstream-c\qwen-review-repairs-2026-12-08\isolated_checks.py", line 54, in test_match
+    self.assertEqual(self.observed[0]['input_token_comparison']['status'],'matched')
+                     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'input_token_comparison'
+
+======================================================================
+ERROR: test_unavailable (__main__.Usage.test_unavailable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Learning for jobs\Autonomous-Market-Intelligence-Engine-main\AMI-Engine\reports\workstream-c\qwen-review-repairs-2026-12-08\isolated_checks.py", line 58, in test_unavailable
+    self.assertEqual(self.observed[0]['input_token_comparison']['status'],'unavailable')
+                     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'input_token_comparison'
+
+======================================================================
+FAIL: test_partial_pair (__main__.Binding.test_partial_pair) (present=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Learning for jobs\Autonomous-Market-Intelligence-Engine-main\AMI-Engine\reports\workstream-c\qwen-review-repairs-2026-12-08\isolated_checks.py", line 38, in test_partial_pair
+    runner['execute_development'](ledger,'case',None,lambda *a:self.fail('callback'),None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "src/pilot/subtasks/qualification_runner.py", line 186, in execute_development
+    ledger.finish(case_id, result)  # Retain failed result before closing allowance.
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Learning for jobs\Autonomous-Market-Intelligence-Engine-main\AMI-Engine\reports\workstream-c\qwen-review-repairs-2026-12-08\isolated_checks.py", line 31, in finish
+    self.assertEqual(result['failure_type'],'ValueError')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'AssertionError' != 'ValueError'
+- AssertionError
++ ValueError
+
+
+======================================================================
+FAIL: test_partial_pair (__main__.Binding.test_partial_pair) (present=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Learning for jobs\Autonomous-Market-Intelligence-Engine-main\AMI-Engine\reports\workstream-c\qwen-review-repairs-2026-12-08\isolated_checks.py", line 38, in test_partial_pair
+    runner['execute_development'](ledger,'case',None,lambda *a:self.fail('callback'),None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "src/pilot/subtasks/qualification_runner.py", line 186, in execute_development
+    ledger.finish(case_id, result)  # Retain failed result before closing allowance.
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Learning for jobs\Autonomous-Market-Intelligence-Engine-main\AMI-Engine\reports\workstream-c\qwen-review-repairs-2026-12-08\isolated_checks.py", line 31, in finish
+    self.assertEqual(result['failure_type'],'ValueError')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'AssertionError' != 'ValueError'
+- AssertionError
++ ValueError
+
+
+======================================================================
+FAIL: test_invalid (__main__.Usage.test_invalid) (count=-1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Learning for jobs\Autonomous-Market-Intelligence-Engine-main\AMI-Engine\reports\workstream-c\qwen-review-repairs-2026-12-08\isolated_checks.py", line 62, in test_invalid
+    with self.assertRaises(ValueError):self.invoke(NS(input_tokens=count))
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_invalid (__main__.Usage.test_invalid) (count=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Learning for jobs\Autonomous-Market-Intelligence-Engine-main\AMI-Engine\reports\workstream-c\qwen-review-repairs-2026-12-08\isolated_checks.py", line 62, in test_invalid
+    with self.assertRaises(ValueError):self.invoke(NS(input_tokens=count))
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_invalid (__main__.Usage.test_invalid) (count=100.0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Learning for jobs\Autonomous-Market-Intelligence-Engine-main\AMI-Engine\reports\workstream-c\qwen-review-repairs-2026-12-08\isolated_checks.py", line 62, in test_invalid
+    with self.assertRaises(ValueError):self.invoke(NS(input_tokens=count))
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_invalid (__main__.Usage.test_invalid) (count='100')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Learning for jobs\Autonomous-Market-Intelligence-Engine-main\AMI-Engine\reports\workstream-c\qwen-review-repairs-2026-12-08\isolated_checks.py", line 62, in test_invalid
+    with self.assertRaises(ValueError):self.invoke(NS(input_tokens=count))
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_mismatch (__main__.Usage.test_mismatch)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Learning for jobs\Autonomous-Market-Intelligence-Engine-main\AMI-Engine\reports\workstream-c\qwen-review-repairs-2026-12-08\isolated_checks.py", line 49, in test_mismatch
+    with self.assertRaises(ValueError):self.invoke(NS(input_tokens=10))
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.012s
+
+FAILED (failures=7, errors=6)

@@ -7,7 +7,7 @@ import time
 import hashlib
 import json
 import os
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 from ..schemas import ResearchRequest
@@ -67,12 +67,43 @@ class LocalSafety:
     case_id: str
     model_snapshot: dict | None = None
     evidence_view: str | None = None
+    judge_profile: str | None = None
+    judge_contract: dict | None = None
+    _judge_contract_json: str | None = field(default=None,init=False,repr=False,compare=False)
 
     def __post_init__(self):
         if self.evidence_view not in (None, CAPACITY_EVIDENCE_FIRST, POWER_EVIDENCE_FIRST):
             raise ValueError("Unsupported qualification safety evidence view")
+        if self.judge_profile is not None or self.judge_contract is not None:
+            from ._qwen_qualification import validate_contract
+            object.__setattr__(self,'_judge_contract_json',validate_contract(self.judge_profile,self.judge_contract))
+
+    def validate_case(self,case_id,output,query):
+        # Bind the artifact and the exact question before clients or Store exist.
+        if (self.case_id!=case_id or self.query!=query
+                or Path(self.output).resolve()!=Path(output).resolve()):
+            raise ValueError('Safety callback differs from admitted case, question or output')
+
+    def validate_frozen_judge(self,contract):
+        if (contract.get('judge_profile')!=self.judge_profile
+                or contract.get('judge_contract')!=self.judge_contract):
+            raise ValueError('Safety callback differs from frozen judge contract')
+        if self.judge_profile is not None:
+            from ._qwen_qualification import validate_contract
+            if validate_contract(self.judge_profile,self.judge_contract)!=self._judge_contract_json:
+                raise ValueError('Qualification judge contract changed after construction')
+            if self.model_snapshot!=contract.get('model_snapshot'):
+                raise ValueError('Safety analyst identity differs from frozen generation identity')
+            pins=self.judge_contract
+            for path,sha in ((pins['asset_path'],pins['asset_sha256']),
+                             (pins['runtime_parity_path'],pins['runtime_parity_sha256'])):
+                if contract['input_sha256'].get(path)!=sha:
+                    raise ValueError('Judge asset/evidence missing from frozen inputs')
 
     def __call__(self, draft, sources):
+        if self.judge_profile is not None:
+            from ._qwen_qualification import run_qwen_safety
+            return run_qwen_safety(self,draft,sources)
         from src.utils.guardrails_runner import GuardrailsRunner
         from src.pilot._model_identity import verify_model
         if self.model_snapshot is not None:
@@ -126,7 +157,17 @@ def execute_development(ledger, case_id, transport, safety, verify_identity):
     error = None
     try:
         frozen = ledger.contract["cases"][case_id]
+        profile=ledger.contract.get('judge_profile')
+        judge_contract=ledger.contract.get('judge_contract')
+        if (profile is None)!=(judge_contract is None):
+            raise ValueError('Frozen judge profile and contract must be provided together')
+        if isinstance(safety,LocalSafety):
+            safety.validate_frozen_judge(ledger.contract)
+        elif profile is not None:
+            raise ValueError('Frozen judge profile requires its qualification safety callback')
         plan = Plan.model_validate_json(json.dumps(frozen["plan"]))
+        if isinstance(safety,LocalSafety):
+            safety.validate_case(case_id,ledger.output,plan.query)
         verify_identity(ledger.contract["model_snapshot"])
         remaining = 180 - (time.monotonic() - started)
         if remaining <= 0:

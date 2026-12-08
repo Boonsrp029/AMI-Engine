@@ -1,0 +1,15 @@
+{
+  "grant": "Authorize this chat\u2019s offline Qwen integration",
+  "scope": "Offline implementation/validation only, no extra agents or model/server access/activation",
+  "sha256": {
+    "src/pilot/subtasks/qualification_runner.py": "4538e0c4b0a6eeeb69902486af1b828cc7b6d6ac2f177b84c8e7fd0a006127ad",
+    "src/pilot/subtasks/qualification.py": "3f68c237dd98164b92844a84c746133b55d76218928cd5973b332dae6c8fd9de",
+    "src/pilot/subtasks/_qwen_safety.py": "b5cf7b27659be40f61e15165eebc954cf3707d4dbae6f2a6193b62381f8ec231",
+    "src/pilot/subtasks/_qwen_judge_identity.py": "71e8542bbcf41a5e4fbc4bd6414c7f1fbfb32de97b963c65b3e7318ba3d6f876",
+    "src/pilot/subtasks/_qwen_prompt_admission.py": "957ea6c8bc38050893e2997200f7327572c19d7ca6c05f55931465f039a72f84",
+    "tests/test_subtask_qualification_runner.py": "a878ed456cd2b396c41e06e925ddacd7023efa175d4cd4e4582e5cf2f69336c7",
+    "requirements.txt": "4bc238785549332a1196ab5954f996890ed12b1370c1834f396ede567af64726",
+    "requirements-serving.txt": "b9f8abc4b20928e4351088a14e17a2a94f6322499fbd794d5ef3ec320bc4e7be",
+    "requirements-etl.txt": "6d987c055f02ff572fc60c1cf87a922fe573ff417641307700d1b3fa6fddee1b"
+  }
+}

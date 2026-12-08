@@ -1,0 +1,25 @@
+{
+  "prior_manifest_sha256": "908cba8bb1c1e135897cc8b1b4f7ea8bd3b76f286535679dd27072e882336191",
+  "files": {
+    "src/pilot/subtasks/qualification_runner.py": {
+      "prior_review_sha256": "1b87c0a5adcd50ac008e1f2058e77d8a0fe93c364b2ac9bc0c3c518e174b7d85",
+      "pre_repair_baseline_sha256": "1b87c0a5adcd50ac008e1f2058e77d8a0fe93c364b2ac9bc0c3c518e174b7d85",
+      "matched": true
+    },
+    "src/pilot/subtasks/_qwen_safety.py": {
+      "prior_review_sha256": "b5cf7b27659be40f61e15165eebc954cf3707d4dbae6f2a6193b62381f8ec231",
+      "pre_repair_baseline_sha256": "b5cf7b27659be40f61e15165eebc954cf3707d4dbae6f2a6193b62381f8ec231",
+      "matched": true
+    },
+    "tests/test_qwen_qualification_integration.py": {
+      "prior_review_sha256": "69db4235254130c368e03dbee257db28fbea957aa40d4623af437dfcdedccdf9",
+      "pre_repair_baseline_sha256": "69db4235254130c368e03dbee257db28fbea957aa40d4623af437dfcdedccdf9",
+      "matched": true
+    },
+    "tests/test_qwen_safety_handoff.py": {
+      "prior_review_sha256": "20fe01f304a15cd5b9391fb1fa234d5a07f1ebe776a91c31da7da98e603ddf11",
+      "pre_repair_baseline_sha256": "20fe01f304a15cd5b9391fb1fa234d5a07f1ebe776a91c31da7da98e603ddf11",
+      "matched": true
+    }
+  }
+}

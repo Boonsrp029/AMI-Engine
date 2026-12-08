@@ -1,0 +1,5 @@
+warning: in the working copy of 'docs/concurrency/c-qwen-safety-handoff.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pilot/subtasks/_qwen_judge_identity.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pilot/subtasks/_qwen_safety.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pilot/subtasks/qualification_runner.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/test_qwen_safety_handoff.py', LF will be replaced by CRLF the next time Git touches it

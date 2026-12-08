@@ -1,0 +1,57 @@
+{
+  "status": "offline repaired snapshot; not independently reviewed or activated",
+  "files": {
+    "src/pilot/subtasks/_qwen_safety.py": {
+      "sha256": "3f0e3b167bdb7029aa1e74c6073207c09e91591fbe02134cfb146155a42f1b1f",
+      "snapshot_file": "repaired-snapshot\\src\\pilot\\subtasks\\_qwen_safety.py"
+    },
+    "src/pilot/subtasks/_qwen_judge_identity.py": {
+      "sha256": "9e5a9d98b55000d272b59785b9d0ff60ab4748d2e046adc15767412ca4f55eee",
+      "snapshot_file": "repaired-snapshot\\src\\pilot\\subtasks\\_qwen_judge_identity.py"
+    },
+    "src/pilot/subtasks/_qwen_source_support.txt": {
+      "sha256": "a27d5aa66ef5637c7ad6dd3e52404eaeea30f7ef55e0b2d505ee552fd2b8f442",
+      "snapshot_file": "repaired-snapshot\\src\\pilot\\subtasks\\_qwen_source_support.txt"
+    },
+    "tests/test_qwen_safety_handoff.py": {
+      "sha256": "1222d959d44ee40e52e3c9d4f29afb1280512b2e707c8a4db7e7aded7b3a6a97",
+      "snapshot_file": "repaired-snapshot\\tests\\test_qwen_safety_handoff.py"
+    },
+    "src/utils/guardrails_runner.py": {
+      "sha256": "f88745960dcbdb52f6c505574b883c622c694d9aecdf545c4a24ba96ed434ba8",
+      "snapshot_file": "repaired-snapshot\\src\\utils\\guardrails_runner.py"
+    },
+    "docs/concurrency/c-qwen-safety-handoff.md": {
+      "sha256": "43e27fc7d319f9eaa2a34d164dceb4825c6ebd16f384feb30993c3beec071a22",
+      "snapshot_file": "repaired-snapshot\\docs\\concurrency\\c-qwen-safety-handoff.md"
+    },
+    "src/pilot/subtasks/qualification_runner.py": {
+      "sha256": "4538e0c4b0a6eeeb69902486af1b828cc7b6d6ac2f177b84c8e7fd0a006127ad",
+      "snapshot_file": "repaired-snapshot\\src\\pilot\\subtasks\\qualification_runner.py"
+    },
+    "src/pilot/subtasks/runner.py": {
+      "sha256": "0fa7caac4a73e728de6b7875da0d89907e884cb75c883faa5baf725e69bf5815",
+      "snapshot_file": "repaired-snapshot\\src\\pilot\\subtasks\\runner.py"
+    },
+    "src/pilot/subtasks/context_gate.py": {
+      "sha256": "419e93b2c0db803c2474f3d19ce555bfec97bf93c4bacff0ff46d9f8c2752e67",
+      "snapshot_file": "repaired-snapshot\\src\\pilot\\subtasks\\context_gate.py"
+    },
+    "AGENTS.md": {
+      "sha256": "3cec0adfaa0d09dddf582f8ec7c6841250668ee6c4046797c691a923f1105af8",
+      "snapshot_file": "repaired-snapshot\\AGENTS.md"
+    },
+    "README.md": {
+      "sha256": "da123944f277822ec8fed874d2e30a01b06952885b98554e697fb7534ead648d",
+      "snapshot_file": "repaired-snapshot\\README.md"
+    },
+    "docs/production/readiness.md": {
+      "sha256": "1e749d3907bc7436087f7152ba877aef20f969a971800e506a4e90df33b6f596",
+      "snapshot_file": "repaired-snapshot\\docs\\production\\readiness.md"
+    }
+  },
+  "tests": {
+    "guard-repair.xml": "3984d4ad56aef87cd0cddf737ae0e7e6096b5932436f566c70a706d7faf368f0"
+  },
+  "inference_calls": 0
+}

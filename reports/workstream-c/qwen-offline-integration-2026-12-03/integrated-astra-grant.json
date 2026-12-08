@@ -1,0 +1,11 @@
+{
+  "grant": "Authorize one integrated Astra snapshot review",
+  "manifest_sha256": "908cba8bb1c1e135897cc8b1b4f7ea8bd3b76f286535679dd27072e882336191",
+  "snapshot_files": 27,
+  "agent": "/root/integrated_qwen_review",
+  "status_at_admission": "delegated; result pending",
+  "shared_five_hour_usage_at_start": 78,
+  "edits": false,
+  "AMI_or_server_calls": false,
+  "activation": false
+}

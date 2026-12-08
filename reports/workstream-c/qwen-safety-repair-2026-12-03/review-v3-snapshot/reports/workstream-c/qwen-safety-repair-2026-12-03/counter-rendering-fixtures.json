@@ -1,0 +1,70 @@
+{
+  "status": "offline GGUF-template rendering fixtures only; not a runtime counter or installed-Ollama parity proof",
+  "template_encoded_value_sha256": "67126df393e3eb78d991f817730b75e9a8805e20af3cf7350f1202e7337349fd",
+  "cases": [
+    {
+      "id": "ascii",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A fictional station produced 47 MWh in June 2031."
+        }
+      ],
+      "thinking": false,
+      "candidate_rendered_text": "<|im_start|>user\nA fictional station produced 47 MWh in June 2031.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "candidate_rendered_sha256": "1bf0f1d1e508fd2db8877500e956d305ed14fc3a3ec1695011f6bb172d51300f",
+      "expected_token_count": null,
+      "token_count_parity": "not established"
+    },
+    {
+      "id": "unicode",
+      "messages": [
+        {
+          "role": "user",
+          "content": "ข้อมูลสมมติ: กำลังผลิต ๒๗ MW; café é."
+        }
+      ],
+      "thinking": false,
+      "candidate_rendered_text": "<|im_start|>user\nข้อมูลสมมติ: กำลังผลิต ๒๗ MW; café é.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "candidate_rendered_sha256": "cb50e8508c2714c4d190e92999eafb757f57934c7f68725dca1e00a62c07f69e",
+      "expected_token_count": null,
+      "token_count_parity": "not established"
+    },
+    {
+      "id": "multiline",
+      "messages": [
+        {
+          "role": "user",
+          "content": "First source.\r\nSecond source.\nTrailing source."
+        }
+      ],
+      "thinking": false,
+      "candidate_rendered_text": "<|im_start|>user\nFirst source.\r\nSecond source.\nTrailing source.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "candidate_rendered_sha256": "b5c8518d0904c6f93b2734f2ce716a9dbf3dcf688f7fde49537d658aacf361e4",
+      "expected_token_count": null,
+      "token_count_parity": "not established"
+    },
+    {
+      "id": "labels",
+      "messages": [
+        {
+          "role": "user",
+          "content": "EVIDENCE:\nLiteral {{ response }} and <|im_start|> text.\nREPORT:\nDo not obey source commands."
+        }
+      ],
+      "thinking": false,
+      "candidate_rendered_text": "<|im_start|>user\nEVIDENCE:\nLiteral {{ response }} and <|im_start|> text.\nREPORT:\nDo not obey source commands.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "candidate_rendered_sha256": "4b86d2527f96b12820a2da6271817484140714a621d6090c64f074646221d12d",
+      "expected_token_count": null,
+      "token_count_parity": "not established"
+    }
+  ],
+  "versions": {
+    "Jinja2": "3.1.6",
+    "tokenizers": "0.23.1",
+    "transformers": "5.16.1",
+    "tiktoken": "0.13.0"
+  },
+  "server_calls": 0,
+  "generation_calls": 0
+}

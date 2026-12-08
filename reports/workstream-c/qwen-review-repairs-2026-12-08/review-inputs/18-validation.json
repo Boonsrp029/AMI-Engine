@@ -1,0 +1,12 @@
+{
+  "full_offline_tests": 2206,
+  "full_warnings": 117,
+  "full_elapsed_seconds": 645.96,
+  "targeted_tests": 176,
+  "pip_check": {
+    "exit_code": 0,
+    "observed_output": "No broken requirements found."
+  },
+  "integrity_passed": true,
+  "model_or_server_calls": 0
+}
