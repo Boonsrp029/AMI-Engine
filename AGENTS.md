@@ -54,7 +54,8 @@ as unseen after tuning on their failures.
 - Treat concurrent complete analyst requests as a separate scope decision from
   parallel branches within one analyst request.
 - Check the shared five-hour usage allowance before major passes and long
-  validation. At 90% used, save work, results and an exact handoff, then pause
+  validation and during extended work. At 85% used, stop project work, save
+  progress, results and an exact handoff, then pause
   under the standing user instruction. If usage cannot be observed, disclose
   that limitation; do not invent a reading.
 

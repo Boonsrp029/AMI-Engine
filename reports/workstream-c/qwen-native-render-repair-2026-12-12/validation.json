@@ -1,0 +1,19 @@
+{
+  "status": "offline repairs pass; new source unreviewed; live execution held",
+  "contract_sha256": "77aedd0c564b5177679df5552b1ea48e83c69b2377f4ade9a5ac58513711526c",
+  "tests": {
+    "tests": "201",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "time": "26.585"
+  },
+  "warnings": 71,
+  "model_server_requests": 0,
+  "intended_and_actual_nemo_invocations": 0,
+  "pip_check": "No broken requirements found.",
+  "source_review": "v4 review complete; repaired source awaits fresh authorized follow-up",
+  "new_actual_quality": "unverified",
+  "owner_source_scoring": "not needed for this engineering pass",
+  "head": "0d74190af44dbdf32b60f6c5c076ca8cb2ead5a8"
+}

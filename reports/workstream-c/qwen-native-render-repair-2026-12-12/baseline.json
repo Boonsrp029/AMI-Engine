@@ -1,0 +1,13 @@
+{
+  "head": "0d74190af44dbdf32b60f6c5c076ca8cb2ead5a8",
+  "sha256": {
+    "scripts/diagnose_qwen_native_render.py": "2e202e27843ca348655699d3a8e82edde7cd39a3a66f3bf0976cba264595217f",
+    "tests/test_qwen_native_render.py": "808c85c64a785dcc74e55567845e2026774cdd2eefdf67614efe6ab3699e5411",
+    "requirements.txt": "4bc238785549332a1196ab5954f996890ed12b1370c1834f396ede567af64726",
+    "requirements-serving.txt": "b9f8abc4b20928e4351088a14e17a2a94f6322499fbd794d5ef3ec320bc4e7be",
+    "constraints-pilot.txt": "267aab0f6a0601605fa33532f94f091809866429f340c55b335e4ecd22015836",
+    "src/pilot/subtasks/_qwen_judge_identity.py": "f94d1181089def3da7d8c3b4e5bc4c8e65203b3996975d9303b9fac4cb9368a2",
+    "src/pilot/subtasks/_qwen_prompt_admission.py": "957ea6c8bc38050893e2997200f7327572c19d7ca6c05f55931465f039a72f84",
+    "src/pilot/subtasks/_qwen_safety.py": "4d4427ee3be07a830797c2bdc0e3f9a632d159f6ee6dd700c1d0135eca69e6ad"
+  }
+}

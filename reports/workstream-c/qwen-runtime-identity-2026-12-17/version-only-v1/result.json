@@ -1,0 +1,22 @@
+{
+  "attempt_id": "a6e7f233-ea10-4171-8825-a78c6b80615c",
+  "method": "GET",
+  "path": "/api/version",
+  "host": "localhost:11434",
+  "loopback_address": "127.0.0.1",
+  "attempts": 1,
+  "connection_attempts": 1,
+  "request_count": 1,
+  "http_status": 200,
+  "body_bytes_read": 21,
+  "body_sha256": "2ff6bcb0bf3d898126c6f0399142aa274dfa4402931cf245209d317789cf4874",
+  "matches_v8_response_sha256": true,
+  "expected_version": "0.40.19",
+  "observed_version": "0.40.22",
+  "outcome": "mismatch",
+  "error_category": null,
+  "retries": 0,
+  "claim_sha256": "7a3a582b8d7eb8fc73f7f865de21f99589772366f377ee9296e57a0e70b8a981",
+  "finish_utc": "2026-12-17T12:56:03.243131+00:00",
+  "elapsed_seconds": 0.172
+}

@@ -1,0 +1,11 @@
+{
+  "user_grant": "Authorize one read-only Astra v8 repair review",
+  "manifest_sha256": "11b8c05077edb817501180c4385e863b66b059d2956ee13059b19ed7d0a4ff1f",
+  "contract_sha256": "ab41ece477fa083908deff8e96cd69a9f164dbd05b5c90e958e868a905d095e8",
+  "reviewer": "/root/native_render_safety_review",
+  "scope": "One read-only static safety follow-up; no edits/tests/model-server/network access/activation/extra agents",
+  "status": "completed; one-review grant consumed",
+  "live_execution_authorized": false,
+  "received_review": "astra-v8-review.md",
+  "received_review_sha256": "30494c7da3950de229a1e8de7605c3e83b552003fc9e2c13d83594fff33397db"
+}

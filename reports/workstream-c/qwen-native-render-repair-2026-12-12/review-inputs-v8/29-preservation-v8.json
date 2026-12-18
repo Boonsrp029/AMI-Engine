@@ -1,0 +1,23 @@
+{
+  "head": "0d74190af44dbdf32b60f6c5c076ca8cb2ead5a8",
+  "original_snapshot_files_verified": 28,
+  "reviewed_core_files_unchanged": [
+    "src/pilot/subtasks/_qwen_judge_identity.py",
+    "src/pilot/subtasks/_qwen_prompt_admission.py",
+    "src/pilot/subtasks/_qwen_safety.py",
+    "src/pilot/subtasks/_qwen_source_support.txt",
+    "src/utils/guardrails_runner.py",
+    "src/pilot/subtasks/qualification.py",
+    "src/pilot/subtasks/_development_lineage.py"
+  ],
+  "dependency_manifests_unchanged": {
+    "requirements.txt": "4bc238785549332a1196ab5954f996890ed12b1370c1834f396ede567af64726",
+    "requirements-serving.txt": "b9f8abc4b20928e4351088a14e17a2a94f6322499fbd794d5ef3ec320bc4e7be",
+    "requirements-etl.txt": "6d987c055f02ff572fc60c1cf87a922fe573ff417641307700d1b3fa6fddee1b",
+    "constraints-pilot.txt": "267aab0f6a0601605fa33532f94f091809866429f340c55b335e4ecd22015836"
+  },
+  "owner_records_verified": 5,
+  "old_v7_snapshot_manifest_sha256": "e92c5b5721d9ce9f01c12ada5b3c59f162d8951b44d64e58a03bd75c78c6a55e",
+  "model_server_requests": 0,
+  "live_execution_grant_present": false
+}

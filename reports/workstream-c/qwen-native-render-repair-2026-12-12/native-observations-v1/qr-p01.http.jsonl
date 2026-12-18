@@ -1,0 +1,2 @@
+{"event": "request-start", "elapsed_seconds": 0.01599999999598367, "path": "/api/version", "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"event": "request-end", "elapsed_seconds": 2.188000000001921, "path": "/api/version", "response_sha256": "2ff6bcb0bf3d898126c6f0399142aa274dfa4402931cf245209d317789cf4874"}

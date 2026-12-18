@@ -1,0 +1,1 @@
+{"contract_sha256": "2e3f9477b47df46e4cc711b0efd56aad74eaa9fb1f10378194c566663b0afdb3", "input_files": 17, "package_versions_unchanged": true, "live_grant_present": false}

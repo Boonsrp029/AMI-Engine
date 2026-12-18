@@ -1,0 +1,106 @@
+FFFFFFF                                                                  [100%]
+================================== FAILURES ===================================
+__ test_review_p2_false_valued_usage_cannot_release_another_case[bad_usage0] __
+
+bad_usage = []
+
+    @pytest.mark.parametrize('bad_usage',[[],None,'',False,0])
+    def test_review_p2_false_valued_usage_cannot_release_another_case(bad_usage):
+        case=cases()[0];value=rendered(case)
+        value['usage']=bad_usage
+>       with pytest.raises(ValueError):d.validate_render(value,case)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_qwen_native_render.py:279: Failed
+_____ test_review_p2_false_valued_usage_cannot_release_another_case[None] _____
+
+bad_usage = None
+
+    @pytest.mark.parametrize('bad_usage',[[],None,'',False,0])
+    def test_review_p2_false_valued_usage_cannot_release_another_case(bad_usage):
+        case=cases()[0];value=rendered(case)
+        value['usage']=bad_usage
+>       with pytest.raises(ValueError):d.validate_render(value,case)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_qwen_native_render.py:279: Failed
+_______ test_review_p2_false_valued_usage_cannot_release_another_case[] _______
+
+bad_usage = ''
+
+    @pytest.mark.parametrize('bad_usage',[[],None,'',False,0])
+    def test_review_p2_false_valued_usage_cannot_release_another_case(bad_usage):
+        case=cases()[0];value=rendered(case)
+        value['usage']=bad_usage
+>       with pytest.raises(ValueError):d.validate_render(value,case)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_qwen_native_render.py:279: Failed
+____ test_review_p2_false_valued_usage_cannot_release_another_case[False] _____
+
+bad_usage = False
+
+    @pytest.mark.parametrize('bad_usage',[[],None,'',False,0])
+    def test_review_p2_false_valued_usage_cannot_release_another_case(bad_usage):
+        case=cases()[0];value=rendered(case)
+        value['usage']=bad_usage
+>       with pytest.raises(ValueError):d.validate_render(value,case)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_qwen_native_render.py:279: Failed
+______ test_review_p2_false_valued_usage_cannot_release_another_case[0] _______
+
+bad_usage = 0
+
+    @pytest.mark.parametrize('bad_usage',[[],None,'',False,0])
+    def test_review_p2_false_valued_usage_cannot_release_another_case(bad_usage):
+        case=cases()[0];value=rendered(case)
+        value['usage']=bad_usage
+>       with pytest.raises(ValueError):d.validate_render(value,case)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_qwen_native_render.py:279: Failed
+_______ test_review_p2_missing_message_is_not_a_valid_empty_completion ________
+
+    def test_review_p2_missing_message_is_not_a_valid_empty_completion():
+        case=cases()[0];value=rendered(case);value['choices']=[{}]
+>       with pytest.raises(ValueError):d.validate_render(value,case)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_qwen_native_render.py:284: Failed
+____ test_review_p1_old_marker_without_live_supervision_cannot_start_http _____
+
+tmp_path = WindowsPath('D:/Learning for jobs/Autonomous-Market-Intelligence-Engine-main/AMI-Engine/.pytest-tmp/native-render-review-red-2026-12-12/test_review_p1_old_marker_with0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000019CEDB7F350>
+
+    def test_review_p1_old_marker_without_live_supervision_cannot_start_http(tmp_path,monkeypatch):
+        from src.pilot.subtasks import _qwen_prompt_admission as counter_module
+        c,path=contract(tmp_path);case=cases()[0];out=Path(c['output_directory']);out.mkdir()
+        d.write_once(out/(case['id']+'.started.json'),{'contract_sha256':c['contract_sha256']})
+        class Counter:
+            def __init__(self,*a,**k):pass
+            def __call__(self,*a,**k):return case['receipt']
+        opener=Opener(case)
+        monkeypatch.setattr(d,'build_opener',lambda *a:opener)
+        monkeypatch.setattr(counter_module,'QwenPromptAdmission',Counter)
+>       assert d.worker(c,case)!=0
+E       AssertionError: assert 0 != 0
+E        +  where 0 = <function worker at 0x0000019CEDD0C720>({'schema': 'ami-qwen-render-preflight-v1', 'case_ids': ['qr-p01', 'qr-p02'], 'limits': {'render_posts': 2, 'identity_requests': 16, 'main_workflow_calls': 0, 'nemo_invocations': 0, ...}, 'runtime_version': '0.40.19', ...}, {'id': 'qr-p01', 'prompt': 'Synthetic paper-count control.', 'expected_frame': 'Framed Synthetic paper-count control. ...s': 32, 'total_tokens': 132, 'prompt_sha256': '03dc443896b6f228062a479d9c84918fbd2311ef3ee314a50134c28eec14faf9', ...}})
+E        +    where <function worker at 0x0000019CEDD0C720> = d.worker
+
+tests\test_qwen_native_render.py:297: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_qwen_native_render.py::test_review_p2_false_valued_usage_cannot_release_another_case[bad_usage0]
+FAILED tests/test_qwen_native_render.py::test_review_p2_false_valued_usage_cannot_release_another_case[None]
+FAILED tests/test_qwen_native_render.py::test_review_p2_false_valued_usage_cannot_release_another_case[]
+FAILED tests/test_qwen_native_render.py::test_review_p2_false_valued_usage_cannot_release_another_case[False]
+FAILED tests/test_qwen_native_render.py::test_review_p2_false_valued_usage_cannot_release_another_case[0]
+FAILED tests/test_qwen_native_render.py::test_review_p2_missing_message_is_not_a_valid_empty_completion
+FAILED tests/test_qwen_native_render.py::test_review_p1_old_marker_without_live_supervision_cannot_start_http
+7 failed, 36 deselected in 4.29s

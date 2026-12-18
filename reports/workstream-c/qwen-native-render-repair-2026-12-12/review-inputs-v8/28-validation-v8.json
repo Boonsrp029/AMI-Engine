@@ -1,0 +1,24 @@
+{
+  "status": "offline repairs pass; changed source awaits fresh static review; live execution held",
+  "contract_sha256": "ab41ece477fa083908deff8e96cd69a9f164dbd05b5c90e958e868a905d095e8",
+  "tests": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "204",
+    "time": "25.631",
+    "timestamp": "2026-12-12T14:41:30.851534+07:00",
+    "hostname": "DESKTOP-KI57D3P"
+  },
+  "warnings": 71,
+  "current_controller_and_supervision_targeted_passes": 86,
+  "new_red_reproductions": 2,
+  "additional_claim_loss_regression": 1,
+  "model_server_requests": 0,
+  "nemo_invocations": 0,
+  "actual_quality": "unverified",
+  "owner_source_review": "not required for synthetic technical failures",
+  "dependency_versions_and_constraints": "unchanged",
+  "full_suite_or_linux_rerun": false
+}

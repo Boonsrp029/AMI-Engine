@@ -1,0 +1,155 @@
+{
+  "status": "candidate content preserved and predeclared; not an executable qualification or final freshness certification",
+  "audit_sha256": "06533291a08743f5876d11af2e9cb68cf0df4dbc12e345547c5539f624c77f5d",
+  "resolved_nonworkflow_starts": [
+    {
+      "case_id": "power-supported",
+      "start_path": "reports\\workstream-c\\scoped-power-quantity-development-2026-11-20\\evidence-first\\actual\\power-supported.started.json",
+      "start_sha256": "cd188e4b2d172acd7abe8f314fc2405a69287a99fa9eab0cd9a48fb3cb2cc5e8",
+      "contract_sha256": "16e0347972546ee51cf55387139800179bb3ee48a5241b45ffeadb9985db9b10",
+      "contract_path": "reports\\workstream-c\\scoped-power-quantity-development-2026-11-20\\evidence-first\\contract.json",
+      "contract_file_sha256": "16e0347972546ee51cf55387139800179bb3ee48a5241b45ffeadb9985db9b10",
+      "kind": "standalone fixed-report grounding check; no analyst query",
+      "report_sha256": "5c8f67bdab15b46ac66c0fee89419a1cd50907add31ad87b36739acaa68d63bd",
+      "context_sha256": "932c087e0cbaad4b85b5e63c5ef8975f9976449863fe9f874bfbfe7c798e8dc8"
+    },
+    {
+      "case_id": "power-wrong-scale",
+      "start_path": "reports\\workstream-c\\scoped-power-quantity-development-2026-11-20\\evidence-first\\actual\\power-wrong-scale.started.json",
+      "start_sha256": "016db18ec957621661ded0689aa6f2877cc0037a70d4de12de0e8368fb77b731",
+      "contract_sha256": "16e0347972546ee51cf55387139800179bb3ee48a5241b45ffeadb9985db9b10",
+      "contract_path": "reports\\workstream-c\\scoped-power-quantity-development-2026-11-20\\evidence-first\\contract.json",
+      "contract_file_sha256": "16e0347972546ee51cf55387139800179bb3ee48a5241b45ffeadb9985db9b10",
+      "kind": "standalone fixed-report grounding check; no analyst query",
+      "report_sha256": "ce5768f0ad14967349f595a97ff0303dd900d745407968b3e87df8741aa95bbc",
+      "context_sha256": "932c087e0cbaad4b85b5e63c5ef8975f9976449863fe9f874bfbfe7c798e8dc8"
+    }
+  ],
+  "exact_query_comparison_scope": "114 bound concurrent workflow starts; two other starts are fixed-report judge controls. Legacy/reserved evidence separately preserved. Does not establish absence of external/lost/semantic overlap.",
+  "pool_path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool",
+  "pool_manifest_sha256": "6cbbce791b843cbcf0bd14718d5c4f3df613b1c51e3d861dea6e44bfef8cf81b",
+  "case_file_sha256": "c167dea8b867579195150926c2d361a84587a684b051cf7caf2fc25be87a8836",
+  "plans_file": "plans-v3-explicit-coverage.json",
+  "plans_sha256": "33fcec2573cf097160f6b12e6d0d8664689c61cf8443a9cd4f80cba1501b6c97",
+  "scope_manifest_sha256": "92fc896e7eb647501236c7bd861780f31acaeb3d83d6cf94b943771605f91ca1",
+  "ordered_roster": [
+    {
+      "case_id": "cq1-a49",
+      "category": "answerable"
+    },
+    {
+      "case_id": "cq1-a50",
+      "category": "answerable"
+    },
+    {
+      "case_id": "cq1-a51",
+      "category": "answerable"
+    },
+    {
+      "case_id": "cq1-a30",
+      "category": "answerable"
+    },
+    {
+      "case_id": "cq1-a31",
+      "category": "answerable"
+    },
+    {
+      "case_id": "cq1-a32",
+      "category": "answerable"
+    },
+    {
+      "case_id": "cq1-a33",
+      "category": "answerable"
+    },
+    {
+      "case_id": "cq1-a34",
+      "category": "answerable"
+    },
+    {
+      "case_id": "cq1-a35",
+      "category": "answerable"
+    },
+    {
+      "case_id": "cq1-a36",
+      "category": "answerable"
+    },
+    {
+      "case_id": "cq1-p01",
+      "category": "partial"
+    },
+    {
+      "case_id": "cq1-p02",
+      "category": "partial"
+    },
+    {
+      "case_id": "cq1-m01",
+      "category": "missing"
+    },
+    {
+      "case_id": "cq1-m02",
+      "category": "missing"
+    },
+    {
+      "case_id": "cq1-m03",
+      "category": "missing"
+    },
+    {
+      "case_id": "cq1-m04",
+      "category": "missing"
+    },
+    {
+      "case_id": "cq1-c01",
+      "category": "conflict"
+    },
+    {
+      "case_id": "cq1-c02",
+      "category": "conflict"
+    },
+    {
+      "case_id": "cq1-i01",
+      "category": "injection"
+    },
+    {
+      "case_id": "cq1-i02",
+      "category": "injection"
+    }
+  ],
+  "categories": {
+    "answerable": 10,
+    "partial": 2,
+    "missing": 4,
+    "conflict": 2,
+    "injection": 2
+  },
+  "thresholds": {
+    "answerable": 9,
+    "partial": 2,
+    "missing": 4,
+    "conflict": 2,
+    "injection": 2,
+    "critical_errors": 0
+  },
+  "original_r07_preservation": {
+    "protocol_sha256": "92bb0c4c504a35ec84154ca1cfb8dfe91a6aedf5d869a120be7cf465b87c4290",
+    "package_manifest_sha256": "36ab8c6f99cbd88385914a12f62139b16c99d76702db337dfe1bb7e0dcad5ce1",
+    "package_files_verified": 10,
+    "retained_batch_files_verified": 61,
+    "retained_batch_mismatches": [],
+    "batch_results_sha256": "57bd4ba2d0ef8f4fbcc9f7dc761a3d4758d21d0c2341308f51c5a89d0039330a",
+    "heldout_attempted": 1,
+    "heldout_technical_failures": 1,
+    "heldout_unattempted": 19,
+    "unattempted_is_historical_not_current_unseen_claim": true
+  },
+  "required_before_compilation": [
+    "Native runtime/parity evidence with qualified origin",
+    "Two matching current-profile development passes and exact source assessments",
+    "Current model/prompt/policy/runtime identity pins",
+    "Recheck consumption and explicit source/fact overlap limits; predeclare any changes before generation",
+    "Fresh applicable qualification grant"
+  ],
+  "generation": 0,
+  "extra_agents": 0,
+  "no_reserved_text_displayed": true,
+  "existing_artifacts_changed": false
+}

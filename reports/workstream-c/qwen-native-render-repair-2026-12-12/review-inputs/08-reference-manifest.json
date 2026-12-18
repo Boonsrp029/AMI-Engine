@@ -1,0 +1,30 @@
+{
+  "purpose": "Read-only upstream source inspection, not installed-runtime proof",
+  "files": {
+    "routes.go": {
+      "url": "https://raw.githubusercontent.com/ollama/ollama/v0.40.19/server/routes.go",
+      "bytes": 110364,
+      "sha256": "e2caec2f6b041342f33dda8b3fed43f5936408a066dcc626b45bedd13e8b42ae"
+    },
+    "api-types.go": {
+      "url": "https://raw.githubusercontent.com/ollama/ollama/v0.40.19/api/types.go",
+      "bytes": 47836,
+      "sha256": "e1924ee5e34d215484f99df1660e3bdf4c53ea0f76260bd99a7587e36409e46b"
+    },
+    "openai.go": {
+      "url": "https://raw.githubusercontent.com/ollama/ollama/v0.40.19/openai/openai.go",
+      "bytes": 29720,
+      "sha256": "09156ca7867181c1997862eccaa6d353e1703ded39c764ba6a045d0a80f58de7"
+    },
+    "middleware-openai.go": {
+      "url": "https://raw.githubusercontent.com/ollama/ollama/v0.40.19/middleware/openai.go",
+      "bytes": 40868,
+      "sha256": "0ed9b45187eae0b3149610160da5085eea7de098909950798d082a43f721aa19"
+    },
+    "qwen35.go": {
+      "url": "https://raw.githubusercontent.com/ollama/ollama/v0.40.19/model/renderers/qwen35.go",
+      "bytes": 11201,
+      "sha256": "69bca99b53a3db8d599bb9ec8eadf65ce9a72868566a89bfac44d31fe3b565e0"
+    }
+  }
+}

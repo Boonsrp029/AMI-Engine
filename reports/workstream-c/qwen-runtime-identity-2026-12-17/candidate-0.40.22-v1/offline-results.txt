@@ -1,0 +1,16 @@
+test_actual_identity_helper_with_fixed_metadata (__main__.CandidateChecks.test_actual_identity_helper_with_fixed_metadata) ... ok
+test_changed_contract_rejected_even_when_reencoded (__main__.CandidateChecks.test_changed_contract_rejected_even_when_reencoded) ... ok
+test_debug_only_request (__main__.CandidateChecks.test_debug_only_request) ... ok
+test_failed_first_case_and_exclusive_write (__main__.CandidateChecks.test_failed_first_case_and_exclusive_write) ... ok
+test_missing_debug_or_unexpected_output (__main__.CandidateChecks.test_missing_debug_or_unexpected_output) ... ok
+test_neither_v8_nor_candidate_can_substitute_for_the_other (__main__.CandidateChecks.test_neither_v8_nor_candidate_can_substitute_for_the_other) ... ok
+test_offline_boundary (__main__.CandidateChecks.test_offline_boundary) ... ok
+test_original_deadline_and_claim_binding (__main__.CandidateChecks.test_original_deadline_and_claim_binding) ... ok
+test_prompt_total_already_includes_cache (__main__.CandidateChecks.test_prompt_total_already_includes_cache) ... ok
+test_reconstructed_receipts_and_original_references (__main__.CandidateChecks.test_reconstructed_receipts_and_original_references) ... ok
+test_synthetic_context_and_identity (__main__.CandidateChecks.test_synthetic_context_and_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.885s
+
+OK

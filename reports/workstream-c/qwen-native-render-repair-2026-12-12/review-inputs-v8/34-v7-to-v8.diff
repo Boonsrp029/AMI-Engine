@@ -1,0 +1,109 @@
+diff --git "a/D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-native-render-repair-2026-12-12\\review-inputs\\00-diagnose_qwen_native_render.py" "b/D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\scripts\\diagnose_qwen_native_render.py"
+index 33fed93..73edd8f 100644
+--- "a/D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-native-render-repair-2026-12-12\\review-inputs\\00-diagnose_qwen_native_render.py"	
++++ "b/D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\scripts\\diagnose_qwen_native_render.py"	
+@@ -173,13 +173,14 @@ def worker(c,case,*,supervision_factory=None):
+     if (out/(cid+'.claimed.json')).exists():raise FileExistsError('Worker already claimed')
+     result={'case_id':cid,'passed':False,'schema':'ami-qwen-native-render-observation-v1',
+             'contract_sha256':c['contract_sha256'],'native_token_counts_verified':False,'nemo_invocations':0}
+-    http=None;lease=None;original=identity._metadata;after_attempted=False
++    http=None;lease=None;claimed=False;original=identity._metadata;after_attempted=False
+     try:
+         acquire=supervision.acquire if supervision_factory is None else supervision_factory
+         lease=acquire(marker,c['contract_sha256'],cid,out/(cid+'.closed.json'))
+         lease.assert_live()
+         write_once(out/(cid+'.claimed.json'),{'pid':os.getpid(),'contract_sha256':c['contract_sha256'],
+             'supervisor_nonce_sha256':marker['nonce_sha256']})
++        claimed=True
+         from src.pilot.subtasks._qwen_prompt_admission import QwenPromptAdmission
+         counter=QwenPromptAdmission(c['asset_path'],asset_sha256=c['asset_sha256'],metadata_sha256=c['metadata_sha256'])
+         receipt=counter(case['prompt'],completion_tokens=32,context_limit=4096)
+@@ -209,7 +210,9 @@ def worker(c,case,*,supervision_factory=None):
+         if lease is not None:
+             try:lease.assert_live()
+             except Exception as error:result.update(passed=False,supervision_error_type=type(error).__name__)
+-        try:write_once(out/(cid+'.result.json'),result)
++        # Only the admitted worker that won the exclusive claim may publish.
++        try:
++            if claimed:write_once(out/(cid+'.result.json'),result)
+         finally:
+             if lease is not None:lease.finish()
+     return 0 if result['passed'] else 1
+@@ -284,6 +287,9 @@ def supervise(c,cases,contract_path,grant_path,*,popen=subprocess.Popen,clock=ti
+                     try:row['owned_cleanup_complete']=cleanup(process)
+                     except Exception as error:row['owned_cleanup_error_type']=type(error).__name__
+         row['elapsed_seconds']=clock()-case_start
++        # Terminalization belongs to this attempt's budget, before advancement.
++        if row['elapsed_seconds']>90 or clock()-started>195:
++            row.update(passed=False,terminal_deadline_exceeded=True)
+         rows.append(row)
+         if not row['passed']:break
+     elapsed=clock()-started
+
+diff --git "a/D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-native-render-repair-2026-12-12\\review-inputs\\01-test_qwen_native_render.py" "b/D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\tests\\test_qwen_native_render.py"
+index 38e8e35..f1d5979 100644
+--- "a/D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-native-render-repair-2026-12-12\\review-inputs\\01-test_qwen_native_render.py"	
++++ "b/D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\tests\\test_qwen_native_render.py"	
+@@ -428,3 +428,62 @@ def test_terminal_artifact_failure_cannot_keep_the_worker_lifeline_open(tmp_path
+     assert process.stdin.closed and owned==[process] and not result['passed']
+     assert result['cases'][0]['terminal_artifact_error_type']=='OSError'
+     assert result['unattempted']==['qr-p02']
++
++
++
++def test_review_v7_elapsed_overrun_during_terminalization_blocks_case_two(tmp_path,monkeypatch):
++    c,path=contract(tmp_path);g=grant(c,tmp_path/'grant.json');now=[0.0];launched=[];original=d.write_once
++    monkeypatch.setattr(d,'inspect',lambda *a:(c,cases()))
++    monkeypatch.setattr(d,'case_gate',lambda *a:True)
++    def write(path,value):
++        original(path,value)
++        if str(path).endswith('.closed.json'):now[0]+=2
++    monkeypatch.setattr(d,'write_once',write)
++    class Process:
++        pid=123
++        def __init__(self):self.stdin=io.BytesIO()
++        def wait(self,timeout):now[0]+=89;return 0
++        def poll(self):return 0
++    def popen(*a,**k):launched.append(True);return Process()
++    result=d.supervise(c,cases(),path,g,popen=popen,clock=lambda:now[0],cleanup=lambda p:True)
++    assert len(launched)==1 and result['unattempted']==['qr-p02']
++    assert not result['cases'][0]['passed'] and not result['passed']
++
++
++def test_review_v7_rejected_duplicate_cannot_occupy_canonical_result(tmp_path,monkeypatch):
++    from src.pilot.subtasks import _qwen_prompt_admission as counter_module
++    c,path=contract(tmp_path);case=cases()[0];out=Path(c['output_directory']);out.mkdir()
++    d.write_once(out/(case['id']+'.started.json'),admitted_marker(c,case))
++    class Counter:
++        def __init__(self,*a,**k):pass
++        def __call__(self,*a,**k):return case['receipt']
++    opener=Opener(case);original=d.write_once;injected=[]
++    monkeypatch.setattr(d,'build_opener',lambda *a:opener)
++    monkeypatch.setattr(counter_module,'QwenPromptAdmission',Counter)
++    def reject(*args):raise ValueError('synthetic rejected duplicate admission')
++    def write(path,value):
++        if str(path).endswith('.claimed.json') and not injected:
++            injected.append(True)
++            assert d.worker(c,case,supervision_factory=reject)==1
++            assert not (out/(case['id']+'.result.json')).exists()
++        return original(path,value)
++    monkeypatch.setattr(d,'write_once',write)
++    assert d.worker(c,case,supervision_factory=lambda *a:FixedLease())==0
++    assert len(injected)==1 and len(opener.requests)==9 and d.case_gate(c,case)
++
++
++def test_review_v7_admitted_worker_losing_claim_releases_lease_without_publication(tmp_path,monkeypatch):
++    c,path=contract(tmp_path);case=cases()[0];out=Path(c['output_directory']);out.mkdir()
++    d.write_once(out/(case['id']+'.started.json'),admitted_marker(c,case))
++    original=d.write_once;finished=[]
++    class Lease(FixedLease):
++        def finish(self):finished.append(True)
++    def write(path,value):
++        if str(path).endswith('.claimed.json'):raise FileExistsError('Synthetic lost claim race')
++        return original(path,value)
++    monkeypatch.setattr(d,'write_once',write)
++    monkeypatch.setattr(d,'build_opener',lambda *a:pytest.fail('No HTTP without exclusive claim'))
++    assert d.worker(c,case,supervision_factory=lambda *a:Lease())==1
++    assert finished==[True]
++    assert not (out/(case['id']+'.result.json')).exists()
++    assert not (out/(case['id']+'.http.jsonl')).exists()

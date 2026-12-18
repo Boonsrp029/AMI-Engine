@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="2" time="3.793" timestamp="2026-12-12T14:37:58.595746+07:00" hostname="DESKTOP-KI57D3P"><testcase classname="tests.test_qwen_native_render" name="test_review_v7_elapsed_overrun_during_terminalization_blocks_case_two" time="0.188"><failure message="assert (2 == 1)&#10; +  where 2 = len([True, True])">tmp_path = WindowsPath('D:/Learning for jobs/Autonomous-Market-Intelligence-Engine-main/AMI-Engine/.pytest-tmp/native-render-v7-red-2026-12-12/test_review_v7_elapsed_overrun0')
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000001AC98EC07A0&gt;
+
+    def test_review_v7_elapsed_overrun_during_terminalization_blocks_case_two(tmp_path,monkeypatch):
+        c,path=contract(tmp_path);g=grant(c,tmp_path/'grant.json');now=[0.0];launched=[];original=d.write_once
+        monkeypatch.setattr(d,'inspect',lambda *a:(c,cases()))
+        monkeypatch.setattr(d,'case_gate',lambda *a:True)
+        def write(path,value):
+            original(path,value)
+            if str(path).endswith('.closed.json'):now[0]+=2
+        monkeypatch.setattr(d,'write_once',write)
+        class Process:
+            pid=123
+            def __init__(self):self.stdin=io.BytesIO()
+            def wait(self,timeout):now[0]+=89;return 0
+            def poll(self):return 0
+        def popen(*a,**k):launched.append(True);return Process()
+        result=d.supervise(c,cases(),path,g,popen=popen,clock=lambda:now[0],cleanup=lambda p:True)
+&gt;       assert len(launched)==1 and result['unattempted']==['qr-p02']
+E       assert (2 == 1)
+E        +  where 2 = len([True, True])
+
+tests\test_qwen_native_render.py:449: AssertionError</failure></testcase><testcase classname="tests.test_qwen_native_render" name="test_review_v7_rejected_duplicate_cannot_occupy_canonical_result" time="0.388"><failure message="FileExistsError: [Errno 17] File exists: 'D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\.pytest-tmp\\native-render-v7-red-2026-12-12\\test_review_v7_rejected_duplic0\\native-observations-v1\\qr-p01.result.json'">tmp_path = WindowsPath('D:/Learning for jobs/Autonomous-Market-Intelligence-Engine-main/AMI-Engine/.pytest-tmp/native-render-v7-red-2026-12-12/test_review_v7_rejected_duplic0')
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000001AC98EC0620&gt;
+
+    def test_review_v7_rejected_duplicate_cannot_occupy_canonical_result(tmp_path,monkeypatch):
+        from src.pilot.subtasks import _qwen_prompt_admission as counter_module
+        c,path=contract(tmp_path);case=cases()[0];out=Path(c['output_directory']);out.mkdir()
+        d.write_once(out/(case['id']+'.started.json'),admitted_marker(c,case))
+        class Counter:
+            def __init__(self,*a,**k):pass
+            def __call__(self,*a,**k):return case['receipt']
+        opener=Opener(case);original=d.write_once;injected=[]
+        monkeypatch.setattr(d,'build_opener',lambda *a:opener)
+        monkeypatch.setattr(counter_module,'QwenPromptAdmission',Counter)
+        def reject(*args):raise ValueError('synthetic rejected duplicate admission')
+        def write(path,value):
+            if str(path).endswith('.claimed.json') and not injected:
+                injected.append(True)
+                assert d.worker(c,case,supervision_factory=reject)==1
+                assert not (out/(case['id']+'.result.json')).exists()
+            return original(path,value)
+        monkeypatch.setattr(d,'write_once',write)
+&gt;       assert d.worker(c,case,supervision_factory=lambda *a:FixedLease())==0
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_qwen_native_render.py:471: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+scripts\diagnose_qwen_native_render.py:212: in worker
+    try:write_once(out/(cid+'.result.json'),result)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_qwen_native_render.py:469: in write
+    return original(path,value)
+           ^^^^^^^^^^^^^^^^^^^^
+scripts\diagnose_qwen_native_render.py:37: in write_once
+    with Path(path).open('x',encoding='utf-8') as stream:stream.write(json.dumps(value,ensure_ascii=False,indent=2,allow_nan=False)+'\n')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = WindowsPath('D:/Learning for jobs/Autonomous-Market-Intelligence-Engine-main/AMI-Engine/.pytest-tmp/native-render-v7-red-2026-12-12/test_review_v7_rejected_duplic0/native-observations-v1/qr-p01.result.json')
+mode = 'x', buffering = -1, encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+&gt;       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileExistsError: [Errno 17] File exists: 'D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\.pytest-tmp\\native-render-v7-red-2026-12-12\\test_review_v7_rejected_duplic0\\native-observations-v1\\qr-p01.result.json'
+
+C:\Users\PC\AppData\Local\Programs\Python\Python312\Lib\pathlib.py:1013: FileExistsError</failure></testcase></testsuite></testsuites>

@@ -1,0 +1,17 @@
+{
+  "status": "static safety review cleared request for separate render-only allowance; actual execution held",
+  "reviewer": "/root/native_render_safety_review",
+  "review_manifest_sha256": "11b8c05077edb817501180c4385e863b66b059d2956ee13059b19ed7d0a4ff1f",
+  "contract_sha256": "ab41ece477fa083908deff8e96cd69a9f164dbd05b5c90e958e868a905d095e8",
+  "review_sha256": "30494c7da3950de229a1e8de7605c3e83b552003fc9e2c13d83594fff33397db",
+  "reviewed_findings": {
+    "v7_P1": "closed",
+    "v7_P2": "closed"
+  },
+  "current_source_matches_reviewed_snapshot": true,
+  "offline_passes": 204,
+  "current_native_render_observations": 0,
+  "native_token_counts_verified": false,
+  "live_execution_authorized": false,
+  "goal_complete": false
+}

@@ -1,0 +1,724 @@
+{
+  "purpose": "Static source comparison only. No execution or authorization.",
+  "repository": "https://github.com/ollama/ollama",
+  "review_date": "2026-12-17",
+  "original_reference_manifest_sha256": "47d324d4d008b0c589f74e5187418585f662cf1d6c4379719b9e239b8af95e4d",
+  "archives": {
+    "0.40.19": {
+      "tag": "v0.40.19",
+      "commit": "8ae8acb81afba9c3c67adf08190964eb7d1207ef",
+      "origin": "https://codeload.github.com/ollama/ollama/tar.gz/8ae8acb81afba9c3c67adf08190964eb7d1207ef",
+      "filename": "v0.40.19.tar.gz",
+      "bytes": 27367339,
+      "sha256": "1a1390fe1b9ec198b2de586cb4771bb04f1e5d584040ca00bd6b23d2d775c27b",
+      "regular_files": 1740,
+      "llama_cpp_tag": "b12734"
+    },
+    "0.40.22": {
+      "tag": "v0.40.22",
+      "commit": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "origin": "https://codeload.github.com/ollama/ollama/tar.gz/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "filename": "v0.40.22.tar.gz",
+      "bytes": 27810038,
+      "sha256": "2d32540b7b0c5ca323568e73fd6d6f072c38cf170a51a544ac0b64ba200b1abd",
+      "regular_files": 1928,
+      "llama_cpp_tag": "b13085"
+    }
+  },
+  "regular_file_content_changes": {
+    "added": 216,
+    "removed": 28,
+    "modified": 244
+  },
+  "files": {
+    "LLAMA_CPP_VERSION": {
+      "same_bytes": false,
+      "0.40.19": {
+        "bytes": 7,
+        "sha256": "40f324932d0260fd929a66503769f389b6188081fd5ea8af6eb20ffb084df468",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/LLAMA_CPP_VERSION"
+      },
+      "0.40.22": {
+        "bytes": 7,
+        "sha256": "23352a308b04c65abb903063dd5c3be3e6de53972dd39e235f52abd2ea1da6e2",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/LLAMA_CPP_VERSION"
+      },
+      "hunks": [
+        "@@ -1 +1 @@"
+      ]
+    },
+    "api/types.go": {
+      "same_bytes": false,
+      "matches_retained_0_40_19_file": "api-types.go",
+      "0.40.19": {
+        "bytes": 47836,
+        "sha256": "e1924ee5e34d215484f99df1660e3bdf4c53ea0f76260bd99a7587e36409e46b",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/api/types.go",
+        "verified_github_blob": "1c36d86b6d38bfa4b6f38d97fb5ed7525fb8f53b"
+      },
+      "0.40.22": {
+        "bytes": 48260,
+        "sha256": "3282544166186e06a6b5d3ef26027b24883db64463b243e5b76dc7694a0fe014",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/api/types.go",
+        "verified_github_blob": "bce5fa7ee1eb9337ff3ba4110839fc6700ff1c81"
+      },
+      "hunks": [
+        "@@ -929 +929,2 @@",
+        "@@ -948,0 +950,5 @@"
+      ]
+    },
+    "envconfig/config.go": {
+      "same_bytes": false,
+      "0.40.19": {
+        "bytes": 16409,
+        "sha256": "7c774cb0c97f6d14073aac7052b91898515be2ea02cee5ac13f3a2bdde022a5d",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/envconfig/config.go"
+      },
+      "0.40.22": {
+        "bytes": 17572,
+        "sha256": "4e71e128944eee111091acebc5b651e0476b59c76effd8eb9089487944223857",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/envconfig/config.go"
+      },
+      "hunks": [
+        "@@ -222,0 +223,8 @@",
+        "@@ -225 +233 @@",
+        "@@ -319,0 +328,4 @@",
+        "@@ -334 +346 @@"
+      ]
+    },
+    "go.mod": {
+      "same_bytes": false,
+      "0.40.19": {
+        "bytes": 3943,
+        "sha256": "32c3cd993ece27ec115d0eb1c932dfc58831ad1022588d712d426f103720e027",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/go.mod"
+      },
+      "0.40.22": {
+        "bytes": 3943,
+        "sha256": "5ff444280fed4d3ae8ba8009736647967a58d4937b08b45e0b3e6dc9fb6fcea8",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/go.mod"
+      },
+      "hunks": [
+        "@@ -3 +3 @@",
+        "@@ -17,2 +17,2 @@",
+        "@@ -88 +88 @@",
+        "@@ -90,3 +90,3 @@"
+      ]
+    },
+    "go.sum": {
+      "same_bytes": false,
+      "0.40.19": {
+        "bytes": 20396,
+        "sha256": "3ab3a1d0d904e549f8c58f2d0741c54b3afe4390ac4562044e6c518eb1beb06c",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/go.sum"
+      },
+      "0.40.22": {
+        "bytes": 20396,
+        "sha256": "777e3ae6f27db2625421a59d369ed4f173882268123f52eca9144faa6b6fa765",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/go.sum"
+      },
+      "hunks": [
+        "@@ -192,2 +192,2 @@",
+        "@@ -200,4 +200,4 @@",
+        "@@ -207,6 +207,6 @@"
+      ]
+    },
+    "internal/modelref/modelref.go": {
+      "same_bytes": true,
+      "0.40.19": {
+        "bytes": 2693,
+        "sha256": "d6b803d02a21c2276c0956a1bfcc3587258c319e856fbdadf03791639c372df7",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/internal/modelref/modelref.go"
+      },
+      "0.40.22": {
+        "bytes": 2693,
+        "sha256": "d6b803d02a21c2276c0956a1bfcc3587258c319e856fbdadf03791639c372df7",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/internal/modelref/modelref.go"
+      }
+    },
+    "llama/compat/001-llama-cpp-hooks.patch": {
+      "same_bytes": true,
+      "0.40.19": {
+        "bytes": 4864,
+        "sha256": "85cceb9fd23e3a06e6f6aedb9100f508abf54575c181b93f71d35623d09a9d54",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/llama/compat/001-llama-cpp-hooks.patch"
+      },
+      "0.40.22": {
+        "bytes": 4864,
+        "sha256": "85cceb9fd23e3a06e6f6aedb9100f508abf54575c181b93f71d35623d09a9d54",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/llama/compat/001-llama-cpp-hooks.patch"
+      }
+    },
+    "llama/compat/README.md": {
+      "same_bytes": true,
+      "0.40.19": {
+        "bytes": 9142,
+        "sha256": "59b520929c99cb9db264d05cf0f3f0bf6cf4dee13b90992b81df62223dee1931",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/llama/compat/README.md"
+      },
+      "0.40.22": {
+        "bytes": 9142,
+        "sha256": "59b520929c99cb9db264d05cf0f3f0bf6cf4dee13b90992b81df62223dee1931",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/llama/compat/README.md"
+      }
+    },
+    "llama/compat/compat.cmake": {
+      "same_bytes": true,
+      "0.40.19": {
+        "bytes": 2504,
+        "sha256": "ee23efb755b0aafceda8070cb90ab1124797418ffc017303187a8ac56e382e74",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/llama/compat/compat.cmake"
+      },
+      "0.40.22": {
+        "bytes": 2504,
+        "sha256": "ee23efb755b0aafceda8070cb90ab1124797418ffc017303187a8ac56e382e74",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/llama/compat/compat.cmake"
+      }
+    },
+    "llama/compat/llama-ollama-compat-util.cpp": {
+      "same_bytes": true,
+      "0.40.19": {
+        "bytes": 16708,
+        "sha256": "9dbf99715d8d9ca5d4417a0374ea7f31fb1541b9c233f507fd19efaae0bbbddc",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/llama/compat/llama-ollama-compat-util.cpp"
+      },
+      "0.40.22": {
+        "bytes": 16708,
+        "sha256": "9dbf99715d8d9ca5d4417a0374ea7f31fb1541b9c233f507fd19efaae0bbbddc",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/llama/compat/llama-ollama-compat-util.cpp"
+      }
+    },
+    "llama/compat/llama-ollama-compat-util.h": {
+      "same_bytes": true,
+      "0.40.19": {
+        "bytes": 6806,
+        "sha256": "88936749149a3f9378858918e738af7f631ea096366ee3dae83cad5057a880d0",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/llama/compat/llama-ollama-compat-util.h"
+      },
+      "0.40.22": {
+        "bytes": 6806,
+        "sha256": "88936749149a3f9378858918e738af7f631ea096366ee3dae83cad5057a880d0",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/llama/compat/llama-ollama-compat-util.h"
+      }
+    },
+    "llama/compat/llama-ollama-compat.cpp": {
+      "same_bytes": true,
+      "0.40.19": {
+        "bytes": 171133,
+        "sha256": "bf0b956f2a4c27a798301f33f87514d7bb2212e2baff3a4e99d0ec22b7b193e8",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/llama/compat/llama-ollama-compat.cpp"
+      },
+      "0.40.22": {
+        "bytes": 171133,
+        "sha256": "bf0b956f2a4c27a798301f33f87514d7bb2212e2baff3a4e99d0ec22b7b193e8",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/llama/compat/llama-ollama-compat.cpp"
+      }
+    },
+    "llama/compat/llama-ollama-compat.h": {
+      "same_bytes": true,
+      "0.40.19": {
+        "bytes": 5329,
+        "sha256": "07d214fc541440118ab0c219a95e48c21ff824c0cc4e9b1a0441cbef0c576c00",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/llama/compat/llama-ollama-compat.h"
+      },
+      "0.40.22": {
+        "bytes": 5329,
+        "sha256": "07d214fc541440118ab0c219a95e48c21ff824c0cc4e9b1a0441cbef0c576c00",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/llama/compat/llama-ollama-compat.h"
+      }
+    },
+    "llama/server/CMakeLists.txt": {
+      "same_bytes": true,
+      "0.40.19": {
+        "bytes": 29064,
+        "sha256": "9e237612759babde359c2475052cabeaaa403e543e30af895e6235c9d7b2bc11",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/llama/server/CMakeLists.txt"
+      },
+      "0.40.22": {
+        "bytes": 29064,
+        "sha256": "9e237612759babde359c2475052cabeaaa403e543e30af895e6235c9d7b2bc11",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/llama/server/CMakeLists.txt"
+      }
+    },
+    "llama/server/CMakePresets.json": {
+      "same_bytes": false,
+      "0.40.19": {
+        "bytes": 8859,
+        "sha256": "c36c1103d75c979b89d40b8c5e435f729dd1c0e93ef0f22a8de87ed3f5d14ec3",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/llama/server/CMakePresets.json"
+      },
+      "0.40.22": {
+        "bytes": 8875,
+        "sha256": "3fd582b7c7451a9668c2077c917dccf1d04d62840dfc3eb0ad0cfcfe49ffc918",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/llama/server/CMakePresets.json"
+      },
+      "hunks": [
+        "@@ -111 +111 @@",
+        "@@ -119 +119 @@"
+      ]
+    },
+    "llm/llama_server.go": {
+      "same_bytes": false,
+      "0.40.19": {
+        "bytes": 95150,
+        "sha256": "7bfe40e24b23c2b3098533effc96d796dbdd3b3247c4f35700389d227f5cc8fc",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/llm/llama_server.go"
+      },
+      "0.40.22": {
+        "bytes": 95404,
+        "sha256": "75be55382b0011b3bf5328f823938bfda859b520163dbc922e92b3b7675f49db",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/llm/llama_server.go"
+      },
+      "hunks": [
+        "@@ -445 +445 @@",
+        "@@ -1131 +1131 @@",
+        "@@ -1136,0 +1137,4 @@"
+      ]
+    },
+    "llm/llama_server_test.go": {
+      "same_bytes": false,
+      "0.40.19": {
+        "bytes": 131719,
+        "sha256": "fcff397433b35f9fa7e3924c74fee8e6d981d81ef913823308158a85068271a8",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/llm/llama_server_test.go"
+      },
+      "0.40.22": {
+        "bytes": 131875,
+        "sha256": "c3ca966fc50cf9303d3557b9b3cf5ac52d8e32c700f0f354a3576c8364bbc828",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/llm/llama_server_test.go"
+      },
+      "hunks": [
+        "@@ -1589 +1589 @@",
+        "@@ -1615,0 +1616,5 @@",
+        "@@ -1624,2 +1629,2 @@"
+      ]
+    },
+    "llm/server.go": {
+      "same_bytes": false,
+      "0.40.19": {
+        "bytes": 8836,
+        "sha256": "43aa2df6b1be6f798e38060186224e93736c4799624463871b701cb8008d27a3",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/llm/server.go"
+      },
+      "0.40.22": {
+        "bytes": 8938,
+        "sha256": "7680464cc4251cba3b5387e1eb2a1a494f7693798da483e66c8f3e084622fef5",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/llm/server.go"
+      },
+      "hunks": [
+        "@@ -211,0 +212,2 @@"
+      ]
+    },
+    "middleware/openai.go": {
+      "same_bytes": false,
+      "matches_retained_0_40_19_file": "middleware-openai.go",
+      "0.40.19": {
+        "bytes": 40868,
+        "sha256": "0ed9b45187eae0b3149610160da5085eea7de098909950798d082a43f721aa19",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/middleware/openai.go",
+        "verified_github_blob": "8c8a352e90f706e9bbce82f3ba369360e0618d38"
+      },
+      "0.40.22": {
+        "bytes": 41496,
+        "sha256": "4d880f23cb2362c8c761fb9d0c9104ccae49f588c1ad69b12748ffc1125a379d",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/middleware/openai.go",
+        "verified_github_blob": "e1186e06e7a4aa37aa6886b15e14109adf199974"
+      },
+      "hunks": [
+        "@@ -11 +10,0 @@",
+        "@@ -80,0 +80,14 @@",
+        "@@ -81,0 +95,6 @@",
+        "@@ -187,0 +207,6 @@",
+        "@@ -389 +414 @@",
+        "@@ -482 +507 @@",
+        "@@ -1269,2 +1294,2 @@"
+      ]
+    },
+    "model/parsers/parsers.go": {
+      "same_bytes": false,
+      "0.40.19": {
+        "bytes": 5313,
+        "sha256": "f7ea295cbf282b6452d21b8d86e0ad56ab66a5d3dca5bd168e48df57c51408cb",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/model/parsers/parsers.go"
+      },
+      "0.40.22": {
+        "bytes": 5496,
+        "sha256": "94b0bb63de0b713be18f9264b7c203b7b1353d8ce494ead5da1927ffe720da3b",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/model/parsers/parsers.go"
+      },
+      "hunks": [
+        "@@ -63,0 +64,3 @@",
+        "@@ -81,0 +85,2 @@"
+      ]
+    },
+    "model/parsers/qwen35.go": {
+      "same_bytes": false,
+      "0.40.19": {
+        "bytes": 7660,
+        "sha256": "c369a5220e11c89f32ed6efce659c7c735f7b10490606015b23a89b77cc54405",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/model/parsers/qwen35.go"
+      },
+      "0.40.22": {
+        "bytes": 7858,
+        "sha256": "98099fa8e90c35025dc550155bb6878703e684ca1fef53c99cd8cb1e523800f3",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/model/parsers/qwen35.go"
+      },
+      "hunks": [
+        "@@ -37,0 +38,3 @@",
+        "@@ -74 +77 @@"
+      ]
+    },
+    "model/parsers/qwen35_test.go": {
+      "same_bytes": true,
+      "0.40.19": {
+        "bytes": 14592,
+        "sha256": "2aeacb65c58c6b4ba3a51161736ed181c5374ee1465df20a71dcfe46604455a6",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/model/parsers/qwen35_test.go"
+      },
+      "0.40.22": {
+        "bytes": 14592,
+        "sha256": "2aeacb65c58c6b4ba3a51161736ed181c5374ee1465df20a71dcfe46604455a6",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/model/parsers/qwen35_test.go"
+      }
+    },
+    "model/renderers/qwen35.go": {
+      "same_bytes": true,
+      "matches_retained_0_40_19_file": "qwen35.go",
+      "0.40.19": {
+        "bytes": 11201,
+        "sha256": "69bca99b53a3db8d599bb9ec8eadf65ce9a72868566a89bfac44d31fe3b565e0",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/model/renderers/qwen35.go",
+        "verified_github_blob": "f55e1905ef4287e59044c0fb89a8326f2f19f304"
+      },
+      "0.40.22": {
+        "bytes": 11201,
+        "sha256": "69bca99b53a3db8d599bb9ec8eadf65ce9a72868566a89bfac44d31fe3b565e0",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/model/renderers/qwen35.go",
+        "verified_github_blob": "f55e1905ef4287e59044c0fb89a8326f2f19f304"
+      }
+    },
+    "model/renderers/qwen35_test.go": {
+      "same_bytes": true,
+      "0.40.19": {
+        "bytes": 9026,
+        "sha256": "66e0604a3d5bbe931d48d54aa2fad6c07555b1d92bd1e992fcc0044612493dd7",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/model/renderers/qwen35_test.go"
+      },
+      "0.40.22": {
+        "bytes": 9026,
+        "sha256": "66e0604a3d5bbe931d48d54aa2fad6c07555b1d92bd1e992fcc0044612493dd7",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/model/renderers/qwen35_test.go"
+      }
+    },
+    "model/renderers/qwen3coder.go": {
+      "same_bytes": true,
+      "0.40.19": {
+        "bytes": 8183,
+        "sha256": "58d866dffa63649355ce51a321e0262e020f4a7e292e32a2f78212c2b1fde8d4",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/model/renderers/qwen3coder.go"
+      },
+      "0.40.22": {
+        "bytes": 8183,
+        "sha256": "58d866dffa63649355ce51a321e0262e020f4a7e292e32a2f78212c2b1fde8d4",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/model/renderers/qwen3coder.go"
+      }
+    },
+    "model/renderers/renderer.go": {
+      "same_bytes": false,
+      "0.40.19": {
+        "bytes": 4349,
+        "sha256": "6d936413e346e0dd86bc0ea263199152a2366cca5a0e13f1512dec9efd795c8e",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/model/renderers/renderer.go",
+        "verified_github_blob": "6f6f85970b196c93d9766c781a55f48ad96b6e00"
+      },
+      "0.40.22": {
+        "bytes": 4537,
+        "sha256": "d855d85fa52ec7eacf58a89519fce0f62c184fa33143c67ed2ce19624605a2a8",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/model/renderers/renderer.go",
+        "verified_github_blob": "f80147002fdc18fca431ddc0672671328e7a143c"
+      },
+      "hunks": [
+        "@@ -81,0 +82,2 @@",
+        "@@ -89,0 +92,4 @@"
+      ]
+    },
+    "model/renderers/thinking.go": {
+      "same_bytes": false,
+      "0.40.19": {
+        "bytes": 1304,
+        "sha256": "6b663153bcda25d139ba3a960fd66950a3bf107032ca2a62b95fc8f463b4d80a",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/model/renderers/thinking.go"
+      },
+      "0.40.22": {
+        "bytes": 1480,
+        "sha256": "0cab59df2fc092aa7f14890372d3c16a6c9304944f0885eb5de38761df48b3a7",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/model/renderers/thinking.go"
+      },
+      "hunks": [
+        "@@ -3,0 +4,2 @@",
+        "@@ -30 +32,2 @@",
+        "@@ -42,0 +46,3 @@"
+      ]
+    },
+    "openai/openai.go": {
+      "same_bytes": false,
+      "matches_retained_0_40_19_file": "openai.go",
+      "0.40.19": {
+        "bytes": 29720,
+        "sha256": "09156ca7867181c1997862eccaa6d353e1703ded39c764ba6a045d0a80f58de7",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/openai/openai.go",
+        "verified_github_blob": "5cf4352541aedd4e6528d9567bc46553a52d570c"
+      },
+      "0.40.22": {
+        "bytes": 29883,
+        "sha256": "b51441e95450e4a9c332d0aeab834194f819403b1fb6163bdd752ac0bf02320c",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/openai/openai.go",
+        "verified_github_blob": "52324a48811111f463de9d15578cf4e22c99274f"
+      },
+      "hunks": [
+        "@@ -6,0 +7 @@",
+        "@@ -20,0 +22,8 @@"
+      ]
+    },
+    "openai/openai_test.go": {
+      "same_bytes": true,
+      "0.40.19": {
+        "bytes": 42554,
+        "sha256": "2c81bbadcfb6c02f777d7f071ff2e96dbccb1d7581ae2304f7dfac88f86f9bb9",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/openai/openai_test.go"
+      },
+      "0.40.22": {
+        "bytes": 42554,
+        "sha256": "2c81bbadcfb6c02f777d7f071ff2e96dbccb1d7581ae2304f7dfac88f86f9bb9",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/openai/openai_test.go"
+      }
+    },
+    "server/cloud_proxy.go": {
+      "same_bytes": true,
+      "0.40.19": {
+        "bytes": 16601,
+        "sha256": "b2ae2ff3da1b79a5be65062348978af095270993c6764199ca39f4445ccf309a",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/server/cloud_proxy.go"
+      },
+      "0.40.22": {
+        "bytes": 16601,
+        "sha256": "b2ae2ff3da1b79a5be65062348978af095270993c6764199ca39f4445ccf309a",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/server/cloud_proxy.go"
+      }
+    },
+    "server/images.go": {
+      "same_bytes": false,
+      "0.40.19": {
+        "bytes": 55504,
+        "sha256": "31b4dbf86b9bfdd7786b0dcd9f6b01930470960ca1d289be90adf518a5a3356f",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/server/images.go"
+      },
+      "0.40.22": {
+        "bytes": 55544,
+        "sha256": "005ffe2ecaf51098145ab0fb3c156cc54386599ca7c8d64c65a10afea64b5451",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/server/images.go"
+      },
+      "hunks": [
+        "@@ -1834,0 +1835,2 @@",
+        "@@ -1836,2 +1838,2 @@",
+        "@@ -1841,15 +1843,10 @@"
+      ]
+    },
+    "server/model_caches.go": {
+      "same_bytes": false,
+      "0.40.19": {
+        "bytes": 484,
+        "sha256": "592b05c23a3cefe06a95cd97dd5dad4e8117e5b53f5ed84dfefb38bcfb19c1da",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/server/model_caches.go"
+      },
+      "0.40.22": {
+        "bytes": 639,
+        "sha256": "11de77e58dfb1b530e4bf29457979a37cb87653c66939049144c480c264ef43d",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/server/model_caches.go"
+      },
+      "hunks": [
+        "@@ -3 +3,5 @@",
+        "@@ -10 +14,3 @@",
+        "@@ -13 +19 @@"
+      ]
+    },
+    "server/model_resolver.go": {
+      "same_bytes": true,
+      "0.40.19": {
+        "bytes": 4039,
+        "sha256": "0f2c876aaed6c59cc51ad8f5ffcd18e06b5bd01bb553bc1cfdc85175874051c2",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/server/model_resolver.go"
+      },
+      "0.40.22": {
+        "bytes": 4039,
+        "sha256": "0f2c876aaed6c59cc51ad8f5ffcd18e06b5bd01bb553bc1cfdc85175874051c2",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/server/model_resolver.go"
+      }
+    },
+    "server/model_show_cache.go": {
+      "same_bytes": false,
+      "0.40.19": {
+        "bytes": 18193,
+        "sha256": "4cd00596aff8fdc9160ed262ecea50292fae264c824251cff4672a2eba903854",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/server/model_show_cache.go"
+      },
+      "0.40.22": {
+        "bytes": 18372,
+        "sha256": "5b9baf0987924b2f0015835746b83677ca0640f24fc62f0adc6be14df626d929",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/server/model_show_cache.go"
+      },
+      "hunks": [
+        "@@ -17,0 +18 @@",
+        "@@ -33,4 +34,2 @@",
+        "@@ -96,2 +95,3 @@",
+        "@@ -149,2 +149,2 @@",
+        "@@ -158 +158,2 @@",
+        "@@ -169 +170 @@",
+        "@@ -189 +190 @@",
+        "@@ -193 +194 @@",
+        "@@ -199 +200 @@",
+        "@@ -202,2 +203,3 @@"
+      ]
+    },
+    "server/model_thinking.go": {
+      "same_bytes": true,
+      "0.40.19": {
+        "bytes": 3788,
+        "sha256": "8f200422cd5b083b7ec585827ff14a1715c4485b976d0266f494fe65436d570e",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/server/model_thinking.go"
+      },
+      "0.40.22": {
+        "bytes": 3788,
+        "sha256": "8f200422cd5b083b7ec585827ff14a1715c4485b976d0266f494fe65436d570e",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/server/model_thinking.go"
+      }
+    },
+    "server/prompt.go": {
+      "same_bytes": false,
+      "0.40.19": {
+        "bytes": 4629,
+        "sha256": "07d212988e2be65e3746159ca31b3343b01b2dc03efbad3587e9ce5295e70db0",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/server/prompt.go"
+      },
+      "0.40.22": {
+        "bytes": 4706,
+        "sha256": "d60291b01f3e50b79fba3aad2af07d23776c3580a5459b6bac7eccb3eb92f854",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/server/prompt.go"
+      },
+      "hunks": [
+        "@@ -109,0 +110,3 @@"
+      ]
+    },
+    "server/renderer_resolution.go": {
+      "same_bytes": true,
+      "0.40.19": {
+        "bytes": 2242,
+        "sha256": "d86864240d854d3955f7b575fbb0a7b34f27abafa5c2daa98083538cf9f6c789",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/server/renderer_resolution.go"
+      },
+      "0.40.22": {
+        "bytes": 2242,
+        "sha256": "d86864240d854d3955f7b575fbb0a7b34f27abafa5c2daa98083538cf9f6c789",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/server/renderer_resolution.go"
+      }
+    },
+    "server/routes.go": {
+      "same_bytes": false,
+      "matches_retained_0_40_19_file": "routes.go",
+      "0.40.19": {
+        "bytes": 110364,
+        "sha256": "e2caec2f6b041342f33dda8b3fed43f5936408a066dcc626b45bedd13e8b42ae",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/server/routes.go",
+        "verified_github_blob": "2225902ed233df6572106363f1ea2ccc2d49175b"
+      },
+      "0.40.22": {
+        "bytes": 112107,
+        "sha256": "583829972499283af73d958d5e09b451c8e18e4f5fa908e04a1f6c034c24bdb7",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/server/routes.go",
+        "verified_github_blob": "28aa81d1c6e22ca5e5be27edb8d0c6d6e54030b0"
+      },
+      "hunks": [
+        "@@ -46,0 +47 @@",
+        "@@ -773,0 +775,3 @@",
+        "@@ -1535,0 +1540 @@",
+        "@@ -1589,0 +1595 @@",
+        "@@ -1844 +1850 @@",
+        "@@ -1868,0 +1875,19 @@",
+        "@@ -1869,0 +1895,4 @@",
+        "@@ -1946,0 +1976 @@",
+        "@@ -1956,0 +1987,3 @@",
+        "@@ -2521,4 +2554,2 @@",
+        "@@ -2568,0 +2600,6 @@",
+        "@@ -3231,0 +3269,6 @@",
+        "@@ -3375,0 +3419 @@",
+        "@@ -3386,0 +3431,3 @@"
+      ]
+    },
+    "server/routes_debug_test.go": {
+      "same_bytes": true,
+      "0.40.19": {
+        "bytes": 13298,
+        "sha256": "65e0853c1736e358ad4a01000dc3f2ed53a99b01101c461d4e141a5048cf09d2",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/server/routes_debug_test.go"
+      },
+      "0.40.22": {
+        "bytes": 13298,
+        "sha256": "65e0853c1736e358ad4a01000dc3f2ed53a99b01101c461d4e141a5048cf09d2",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/server/routes_debug_test.go"
+      }
+    },
+    "server/sched.go": {
+      "same_bytes": false,
+      "0.40.19": {
+        "bytes": 61002,
+        "sha256": "2f36365ced6a811e601509909887080f296b88166f8506d538c9dc6ae026e550",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/server/sched.go"
+      },
+      "0.40.22": {
+        "bytes": 62142,
+        "sha256": "54312b65284ab96f6d5078e2967d263afaabfc7a8e93db9f8c82c81e9af8257e",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/server/sched.go"
+      },
+      "hunks": [
+        "@@ -64,0 +65 @@",
+        "@@ -128,0 +130 @@",
+        "@@ -224,5 +226 @@",
+        "@@ -231,2 +229,7 @@",
+        "@@ -264,0 +268 @@",
+        "@@ -271,0 +276,8 @@",
+        "@@ -497,0 +510 @@",
+        "@@ -499 +511,0 @@",
+        "@@ -506,0 +519 @@",
+        "@@ -507,0 +521,2 @@",
+        "@@ -509 +524,4 @@",
+        "@@ -514,0 +533 @@",
+        "@@ -640,0 +660 @@",
+        "@@ -770,2 +790,5 @@",
+        "@@ -776,0 +800 @@",
+        "@@ -1316 +1340,10 @@",
+        "@@ -1751,2 +1784 @@",
+        "@@ -1755 +1787 @@",
+        "@@ -1758 +1789,0 @@",
+        "@@ -1762,3 +1793,10 @@"
+      ]
+    },
+    "types/model/thinking.go": {
+      "same_bytes": false,
+      "0.40.19": {
+        "bytes": 3256,
+        "sha256": "7c54a7758d3a3e900a903228337e79f7896c0ae96444223e00f7e0d7f4fd2a5e",
+        "url": "https://github.com/ollama/ollama/blob/8ae8acb81afba9c3c67adf08190964eb7d1207ef/types/model/thinking.go"
+      },
+      "0.40.22": {
+        "bytes": 3598,
+        "sha256": "105e9648a7b15d7ff837c833236dfd6cbb2b0edda66e4256f4e96653f9d42e0a",
+        "url": "https://github.com/ollama/ollama/blob/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694/types/model/thinking.go"
+      },
+      "hunks": [
+        "@@ -13,0 +14,4 @@",
+        "@@ -31,0 +36,5 @@",
+        "@@ -57 +66 @@"
+      ]
+    }
+  }
+}

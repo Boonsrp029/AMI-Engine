@@ -1,0 +1,24 @@
+{
+  "contract_sha256": "ab41ece477fa083908deff8e96cd69a9f164dbd05b5c90e958e868a905d095e8",
+  "cases": [
+    {
+      "case_id": "qr-p01",
+      "passed": false,
+      "worker_launched": true,
+      "returncode": 1,
+      "elapsed_seconds": 3.5319999999992433
+    }
+  ],
+  "unattempted": [
+    "qr-p02"
+  ],
+  "passed": false,
+  "native_token_counts_verified": false,
+  "qualification_complete": false,
+  "workflow_activation": false,
+  "retries": 0,
+  "warmups": 0,
+  "elapsed_seconds": 4.969000000004598,
+  "backend_cancellation": "unverified",
+  "internal_usage_and_cost": "unavailable"
+}

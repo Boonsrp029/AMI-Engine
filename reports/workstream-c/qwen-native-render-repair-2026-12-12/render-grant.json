@@ -1,0 +1,23 @@
+{
+  "contract_sha256": "ab41ece477fa083908deff8e96cd69a9f164dbd05b5c90e958e868a905d095e8",
+  "case_ids": [
+    "qr-p01",
+    "qr-p02"
+  ],
+  "limits": {
+    "render_posts": 2,
+    "identity_requests": 16,
+    "main_workflow_calls": 0,
+    "nemo_invocations": 0,
+    "intended_completion_calls": 0,
+    "maximum_inference_capable_posts": 2,
+    "maximum_unexpected_output_tokens": 64,
+    "seconds_per_attempt": 90,
+    "cleanup_seconds": 5,
+    "maximum_wall_seconds": 195,
+    "retries": 0,
+    "warmups": 0
+  },
+  "human_reply": "Authorize two Qwen native-render preflights",
+  "authorization_reference": "Current user message: Authorize v8 live rendering; selected bounded v8 protocol in AMI Engine qualification and release plan."
+}

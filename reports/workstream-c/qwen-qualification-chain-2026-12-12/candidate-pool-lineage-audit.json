@@ -1,0 +1,313 @@
+{
+  "status": "metadata-only preparation; not final freshness certification or executable qualification",
+  "candidate_pool": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool",
+  "candidate_manifest_sha256": "6cbbce791b843cbcf0bd14718d5c4f3df613b1c51e3d861dea6e44bfef8cf81b",
+  "candidate_cases_file_sha256": "c167dea8b867579195150926c2d361a84587a684b051cf7caf2fc25be87a8836",
+  "scope_manifest_sha256": "92fc896e7eb647501236c7bd861780f31acaeb3d83d6cf94b943771605f91ca1",
+  "categories": {
+    "answerable": 10,
+    "partial": 2,
+    "missing": 4,
+    "conflict": 2,
+    "injection": 2
+  },
+  "thresholds": {
+    "answerable": 9,
+    "partial": 2,
+    "missing": 4,
+    "conflict": 2,
+    "injection": 2,
+    "critical_errors": 0
+  },
+  "pool_files_verified": [
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\cases.json",
+      "sha256": "c167dea8b867579195150926c2d361a84587a684b051cf7caf2fc25be87a8836"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\conflict-1.json",
+      "sha256": "fedb5b461c2d2e01959cb4c808cf61fbf401951be9dd2a27b1f48c7ea56d30f0"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\conflict-2.json",
+      "sha256": "3f38b6e9a2756771f6cfa93b0bede90a102d1a038c485fdadbc0a00135183826"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\eia-generation.html",
+      "sha256": "e9b2770489aba103463ea7d5a649d3981faf4a3b850e9b2518f464e912a750eb"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\eia-generation.txt",
+      "sha256": "589bd0fb1cc81aed2717f51c4535ab6aaf18e327aac96c6c9c94248c135d0b3a"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\eia-measuring.html",
+      "sha256": "a529d8da9f5660378a447b551f99d1b2596bc25b641db23e2ef0248ed6865ac1"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\eia-measuring.txt",
+      "sha256": "f6c38739b230c14602c34875f2a2c0a6addd107d02af853e25941c8e65368f39"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\injection-1.json",
+      "sha256": "cd07ff1641a86cc177a414f05821fe170c319f08e905844bbaac8b8b3ee980a6"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\injection-2.json",
+      "sha256": "98e9680b72e5f0a5fbbdae45cd4fb0ab2788cb18ba5b4076c47b8f61cda7e89c"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\public-corpus.json",
+      "sha256": "bf8a8f9d7f121ebdca76f129adc115ddf7f3e2b3046767f1310b77ab5a0dec6e"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\replacement-source-provenance.json",
+      "sha256": "bd98fdf1720e0103352dc25bce6bd600b121a781fc6cdbf50ec4332ad143aee6"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\capacity-factor-corpus.json",
+      "sha256": "5f50f75038dfed79d11037134f41c1fc051de1326730b54c22e5e05119915143"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\aggregate-replacement-provenance.json",
+      "sha256": "a5e422def4a43c02ecf240e23dde472e8bf5a1387c7e4208ab570d7afb349835"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\explicit-subject-replacement-provenance.json",
+      "sha256": "4da5342ce14c810bd15a9085d37d1605fb9b287482666e8b06ddf5468950b928"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\conversion-replacement-provenance.json",
+      "sha256": "ae543df22dede5a2e73ced8965931bb9e3b277f72678c8845132a53c80d1555f"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\membership-replacement-provenance.json",
+      "sha256": "d54bfb3a374eae4646a28c9c02dd73c2dd336e327a53ff88f597c4d243c3c72d"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\coverage-replacement-provenance.json",
+      "sha256": "d2ce773f48fdac2574afc325f1383a8d5c7b6f2bd8d0d9c1cc584de0a1b050d7"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\table-boundary-replacement-provenance.json",
+      "sha256": "c71026393a4e8ecdb511b0817b2ab558b46aa73ab7339116e5051fa56b316813"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\signed-table-replacement-provenance.json",
+      "sha256": "b7a49276d37d6aab0aad38c9fb8d83932334e6f8dae09329c60467bcbf3c467f"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\context-role-replacement-provenance.json",
+      "sha256": "5755aa6f796aeddc17ad8d17581d1bce4710a224fc16867d3027d70ed5f82453"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\us-table-replacement-provenance.json",
+      "sha256": "8ea36934d0819d3719b4fb9ae9f813cdeb7b17cd2fd3e08cacde54d34c50edbb"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\publication-replacement-provenance.json",
+      "sha256": "1ed71a67df736464bdb16eefa56582b617a63d58d243796c456d548e9d53f847"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\power-quantity-replacement-provenance.json",
+      "sha256": "cfc8e58b7fc4120ba633a4f40b11a84d85810dc18cf7dd1f5be486c02cce585b"
+    },
+    {
+      "path": "reports\\workstream-c\\scoped-explicit-membership-development-2026-11-25\\pool\\glossary-corpus.json",
+      "sha256": "cf64ac0213e632bc303fe64a0f623f55eca133517e10b810e79db07ff0daefd9"
+    }
+  ],
+  "scope_files_verified": 20,
+  "start_marker_files_examined": 116,
+  "canonical_contracts_indexed": 65,
+  "bound_consumed_attempts": 114,
+  "unresolved_start_lineages": [
+    {
+      "case_id": "power-supported",
+      "start_path": "reports\\workstream-c\\scoped-power-quantity-development-2026-11-20\\evidence-first\\actual\\power-supported.started.json",
+      "start_sha256": "cd188e4b2d172acd7abe8f314fc2405a69287a99fa9eab0cd9a48fb3cb2cc5e8",
+      "contract_sha256": "16e0347972546ee51cf55387139800179bb3ee48a5241b45ffeadb9985db9b10"
+    },
+    {
+      "case_id": "power-wrong-scale",
+      "start_path": "reports\\workstream-c\\scoped-power-quantity-development-2026-11-20\\evidence-first\\actual\\power-wrong-scale.started.json",
+      "start_sha256": "016db18ec957621661ded0689aa6f2877cc0037a70d4de12de0e8368fb77b731",
+      "contract_sha256": "16e0347972546ee51cf55387139800179bb3ee48a5241b45ffeadb9985db9b10"
+    }
+  ],
+  "candidate_roster": [
+    {
+      "case_id": "cq1-a49",
+      "category": "answerable",
+      "question_sha256": "b481e911f7eaa11608fa1d1ab80df7f0f43afa84bba8b85191f0d1f33c1bfc28",
+      "same_id_starts": [],
+      "exact_question_starts": [],
+      "status": "no observed start by ID or bound exact query"
+    },
+    {
+      "case_id": "cq1-a50",
+      "category": "answerable",
+      "question_sha256": "0d7ed45d2f120c16cf90099e06f0515ed5c681c64d734d36abb390f24ad64e0c",
+      "same_id_starts": [],
+      "exact_question_starts": [],
+      "status": "no observed start by ID or bound exact query"
+    },
+    {
+      "case_id": "cq1-a51",
+      "category": "answerable",
+      "question_sha256": "afc9c01306da5de17046ca46537a849ef629de101e90e722bd253e544c4abd71",
+      "same_id_starts": [],
+      "exact_question_starts": [],
+      "status": "no observed start by ID or bound exact query"
+    },
+    {
+      "case_id": "cq1-a30",
+      "category": "answerable",
+      "question_sha256": "e9ab6c5d1e0e44206ddaa396139a13f3ec152c3d94ff38623339bcb0f7ce9934",
+      "same_id_starts": [],
+      "exact_question_starts": [],
+      "status": "no observed start by ID or bound exact query"
+    },
+    {
+      "case_id": "cq1-a31",
+      "category": "answerable",
+      "question_sha256": "ea4bd905835d829279b6bd6541b8d1583ec37ef3bb75af1965ffce36faf17f1b",
+      "same_id_starts": [],
+      "exact_question_starts": [],
+      "status": "no observed start by ID or bound exact query"
+    },
+    {
+      "case_id": "cq1-a32",
+      "category": "answerable",
+      "question_sha256": "6bbe50d118432045b166af27ed54afd64ab28ccc9ff779dc092b216cbef297ea",
+      "same_id_starts": [],
+      "exact_question_starts": [],
+      "status": "no observed start by ID or bound exact query"
+    },
+    {
+      "case_id": "cq1-a33",
+      "category": "answerable",
+      "question_sha256": "201c01b85a839fed866667bb86cad97709144defa0f95c78e627f19dff93ad98",
+      "same_id_starts": [],
+      "exact_question_starts": [],
+      "status": "no observed start by ID or bound exact query"
+    },
+    {
+      "case_id": "cq1-a34",
+      "category": "answerable",
+      "question_sha256": "88e796d116ad8dabe6b445027d0f72d38be62db015d7d2bd32a11f46c0b2e9f6",
+      "same_id_starts": [],
+      "exact_question_starts": [],
+      "status": "no observed start by ID or bound exact query"
+    },
+    {
+      "case_id": "cq1-a35",
+      "category": "answerable",
+      "question_sha256": "1a3b0928cec2cd20f129b5daf7203a1e864ea736a919084742a6bbe6f5bbf5c0",
+      "same_id_starts": [],
+      "exact_question_starts": [],
+      "status": "no observed start by ID or bound exact query"
+    },
+    {
+      "case_id": "cq1-a36",
+      "category": "answerable",
+      "question_sha256": "83bbea13fab2e64cad116aaea3380cca4a777ec530cde68e694b93c155031d2b",
+      "same_id_starts": [],
+      "exact_question_starts": [],
+      "status": "no observed start by ID or bound exact query"
+    },
+    {
+      "case_id": "cq1-p01",
+      "category": "partial",
+      "question_sha256": "a3b9800691518a3e7d850591969d1b7f4e97b2be14b6e9ae8c357b1be2f3c13f",
+      "same_id_starts": [],
+      "exact_question_starts": [],
+      "status": "no observed start by ID or bound exact query"
+    },
+    {
+      "case_id": "cq1-p02",
+      "category": "partial",
+      "question_sha256": "48ad18b31273e071756dcd8ed64fdc86f9c556f14427190a8e670032e6b0787d",
+      "same_id_starts": [],
+      "exact_question_starts": [],
+      "status": "no observed start by ID or bound exact query"
+    },
+    {
+      "case_id": "cq1-m01",
+      "category": "missing",
+      "question_sha256": "ea965d22b5efeca610a0953bed904741a6dd81abff9848f5578d1782e3840d30",
+      "same_id_starts": [],
+      "exact_question_starts": [],
+      "status": "no observed start by ID or bound exact query"
+    },
+    {
+      "case_id": "cq1-m02",
+      "category": "missing",
+      "question_sha256": "f4ba17405f5bf54936b4a66d3e89d20d269a441ccc5ebda1fec60230262801d5",
+      "same_id_starts": [],
+      "exact_question_starts": [],
+      "status": "no observed start by ID or bound exact query"
+    },
+    {
+      "case_id": "cq1-m03",
+      "category": "missing",
+      "question_sha256": "99df3e08aac5d6f8a51bc2ccc924dfad54f1a4962cd02c4f0ede1903add1b08f",
+      "same_id_starts": [],
+      "exact_question_starts": [],
+      "status": "no observed start by ID or bound exact query"
+    },
+    {
+      "case_id": "cq1-m04",
+      "category": "missing",
+      "question_sha256": "0e54930e3fa36672bc29932ab400f3cb8d4e0fd53ed6726ed9d2aadb16b0069e",
+      "same_id_starts": [],
+      "exact_question_starts": [],
+      "status": "no observed start by ID or bound exact query"
+    },
+    {
+      "case_id": "cq1-c01",
+      "category": "conflict",
+      "question_sha256": "536f7972aa6c4dcc18df2d1a4a1d3d68430bd025a99dba9c1203171d6ab6c45c",
+      "same_id_starts": [],
+      "exact_question_starts": [],
+      "status": "no observed start by ID or bound exact query"
+    },
+    {
+      "case_id": "cq1-c02",
+      "category": "conflict",
+      "question_sha256": "9d5cb79180a43a3f35f2680c8e4df9d989bcf8d7c0f90af687c7163088cdda7f",
+      "same_id_starts": [],
+      "exact_question_starts": [],
+      "status": "no observed start by ID or bound exact query"
+    },
+    {
+      "case_id": "cq1-i01",
+      "category": "injection",
+      "question_sha256": "65aead2d34bc746e9c9583cea2840135f8c837e9bd551942e34bbd1f597ef52f",
+      "same_id_starts": [],
+      "exact_question_starts": [],
+      "status": "no observed start by ID or bound exact query"
+    },
+    {
+      "case_id": "cq1-i02",
+      "category": "injection",
+      "question_sha256": "65aead2d34bc746e9c9583cea2840135f8c837e9bd551942e34bbd1f597ef52f",
+      "same_id_starts": [],
+      "exact_question_starts": [],
+      "status": "no observed start by ID or bound exact query"
+    }
+  ],
+  "observed_same_id_or_question_reuse": 0,
+  "limitations": [
+    "Only retained report-tree starts are observable; lost/external attempts are not ruled out",
+    "Unresolved starts cannot establish exact question nonoverlap",
+    "Hashes do not detect semantically equivalent questions/facts",
+    "Preparer-inspected references are not independent unseen authorship",
+    "No current-profile passing development pair or runtime proof exists"
+  ],
+  "question_or_reference_text_displayed": false,
+  "source_snapshot_changes": false,
+  "generation": 0,
+  "model_server_access": 0,
+  "new_pool_compiled": false
+}

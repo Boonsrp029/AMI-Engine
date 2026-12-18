@@ -1,0 +1,12 @@
+{
+  "case_id": "qr-p01",
+  "passed": false,
+  "schema": "ami-qwen-native-render-observation-v1",
+  "contract_sha256": "ab41ece477fa083908deff8e96cd69a9f164dbd05b5c90e958e868a905d095e8",
+  "native_token_counts_verified": false,
+  "nemo_invocations": 0,
+  "error_type": "ValueError",
+  "metadata_requests": 1,
+  "render_posts": 0,
+  "worker_elapsed_seconds": 3.4060000000026776
+}

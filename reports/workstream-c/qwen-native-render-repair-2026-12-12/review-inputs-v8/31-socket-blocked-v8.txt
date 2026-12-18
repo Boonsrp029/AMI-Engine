@@ -1,0 +1,2 @@
+{"verified": true, "execution_authorized": false, "server_requests": 0}
+Socket-blocked v8 inspection passed; no live grant/output created.

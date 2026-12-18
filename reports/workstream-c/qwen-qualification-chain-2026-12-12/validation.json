@@ -1,0 +1,10 @@
+{
+  "status": "preparation verified; live execution and new static review not authorized",
+  "source_pins_verified": 17,
+  "historical_and_current_frozen_snapshot_files_verified": 70,
+  "links_resolve": true,
+  "proposed_output_absent": true,
+  "code_changes": false,
+  "model_server_access": 0,
+  "goal_complete": false
+}

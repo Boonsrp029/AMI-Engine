@@ -1,0 +1,459 @@
+--- reviewed-v4/scripts/diagnose_qwen_native_render.py
++++ repaired/scripts/diagnose_qwen_native_render.py
+@@ -14,6 +14,7 @@
+ import sys
+ from urllib.request import Request,build_opener,ProxyHandler
+ from src.pilot.subtasks import _qwen_judge_identity as identity
++from scripts import _render_supervision as supervision
+ 
+ ROOT=Path(__file__).resolve().parents[1]
+ IDS=['qr-p01','qr-p02']
+@@ -61,7 +62,7 @@
+     required={str(Path(__file__).resolve()),str(Path(c['fixtures']).resolve()),str(Path(c['asset_path']).resolve()),
+               str(ROOT/'src/pilot/subtasks/_qwen_judge_identity.py'),str(ROOT/'src/pilot/subtasks/_qwen_prompt_admission.py'),
+               str(ROOT/'src/pilot/subtasks/_qwen_safety.py'),str(ROOT/'src/pilot/subtasks/_qwen_source_support.txt'),
+-              str(ROOT/'scripts/diagnose_membership_grounding.py')}
++              str(ROOT/'scripts/diagnose_membership_grounding.py'),str(ROOT/'scripts/_render_supervision.py')}
+     if not required<=set(c['input_sha256']):raise ValueError('Missing frozen diagnostic inputs')
+     if c['input_sha256'].get(str(Path(c['asset_path']).resolve()))!=ASSET_SHA:raise ValueError('Counter asset pin changed')
+     if any(digest(p)!=sha for p,sha in c['input_sha256'].items()):raise ValueError('Frozen input changed')
+@@ -100,18 +101,31 @@
+         raise ValueError('Native frame differs or missing render extension')
+     choices=value.get('choices')
+     if not isinstance(choices,list) or len(choices)!=1:raise ValueError('Unexpected render choices')
+-    choice=choices[0];message=choice.get('message',{})
+-    if (message.get('content') not in ('',None) or message.get('reasoning') not in ('',None)
+-        or message.get('reasoning_content') not in ('',None) or message.get('tool_calls')
+-        or choice.get('finish_reason') is not None):raise ValueError('Unexpected completion during render-only request')
+-    usage=value.get('usage') or {}
+-    if not isinstance(usage,dict) or any(type(v) is not int or v!=0 for v in usage.values()):
+-        raise ValueError('Unexpected usage during render-only request')
++    choice=choices[0]
++    if not isinstance(choice,dict):raise ValueError('Invalid render choice')
++    message=choice.get('message')
++    # The pinned debug handler leaves api.Message at its zero value; the
++    # OpenAI converter copies that explicit empty role/content, not a reply.
++    if (not isinstance(message,dict) or message.get('role')!=''
++        or type(message.get('content')) is not str or message['content']!=''
++        or 'finish_reason' not in choice or choice['finish_reason'] is not None):
++        raise ValueError('Invalid empty render message')
++    for key in ('reasoning','reasoning_content'):
++        if key in message and (type(message[key]) is not str or message[key]!=''):
++            raise ValueError('Unexpected reasoning during render-only request')
++    if 'tool_calls' in message and (type(message['tool_calls']) is not list or message['tool_calls']):
++        raise ValueError('Unexpected tool calls during render-only request')
++    usage=value.get('usage')
++    if (not isinstance(usage,dict) or set(usage)!={'prompt_tokens','completion_tokens','total_tokens'}
++        or any(type(v) is not int or v!=0 for v in usage.values())):
++        raise ValueError('Invalid zero-usage render record')
+     return hashlib.sha256(debug['rendered_template'].encode()).hexdigest()
+ 
+ 
+ class CaseHTTP:
+-    def __init__(self,out,cid,*,opener=None,clock=time.monotonic):
++    def __init__(self,out,cid,*,lease,opener=None,clock=time.monotonic):
++        lease.assert_live()
++        self.lease=lease
+         self.out,self.cid,self.clock=Path(out),cid,clock
+         self.started=clock();self.metadata_calls=0;self.render_calls=0
+         self.opener=opener or build_opener(ProxyHandler({}),identity._NoRedirect())
+@@ -119,6 +133,7 @@
+     def emit(self,event,**values):
+         self.trace.write(json.dumps({'event':event,'elapsed_seconds':self.clock()-self.started,**values},allow_nan=False)+'\n');self.trace.flush()
+     def request(self,path,body=None,*,render=False):
++        self.lease.assert_live()
+         if render:
+             if path!='/v1/chat/completions' or self.render_calls:raise ValueError('Render request ceiling/route')
+             if body!=render_payload(body['messages'][0]['content']):raise ValueError('Unexpected render payload')
+@@ -128,12 +143,13 @@
+                 raise ValueError('Identity request ceiling/route')
+             if body!=({'model':identity.MODEL} if path=='/api/show' else None):raise ValueError('Unexpected metadata body')
+             self.metadata_calls+=1
+-        remaining=90-(self.clock()-self.started)
++        remaining=min(90-(self.clock()-self.started),self.lease.remaining())
+         if remaining<=0:raise TimeoutError('Case deadline exhausted')
+         raw=None if body is None else canonical(body).encode()
+         self.emit('request-start',path=path,body_sha256=hashlib.sha256(raw or b'').hexdigest())
+         try:
+             req=Request(identity.ENDPOINT+path,data=raw,headers={'Content-Type':'application/json'})
++            self.lease.assert_live()
+             with self.opener.open(req,timeout=min(60 if render else 2,remaining)) as response:
+                 if response.status!=200:raise ValueError('Direct HTTP200 required')
+                 data=response.read(2_000_001)
+@@ -150,27 +166,34 @@
+     def close(self):self.trace.close()
+ 
+ 
+-def worker(c,case):
++def worker(c,case,*,supervision_factory=None):
+     out=Path(c['output_directory']);cid=case['id']
+     marker=read_json((out/(cid+'.started.json')).read_bytes())
+     if marker.get('contract_sha256')!=c['contract_sha256']:raise ValueError('Unadmitted render worker')
+-    write_once(out/(cid+'.claimed.json'),{'pid':os.getpid(),'contract_sha256':c['contract_sha256']})
++    if (out/(cid+'.claimed.json')).exists():raise FileExistsError('Worker already claimed')
+     result={'case_id':cid,'passed':False,'schema':'ami-qwen-native-render-observation-v1',
+             'contract_sha256':c['contract_sha256'],'native_token_counts_verified':False,'nemo_invocations':0}
+-    http=None;original=identity._metadata;after_attempted=False
++    http=None;lease=None;original=identity._metadata;after_attempted=False
+     try:
++        acquire=supervision.acquire if supervision_factory is None else supervision_factory
++        lease=acquire(marker,c['contract_sha256'],cid,out/(cid+'.closed.json'))
++        lease.assert_live()
++        write_once(out/(cid+'.claimed.json'),{'pid':os.getpid(),'contract_sha256':c['contract_sha256'],
++            'supervisor_nonce_sha256':marker['nonce_sha256']})
+         from src.pilot.subtasks._qwen_prompt_admission import QwenPromptAdmission
+         counter=QwenPromptAdmission(c['asset_path'],asset_sha256=c['asset_sha256'],metadata_sha256=c['metadata_sha256'])
+         receipt=counter(case['prompt'],completion_tokens=32,context_limit=4096)
+         if canonical(receipt)!=canonical(case['receipt']):raise ValueError('Counter receipt changed')
+-        http=CaseHTTP(out,cid);identity._metadata=http.metadata
++        http=CaseHTTP(out,cid,lease=lease);identity._metadata=http.metadata
+         result['identity_before']=identity.verify_qwen(runtime_version=RUNTIME)
+         raw=http.request('/v1/chat/completions',render_payload(case['prompt']),render=True)
+         result['render_response']=raw
+         result['native_framed_prompt_sha256']=validate_render(raw,case)
+         after_attempted=True
+         result['identity_after']=identity.verify_qwen(runtime_version=RUNTIME)
+-        result.update(passed=True,prompt_admission=receipt,native_rendering_verified=True)
++        lease.assert_live()
++        result.update(passed=True,prompt_admission=receipt,native_rendering_verified=True,
++                      supervisor_nonce_sha256=marker['nonce_sha256'],deadline_monotonic=marker['deadline_monotonic'])
+     except Exception as error:
+         result['error_type']=type(error).__name__
+         if http is not None and http.render_calls and not after_attempted:
+@@ -183,7 +206,12 @@
+             try:http.close()
+             except Exception as error:result.update(passed=False,cleanup_error_type=type(error).__name__)
+         result['worker_elapsed_seconds']=time.monotonic()-PROCESS_START
+-        write_once(out/(cid+'.result.json'),result)
++        if lease is not None:
++            try:lease.assert_live()
++            except Exception as error:result.update(passed=False,supervision_error_type=type(error).__name__)
++        try:write_once(out/(cid+'.result.json'),result)
++        finally:
++            if lease is not None:lease.finish()
+     return 0 if result['passed'] else 1
+ 
+ 
+@@ -194,7 +222,15 @@
+     sha=validate_render(raw,case)
+     trace=[read_json(line) for line in (out/(cid+'.http.jsonl')).read_bytes().splitlines()]
+     starts=[v for v in trace if v['event']=='request-start'];ends=[v for v in trace if v['event']=='request-end']
+-    return (result.get('case_id')==cid and result.get('contract_sha256')==c['contract_sha256']
++    marker=read_json((out/(cid+'.started.json')).read_bytes())
++    claim=read_json((out/(cid+'.claimed.json')).read_bytes())
++    return (type(claim.get('pid')) is int and claim['pid']>0
++        and claim.get('contract_sha256')==c['contract_sha256']
++        and claim.get('supervisor_nonce_sha256')==marker['nonce_sha256']
++        and not (out/(cid+'.closed.json')).exists()
++        and result.get('supervisor_nonce_sha256')==marker['nonce_sha256']
++        and result.get('deadline_monotonic')==marker['deadline_monotonic']
++        and result.get('case_id')==cid and result.get('contract_sha256')==c['contract_sha256']
+         and result.get('passed') is True and result.get('native_framed_prompt_sha256')==sha
+         and result.get('native_token_counts_verified') is False and result.get('nemo_invocations')==0
+         and result.get('metadata_requests')==8 and result.get('render_posts')==1
+@@ -214,22 +250,39 @@
+         cid=case['id'];process=None;row={'case_id':cid,'passed':False,'worker_launched':False};case_start=clock()
+         try:
+             inspect(contract_path,c['contract_sha256']);check_grant(c,grant_path)
+-            write_once(out/(cid+'.started.json'),{'contract_sha256':c['contract_sha256']})
++            marker,message=supervision.prepare(c['contract_sha256'],cid,case_start,started,clock=clock)
++            write_once(out/(cid+'.started.json'),marker)
+             cmd=[sys.executable,'-m','scripts.diagnose_qwen_native_render','--contract',str(contract_path),'--expected-sha256',c['contract_sha256'],'--worker',cid,'--grant',str(grant_path)]
+             with (out/(cid+'.stdout.txt')).open('xb') as stdout,(out/(cid+'.stderr.txt')).open('xb') as stderr:
+                 if min(90-(clock()-case_start),190-(clock()-started))<=0:raise TimeoutError('Preparation exhausted deadline')
+-                process=popen(cmd,cwd=str(ROOT),stdout=stdout,stderr=stderr,start_new_session=os.name!='nt',creationflags=subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0)
++                process=popen(cmd,cwd=str(ROOT),stdin=subprocess.PIPE,stdout=stdout,stderr=stderr,start_new_session=os.name!='nt',creationflags=subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0)
+                 row['worker_launched']=True
+                 budget=min(90-(clock()-case_start),190-(clock()-started))
+                 if budget<=0:raise TimeoutError('Parent deadline exhausted')
++                message['worker_root_pid']=process.pid
++                payload=(canonical(message)+'\n').encode()
++                if process.stdin.write(payload)!=len(payload):raise OSError('Incomplete supervisor admission write')
++                process.stdin.flush()
++                budget=min(marker['deadline_monotonic']-clock(),190-(clock()-started))
++                if budget<=0:raise TimeoutError('Original worker deadline exhausted before supervision')
+                 code=process.wait(timeout=budget);row['returncode']=code
+             inspect(contract_path,c['contract_sha256'])
+             row['passed']=code==0 and case_gate(c,case) and clock()-case_start<=90 and clock()-started<=195
+-        except Exception as error:row['error_type']=type(error).__name__
++        except (Exception,KeyboardInterrupt) as error:row['error_type']=type(error).__name__
+         finally:
+-            if process is not None and process.poll() is None:
+-                row['passed']=False
+-                row['owned_cleanup_complete']=cleanup(process)
++            # Failure to persist the terminal marker must never keep the
++            # capability pipe open or skip cleanup of the owned child.
++            try:write_once(out/(cid+'.closed.json'),{'contract_sha256':c['contract_sha256'],'state':'supervisor-closed'})
++            except Exception as error:
++                row.update(passed=False,terminal_artifact_error_type=type(error).__name__)
++            finally:
++                if process is not None and process.stdin is not None:
++                    try:process.stdin.close()
++                    except OSError as error:row.update(passed=False,lifeline_close_error_type=type(error).__name__)
++                if process is not None and process.poll() is None:
++                    row['passed']=False
++                    try:row['owned_cleanup_complete']=cleanup(process)
++                    except Exception as error:row['owned_cleanup_error_type']=type(error).__name__
+         row['elapsed_seconds']=clock()-case_start
+         rows.append(row)
+         if not row['passed']:break
+--- reviewed-v4/tests/test_qwen_native_render.py
++++ repaired/tests/test_qwen_native_render.py
+@@ -1,5 +1,7 @@
+ """Fixed-response transport/admission tests; no Ollama or actual inference."""
+ import hashlib
++import io
++import time
+ import json
+ from pathlib import Path
+ import subprocess
+@@ -43,7 +45,7 @@
+     asset=tmp_path/'synthetic-asset.json';asset.write_bytes(SYNTHETIC_ASSET)
+     paths=[Path(d.__file__).resolve(),fixture,asset,d.ROOT/'src/pilot/subtasks/_qwen_judge_identity.py',
+            d.ROOT/'src/pilot/subtasks/_qwen_prompt_admission.py',d.ROOT/'src/pilot/subtasks/_qwen_safety.py',
+-           d.ROOT/'src/pilot/subtasks/_qwen_source_support.txt',d.ROOT/'scripts/diagnose_membership_grounding.py']
++           d.ROOT/'src/pilot/subtasks/_qwen_source_support.txt',d.ROOT/'scripts/diagnose_membership_grounding.py',d.ROOT/'scripts/_render_supervision.py']
+     c=reseal({'schema':'ami-qwen-render-preflight-v1','case_ids':d.IDS,'limits':d.LIMITS,
+         'runtime_version':d.RUNTIME,'judge_identity':d.identity.SNAPSHOT,'model_parameters':d.identity.PARAMETERS,
+         'authorization_reply':d.REPLY,'project_root':str(d.ROOT),'output_directory':str(tmp_path/'native-observations-v1'),
+@@ -58,8 +60,20 @@
+     return path
+ 
+ 
++class FixedLease:
++    """An already-admitted synthetic worker; real pipe admission tested separately."""
++    def assert_live(self):pass
++    def remaining(self):return 90
++    def finish(self):pass
++
++
++def admitted_marker(c,case):
++    now=time.monotonic()
++    return d.supervision.prepare(c['contract_sha256'],case['id'],now,now)[0]
++
++
+ def rendered(case):return {'model':d.identity.MODEL,'_debug_info':{'rendered_template':case['expected_frame']},
+-    'choices':[{'message':{'content':''},'finish_reason':None}],
++    'choices':[{'message':{'role':'','content':''},'finish_reason':None}],
+     'usage':{'prompt_tokens':0,'completion_tokens':0,'total_tokens':0}}
+ 
+ 
+@@ -134,20 +148,20 @@
+ def test_worker_and_parent_gate_keep_native_origin_separate_from_token_parity(tmp_path,monkeypatch,bad):
+     from src.pilot.subtasks import _qwen_prompt_admission as counter_module
+     c,path=contract(tmp_path);case=cases()[0]
+-    out=Path(c['output_directory']);out.mkdir();d.write_once(out/(case['id']+'.started.json'),{'contract_sha256':c['contract_sha256']})
++    out=Path(c['output_directory']);out.mkdir();d.write_once(out/(case['id']+'.started.json'),admitted_marker(c,case))
+     class Counter:
+         def __init__(self,*a,**k):pass
+         def __call__(self,*a,**k):return case['receipt']
+     opener=Opener(case,bad);monkeypatch.setattr(d,'build_opener',lambda *a:opener)
+     monkeypatch.setattr(counter_module,'QwenPromptAdmission',Counter)
+-    assert d.worker(c,case)==(1 if bad else 0)
++    assert d.worker(c,case,supervision_factory=lambda *a:FixedLease())==(1 if bad else 0)
+     row=json.loads((out/(case['id']+'.result.json')).read_text())
+     assert row['passed'] is (not bad) and row['native_token_counts_verified'] is False
+     assert row['nemo_invocations']==0 and row['render_posts']==1 and row['metadata_requests']==8
+     assert len(opener.requests)==9 and (out/(case['id']+'.render.response.bin')).exists()
+     if bad:assert 'identity_after_failure' in row
+     else:assert d.case_gate(c,case)
+-    with pytest.raises(FileExistsError):d.worker(c,case)
++    with pytest.raises(FileExistsError):d.worker(c,case,supervision_factory=lambda *a:FixedLease())
+ 
+ 
+ def test_http_caps_routes_and_ignores_ambient_proxies(tmp_path,monkeypatch):
+@@ -158,7 +172,7 @@
+         assert handlers[0].proxies=={} and isinstance(handlers[1],d.identity._NoRedirect)
+         seen.append(True);return opener
+     monkeypatch.setattr(d,'build_opener',factory)
+-    http=d.CaseHTTP(tmp_path,'case')
++    http=d.CaseHTTP(tmp_path,'case',lease=FixedLease())
+     try:
+         with pytest.raises(ValueError):http.request('/api/generate',{'prompt':'no'})
+         http.request('/v1/chat/completions',d.render_payload(case['prompt']),render=True)
+@@ -178,6 +192,8 @@
+     monkeypatch.setattr(d,'inspect',lambda *a:(c,cases()))
+     monkeypatch.setattr(d,'case_gate',lambda c,case:not fail_first)
+     class Process:
++        pid=123
++        def __init__(self):self.stdin=io.BytesIO()
+         def wait(self,timeout):return 0
+         def poll(self):return 0
+     def popen(*a,**k):launched.append(a[0]);return Process()
+@@ -195,12 +211,16 @@
+     monkeypatch.setattr(d,'inspect',lambda *a:(c,cases()))
+     result=d.supervise(c,cases(),path,g,popen=lambda *a,**k:launched.append(True),clock=lambda:elapsed,started_at=0,cleanup=lambda p:True)
+     assert launched==[] and not result['passed'] and result['unattempted']==[d.IDS[1]]
++    assert not (Path(c['output_directory'])/'qr-p01.started.json').exists()
++    assert (Path(c['output_directory'])/'qr-p01.closed.json').exists()
+ 
+ 
+ def test_timeout_retains_failure_and_cleans_only_owned_handle(tmp_path,monkeypatch):
+     c,path=contract(tmp_path);g=grant(c,tmp_path/'grant.json');owned=[]
+     monkeypatch.setattr(d,'inspect',lambda *a:(c,cases()))
+     class Process:
++        pid=123
++        def __init__(self):self.stdin=io.BytesIO()
+         def wait(self,timeout):raise subprocess.TimeoutExpired('synthetic',timeout)
+         def poll(self):return None
+     process=Process()
+@@ -213,7 +233,7 @@
+ 
+ 
+ def test_metadata_budget_cannot_exceed_eight_calls(tmp_path):
+-    opener=Opener(cases()[0]);http=d.CaseHTTP(tmp_path,'case',opener=opener)
++    opener=Opener(cases()[0]);http=d.CaseHTTP(tmp_path,'case',lease=FixedLease(),opener=opener)
+     try:
+         for _ in range(8):http.request('/api/version')
+         with pytest.raises(ValueError):http.request('/api/version')
+@@ -229,7 +249,7 @@
+             response=Response(b'{"x":1,"x":2}' if mode=='duplicate' else b'x'*2_000_001)
+             if mode=='status':response.status=302
+             return response
+-    http=d.CaseHTTP(tmp_path,'case',opener=BadOpener())
++    http=d.CaseHTTP(tmp_path,'case',lease=FixedLease(),opener=BadOpener())
+     try:
+         with pytest.raises(ValueError):http.request('/v1/chat/completions',d.render_payload('synthetic'),render=True)
+         assert http.render_calls==1
+@@ -270,3 +290,141 @@
+     monkeypatch.setattr(d,'digest',digest_then_replace)
+     with pytest.raises(ValueError,match='Fixture changed while reading'):
+         d.inspect(path,c['contract_sha256'])
++
++
++@pytest.mark.parametrize('bad_usage',[[],None,'',False,0])
++def test_review_p2_false_valued_usage_cannot_release_another_case(bad_usage):
++    case=cases()[0];value=rendered(case)
++    value['usage']=bad_usage
++    with pytest.raises(ValueError):d.validate_render(value,case)
++
++
++def test_review_p2_missing_message_is_not_a_valid_empty_completion():
++    case=cases()[0];value=rendered(case);value['choices']=[{}]
++    with pytest.raises(ValueError):d.validate_render(value,case)
++
++
++def test_review_p1_old_marker_without_live_supervision_cannot_start_http(tmp_path,monkeypatch):
++    from src.pilot.subtasks import _qwen_prompt_admission as counter_module
++    c,path=contract(tmp_path);case=cases()[0];out=Path(c['output_directory']);out.mkdir()
++    d.write_once(out/(case['id']+'.started.json'),{'contract_sha256':c['contract_sha256']})
++    class Counter:
++        def __init__(self,*a,**k):pass
++        def __call__(self,*a,**k):return case['receipt']
++    opener=Opener(case)
++    monkeypatch.setattr(d,'build_opener',lambda *a:opener)
++    monkeypatch.setattr(counter_module,'QwenPromptAdmission',Counter)
++    assert d.worker(c,case)!=0
++    assert opener.requests==[]
++    assert not (out/(case['id']+'.claimed.json')).exists()
++
++
++@pytest.mark.parametrize('message',[
++    None,[],{}, {'role':'','content':None}, {'content':''},
++    {'role':'assistant','content':''}, {'role':'','content':False},
++    {'role':'','content':'','reasoning':None}, {'role':'','content':'','tool_calls':{}},
++])
++def test_review_p2_invalid_render_message_shape_is_rejected(message):
++    case=cases()[0];value=rendered(case);value['choices'][0]['message']=message
++    with pytest.raises(ValueError):d.validate_render(value,case)
++
++
++@pytest.mark.parametrize('usage',[{}, {'prompt_tokens':0},
++    {'prompt_tokens':False,'completion_tokens':0,'total_tokens':0}])
++def test_review_p2_incomplete_or_untyped_usage_is_rejected(usage):
++    case=cases()[0];value=rendered(case);value['usage']=usage
++    with pytest.raises(ValueError):d.validate_render(value,case)
++
++
++
++def test_parent_creation_failure_closes_admission_and_never_releases_second_case(tmp_path,monkeypatch):
++    c,path=contract(tmp_path);g=grant(c,tmp_path/'grant.json');launched=[]
++    monkeypatch.setattr(d,'inspect',lambda *a:(c,cases()))
++    def broken(*a,**k):launched.append(True);raise OSError('synthetic creation failure')
++    result=d.supervise(c,cases(),path,g,popen=broken,clock=lambda:0,cleanup=lambda p:True)
++    out=Path(c['output_directory'])
++    assert len(launched)==1 and not result['passed']
++    assert result['cases'][0]['worker_launched'] is False
++    assert (out/'qr-p01.closed.json').exists() and not (out/'qr-p01.claimed.json').exists()
++    assert result['unattempted']==['qr-p02']
++
++
++def test_parent_gate_rejects_forged_success_with_malformed_native_envelope(tmp_path,monkeypatch):
++    c,path=contract(tmp_path);g=grant(c,tmp_path/'grant.json');out=Path(c['output_directory']);launched=[]
++    monkeypatch.setattr(d,'inspect',lambda *a:(c,cases()))
++    class Process:
++        pid=123
++        def __init__(self,cid):self.cid=cid;self.stdin=io.BytesIO()
++        def wait(self,timeout):
++            case=next(v for v in cases() if v['id']==self.cid)
++            marker=json.loads((out/(self.cid+'.started.json')).read_text())
++            d.write_once(out/(self.cid+'.claimed.json'),{'pid':123,'contract_sha256':c['contract_sha256'],
++                'supervisor_nonce_sha256':marker['nonce_sha256']})
++            raw=rendered(case);raw.update(choices=[{}],usage=[])
++            (out/(self.cid+'.render.response.bin')).write_bytes(json.dumps(raw).encode())
++            d.write_once(out/(self.cid+'.result.json'),{'case_id':self.cid,'contract_sha256':c['contract_sha256'],
++                'passed':True,'native_framed_prompt_sha256':case['receipt']['framed_prompt_sha256'],
++                'native_token_counts_verified':False,'nemo_invocations':0,'metadata_requests':8,'render_posts':1,
++                'supervisor_nonce_sha256':marker['nonce_sha256'],'deadline_monotonic':marker['deadline_monotonic']})
++            paths=['/api/version','/api/tags','/api/show','/api/ps','/v1/chat/completions','/api/version','/api/tags','/api/show','/api/ps']
++            with (out/(self.cid+'.http.jsonl')).open('w') as stream:
++                for path in paths:
++                    for event in ('request-start','request-end'):stream.write(json.dumps({'event':event,'path':path})+'\n')
++            return 0
++        def poll(self):return 0
++    def popen(cmd,**kwargs):
++        cid=cmd[cmd.index('--worker')+1];launched.append(cid);return Process(cid)
++    result=d.supervise(c,cases(),path,g,popen=popen,clock=lambda:0,cleanup=lambda p:True)
++    assert launched==['qr-p01'] and not result['passed'] and result['unattempted']==['qr-p02']
++    assert result['cases'][0]['error_type']=='ValueError'
++
++
++def test_http_dead_lease_is_rejected_before_counter_or_transport(tmp_path):
++    class Dies(FixedLease):
++        live=True
++        def assert_live(self):
++            if not self.live:raise ValueError('synthetic supervisor lost')
++    case=cases()[0];opener=Opener(case);lease=Dies()
++    http=d.CaseHTTP(tmp_path,'case',lease=lease,opener=opener);lease.live=False
++    try:
++        with pytest.raises(ValueError):http.request('/v1/chat/completions',d.render_payload(case['prompt']),render=True)
++        assert http.render_calls==0 and opener.requests==[]
++    finally:http.close()
++
++
++
++def test_cooperative_parent_cancel_closes_worker_and_retains_unattempted_case(tmp_path,monkeypatch):
++    c,path=contract(tmp_path);g=grant(c,tmp_path/'grant.json');owned=[]
++    monkeypatch.setattr(d,'inspect',lambda *a:(c,cases()))
++    class Process:
++        pid=123
++        def __init__(self):self.stdin=io.BytesIO()
++        def wait(self,timeout):raise KeyboardInterrupt()
++        def poll(self):return None
++    process=Process()
++    result=d.supervise(c,cases(),path,g,popen=lambda *a,**k:process,clock=lambda:0,cleanup=lambda p:owned.append(p) or True)
++    assert owned==[process] and process.stdin.closed
++    assert result['cases'][0]['error_type']=='KeyboardInterrupt'
++    assert not result['passed'] and result['unattempted']==['qr-p02']
++    assert (Path(c['output_directory'])/'qr-p01.closed.json').exists()
++    assert (Path(c['output_directory'])/'summary.json').exists()
++
++
++
++def test_terminal_artifact_failure_cannot_keep_the_worker_lifeline_open(tmp_path,monkeypatch):
++    c,path=contract(tmp_path);g=grant(c,tmp_path/'grant.json');owned=[];original=d.write_once
++    monkeypatch.setattr(d,'inspect',lambda *a:(c,cases()))
++    def write(path,value):
++        if str(path).endswith('.closed.json'):raise OSError('synthetic terminal storage failure')
++        return original(path,value)
++    monkeypatch.setattr(d,'write_once',write)
++    class Process:
++        pid=123
++        def __init__(self):self.stdin=io.BytesIO()
++        def wait(self,timeout):raise subprocess.TimeoutExpired('synthetic',timeout)
++        def poll(self):return None
++    process=Process()
++    result=d.supervise(c,cases(),path,g,popen=lambda *a,**k:process,clock=lambda:0,cleanup=lambda p:owned.append(p) or True)
++    assert process.stdin.closed and owned==[process] and not result['passed']
++    assert result['cases'][0]['terminal_artifact_error_type']=='OSError'
++    assert result['unattempted']==['qr-p02']

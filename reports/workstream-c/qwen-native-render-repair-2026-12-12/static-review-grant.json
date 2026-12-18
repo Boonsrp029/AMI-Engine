@@ -1,0 +1,8 @@
+{
+  "user_grant": "Authorize one Astra repair follow-up",
+  "manifest_sha256": "e92c5b5721d9ce9f01c12ada5b3c59f162d8951b44d64e58a03bd75c78c6a55e",
+  "scope": "One read-only static review; no edits/tests/model-server access/activation/extra agents",
+  "reviewer": "/root/native_render_safety_review",
+  "status": "authorized; delegation pending",
+  "live_render_authorized": false
+}

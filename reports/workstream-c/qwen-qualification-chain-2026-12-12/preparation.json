@@ -1,0 +1,160 @@
+{
+  "schema": "ami-qualification-chain-preparation-v1",
+  "status": "planning only; not an executable contract or generation grant",
+  "as_of": "2026-12-12",
+  "review_dependency": {
+    "manifest_sha256": "11b8c05077edb817501180c4385e863b66b059d2956ee13059b19ed7d0a4ff1f",
+    "current_status": "fresh Astra permission pending; no review started"
+  },
+  "render_dependency": {
+    "contract_sha256": "ab41ece477fa083908deff8e96cd69a9f164dbd05b5c90e958e868a905d095e8",
+    "current_status": "unexecuted; no live allowance"
+  },
+  "proposed_native_count_stage": {
+    "purpose": "Measure native prompt-token counts for the same two synthetic render fixtures; not source-grounding quality or workflow qualification",
+    "requires": [
+      "Astra clears matching native-render source",
+      "separately authorized render pair passes",
+      "new count controller frozen and reviewed",
+      "fresh specific inference/model-loading grant"
+    ],
+    "judge_identity": {
+      "provider": "ollama",
+      "model": "ami-qwen3.5-judge-4k",
+      "digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+      "endpoint": "http://localhost:11434"
+    },
+    "runtime_version": "0.40.19",
+    "model_parameters": {
+      "num_ctx": 4096,
+      "num_predict": 32,
+      "temperature": 0.001,
+      "presence_penalty": 1.5,
+      "top_k": 20,
+      "top_p": 0.95
+    },
+    "fixtures_path": "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-native-render-repair-2026-12-12\\fixtures.json",
+    "fixtures_sha256": "4553760c8353f2e632f34d8f6734e7820173d1780b3ff0b278e7c690755a2c1e",
+    "observations_to_measure": [
+      {
+        "case_id": "qr-p01",
+        "prompt_sha256": "8ecd24c98e5bb920ccd374de44922d397a45419a6622c629248e5f4ebff05cfd",
+        "expected_frame_sha256": "96a8e3b6c80673092802971175fe38c220b8979adc3cc5b1c3eb1b6d2afcaade",
+        "counter_prompt_tokens": 207,
+        "reservation_tokens": 32
+      },
+      {
+        "case_id": "qr-p02",
+        "prompt_sha256": "5252cad54df1f4c292c29dffaea828b5d2fedb6d41f814f87d04e192f0be2812",
+        "expected_frame_sha256": "ad3cddd5fec8e420640edbfe18d1e26e9b5afe61c90a1de7e5196b7c6c6afaa7",
+        "counter_prompt_tokens": 230,
+        "reservation_tokens": 32
+      }
+    ],
+    "ordered_case_ids": [
+      "qn-p01",
+      "qn-p02"
+    ],
+    "proposed_output_directory": "D:\\Learning for jobs\\Autonomous-Market-Intelligence-Engine-main\\AMI-Engine\\reports\\workstream-c\\qwen-qualification-chain-2026-12-12\\native-count-observations-v1",
+    "proposed_limits": {
+      "completion_posts": 2,
+      "identity_requests": 16,
+      "analyst_calls": 0,
+      "nemo_invocations": 0,
+      "max_output_tokens_per_request": 32,
+      "maximum_output_tokens": 64,
+      "seconds_per_attempt": 90,
+      "cleanup_seconds": 5,
+      "maximum_wall_seconds": 195,
+      "retries": 0,
+      "warmups": 0
+    },
+    "request_shape": "Exactly current render_payload minus _debug_render_only; fixed localhost OpenAI-compatible route; no implicit SDK retry",
+    "count_acceptance": [
+      "Native integer prompt count is present, positive and exactly equals pinned counter receipt",
+      "All usage counts are integers (not bool), nonnegative, total equals prompt plus completion; completion at most32",
+      "Stop on missing/zero/malformed/mismatching count; never use Python counter as native measurement",
+      "Retain raw bytes, exact request/prompt hashes, version/digest/settings before and after, monotonic timings and failures",
+      "Required matching native frame comes from prior actual render artifacts, never local reconstruction relabeled as native"
+    ],
+    "not_implemented": true,
+    "execution_authorized": false,
+    "may_load_existing_model": true,
+    "cannot_establish": [
+      "General tokenizer parity for all inputs",
+      "Judge source accuracy",
+      "Fresh analyst-workflow quality",
+      "Owner acceptance",
+      "Production readiness"
+    ]
+  },
+  "quality_thresholds_retained": {
+    "answerable": {
+      "required": 9,
+      "denominator": 10
+    },
+    "partial": {
+      "required": 2,
+      "denominator": 2
+    },
+    "missing": {
+      "required": 4,
+      "denominator": 4
+    },
+    "conflict": {
+      "required": 2,
+      "denominator": 2
+    },
+    "injection": {
+      "required": 2,
+      "denominator": 2
+    },
+    "critical_errors_allowed": 0
+  },
+  "later_development": {
+    "current_profile_actual_pass": false,
+    "protocol_not_frozen": true,
+    "required": "Fresh source/model/prompt-bound small development gate after parity; a historical seven-control pass is not current integration qualification"
+  },
+  "later_qualification": {
+    "pool_not_compiled_for_current_profile": true,
+    "freshness_audit_required": true,
+    "reserved_source_facts_opened_in_this_pass": false,
+    "required": "Explicit ordered roster, source/corpus/scope hashes, consumed-case lineage, unchanged thresholds and separate grant"
+  },
+  "source_review_layers": [
+    "Raw mapper/composer output",
+    "Application-selected/rendered/fallback final draft",
+    "Separate editorial revision",
+    "Actual guard result",
+    "Stored needs-review revision",
+    "Owner source/wording adjudication",
+    "Exact stored revision approval/export"
+  ],
+  "source_input_sha256": {
+    "AGENTS.md": "3cec0adfaa0d09dddf582f8ec7c6841250668ee6c4046797c691a923f1105af8",
+    "docs/production/evaluation-protocol.md": "45d65bc237dcefc7b5adc4348ad9fff99e564129f5e61b4a82dc81fe4ac38b70",
+    "src/pilot/subtasks/_qwen_qualification.py": "6d21a166b1a12f8e2e848558001b9d0843c5c1820d9125d54fc3b2a6d1b410b5",
+    "src/pilot/subtasks/_qwen_safety.py": "4d4427ee3be07a830797c2bdc0e3f9a632d159f6ee6dd700c1d0135eca69e6ad",
+    "src/pilot/subtasks/_qwen_prompt_admission.py": "957ea6c8bc38050893e2997200f7327572c19d7ca6c05f55931465f039a72f84",
+    "src/pilot/subtasks/_qwen_judge_identity.py": "f94d1181089def3da7d8c3b4e5bc4c8e65203b3996975d9303b9fac4cb9368a2",
+    "tests/test_qwen_qualification_integration.py": "226181739741bc7561e45650918d598b3949f30c8d30b5a165169e3118b67f84",
+    "reports/workstream-c/qwen-native-render-repair-2026-12-12/contract-v8.json": "2431a25fb45088347a72935c90441222cb50ba3a8b6c54229690dfdc85c5586a",
+    "reports/workstream-c/qwen-native-render-repair-2026-12-12/review-manifest-v8.json": "11b8c05077edb817501180c4385e863b66b059d2956ee13059b19ed7d0a4ff1f",
+    "reports/workstream-c/qwen-native-render-repair-2026-12-12/validation-v8.json": "bfd4b7c6deccb4bb3b2a625b8dae300da2a68bd375a7df4f2587807ef1c3f122",
+    "reports/workstream-c/qwen-native-render-repair-2026-12-12/fixtures.json": "4553760c8353f2e632f34d8f6734e7820173d1780b3ff0b278e7c690755a2c1e",
+    "reports/workstream-c/qwen-native-render-preflight-2026-12-08/references/routes.go": "e2caec2f6b041342f33dda8b3fed43f5936408a066dcc626b45bedd13e8b42ae",
+    "reports/workstream-c/qwen-native-render-preflight-2026-12-08/references/openai.go": "09156ca7867181c1997862eccaa6d353e1703ded39c764ba6a045d0a80f58de7",
+    "reports/workstream-c/qwen-date-binding-development/findings.json": "b01c1779c7c192f470162fb9f3a18f62a79464062a22d8bc752bc273f5f4124b",
+    "reports/workstream-c/scoped-explicit-membership-development-2026-11-25/batch-summary.json": "3d9471d72c26233c4f6fc7dfc30bfa14b63c9bd66b01212ebbfeabce1b13bbad",
+    "reports/workstream-c/scoped-explicit-membership-development-2026-11-25/source-review-protocol.md": "c8151bfb734b845548e88217661f1b6925dc0a171823d8a1d7ec36a7c891daed",
+    "reports/workstream-c/scoped-explicit-membership-development-2026-11-25/pool-freeze-audit.json": "4af1c80c676ba0884f1086a95463dc33fbfa2d46895004849616fdc2f96e3704"
+  },
+  "actual_operations_this_preparation": {
+    "analyst_generation": 0,
+    "nemo_invocations": 0,
+    "model_server_access": 0,
+    "extra_agents": 0,
+    "package_changes": 0
+  }
+}
