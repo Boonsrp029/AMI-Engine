@@ -1,0 +1,3753 @@
+{
+  "total_count": 27,
+  "jobs": [
+    {
+      "id": 149753211015,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3fyohw",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149753211015",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149753211015",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:55:14Z",
+      "started_at": "2026-12-11T04:55:17Z",
+      "completed_at": "2026-12-11T04:55:22Z",
+      "name": "setup-environment",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:55:18Z",
+          "completed_at": "2026-12-11T04:55:18Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T04:55:18Z",
+          "completed_at": "2026-12-11T04:55:20Z"
+        },
+        {
+          "name": "Set environment",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:55:20Z",
+          "completed_at": "2026-12-11T04:55:20Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T04:55:20Z",
+          "completed_at": "2026-12-11T04:55:21Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-11T04:55:21Z",
+          "completed_at": "2026-12-11T04:55:21Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149753211015",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000130241,
+      "runner_name": "GitHub Actions 1000130241",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 149753271661,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3f2VbQ",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149753271661",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149753271661",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:55:23Z",
+      "started_at": "2026-12-11T04:55:26Z",
+      "completed_at": "2026-12-11T05:27:36Z",
+      "name": "darwin-build",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:55:26Z",
+          "completed_at": "2026-12-11T04:55:27Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T04:55:27Z",
+          "completed_at": "2026-12-11T04:55:30Z"
+        },
+        {
+          "name": "Select Xcode 26.4.1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:55:30Z",
+          "completed_at": "2026-12-11T04:55:34Z"
+        },
+        {
+          "name": "Run echo $MACOS_SIGNING_KEY | base64 --decode > certificate.p12",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-11T04:55:34Z",
+          "completed_at": "2026-12-11T04:55:35Z"
+        },
+        {
+          "name": "Run actions/setup-go@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-11T04:55:35Z",
+          "completed_at": "2026-12-11T04:55:37Z"
+        },
+        {
+          "name": "Run cmake -S . -B build/go-license -DOLLAMA_LLAMA_BACKENDS= -DOLLAMA_MLX_BACKENDS= -DOLLAMA_PAYLOAD_INSTALL_PREFIX=dist/darwin-arm64 \"-DOLLAMA_GO_LICENSE_TARGETS=darwin/amd64;darwin/arm64\"",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T04:55:37Z",
+          "completed_at": "2026-12-11T05:27:09Z"
+        },
+        {
+          "name": "Log build results",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-11T05:27:09Z",
+          "completed_at": "2026-12-11T05:27:09Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-11T05:27:09Z",
+          "completed_at": "2026-12-11T05:27:26Z"
+        },
+        {
+          "name": "Post Run actions/setup-go@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-11T05:27:26Z",
+          "completed_at": "2026-12-11T05:27:33Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-11T05:27:33Z",
+          "completed_at": "2026-12-11T05:27:33Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-11T05:27:33Z",
+          "completed_at": "2026-12-11T05:27:35Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149753271661",
+      "labels": [
+        "macos-26-xlarge"
+      ],
+      "runner_id": 1000130259,
+      "runner_name": "GitHub Actions 1000130259",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 149753271669,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3f2VdQ",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149753271669",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149753271669",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:55:23Z",
+      "started_at": "2026-12-11T04:55:26Z",
+      "completed_at": "2026-12-11T05:01:06Z",
+      "name": "windows-build",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:55:26Z",
+          "completed_at": "2026-12-11T04:55:28Z"
+        },
+        {
+          "name": "Install clang and gcc-compat",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T04:55:28Z",
+          "completed_at": "2026-12-11T04:55:43Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:55:43Z",
+          "completed_at": "2026-12-11T04:55:48Z"
+        },
+        {
+          "name": "Run actions/setup-go@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-11T04:55:48Z",
+          "completed_at": "2026-12-11T04:55:50Z"
+        },
+        {
+          "name": "Verify gcc is actually clang",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-11T04:55:50Z",
+          "completed_at": "2026-12-11T04:55:50Z"
+        },
+        {
+          "name": "Setup Node.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T04:55:50Z",
+          "completed_at": "2026-12-11T04:55:57Z"
+        },
+        {
+          "name": "Run ./scripts/build_windows ollama ollamaArm64 app appArm64",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-11T04:55:57Z",
+          "completed_at": "2026-12-11T05:00:49Z"
+        },
+        {
+          "name": "Verify Windows build payloads",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-11T05:00:49Z",
+          "completed_at": "2026-12-11T05:00:49Z"
+        },
+        {
+          "name": "Log build results",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-11T05:00:49Z",
+          "completed_at": "2026-12-11T05:00:49Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T05:00:49Z",
+          "completed_at": "2026-12-11T05:00:55Z"
+        },
+        {
+          "name": "Post Setup Node.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-11T05:00:55Z",
+          "completed_at": "2026-12-11T05:00:55Z"
+        },
+        {
+          "name": "Post Run actions/setup-go@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-11T05:00:55Z",
+          "completed_at": "2026-12-11T05:01:02Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-11T05:01:02Z",
+          "completed_at": "2026-12-11T05:01:04Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 21,
+          "started_at": "2026-12-11T05:01:04Z",
+          "completed_at": "2026-12-11T05:01:04Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149753271669",
+      "labels": [
+        "windows"
+      ],
+      "runner_id": 1000130243,
+      "runner_name": "windows-1000130243",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149753271674,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3f2Veg",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149753271674",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149753271674",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:55:23Z",
+      "started_at": "2026-12-11T04:55:26Z",
+      "completed_at": "2026-12-11T05:12:40Z",
+      "name": "windows-depends (windows, amd64, ROCm 7, rocm7, https://download.amd.com/developer/eula/rocm-hub/...",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:55:26Z",
+          "completed_at": "2026-12-11T04:55:28Z"
+        },
+        {
+          "name": "Increase pagefile to 200 GB",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 2,
+          "started_at": "2026-12-11T04:55:28Z",
+          "completed_at": "2026-12-11T04:55:28Z"
+        },
+        {
+          "name": "Install system dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:55:28Z",
+          "completed_at": "2026-12-11T04:55:39Z"
+        },
+        {
+          "name": "Install Windows ARM64 cross compiler",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 4,
+          "started_at": "2026-12-11T04:55:39Z",
+          "completed_at": "2026-12-11T04:55:39Z"
+        },
+        {
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-11T04:55:39Z",
+          "completed_at": "2026-12-11T04:55:39Z"
+        },
+        {
+          "name": "Install CUDA ",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 6,
+          "started_at": "2026-12-11T04:55:39Z",
+          "completed_at": "2026-12-11T04:55:39Z"
+        },
+        {
+          "name": "Install ROCm 7.1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-11T04:55:39Z",
+          "completed_at": "2026-12-11T05:05:58Z"
+        },
+        {
+          "name": "Install Vulkan 7.1",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-12-11T05:05:58Z",
+          "completed_at": "2026-12-11T05:05:58Z"
+        },
+        {
+          "name": "Install cuDNN for MLX",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-12-11T05:05:58Z",
+          "completed_at": "2026-12-11T05:05:58Z"
+        },
+        {
+          "name": "Run actions/cache/save@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T05:05:58Z",
+          "completed_at": "2026-12-11T05:06:09Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-11T05:06:09Z",
+          "completed_at": "2026-12-11T05:06:14Z"
+        },
+        {
+          "name": "Run actions/cache@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-11T05:06:14Z",
+          "completed_at": "2026-12-11T05:06:15Z"
+        },
+        {
+          "name": "Build Windows dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-11T05:06:15Z",
+          "completed_at": "2026-12-11T05:12:06Z"
+        },
+        {
+          "name": "Log build results",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-11T05:12:06Z",
+          "completed_at": "2026-12-11T05:12:09Z"
+        },
+        {
+          "name": "Verify Windows CPU payloads",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-12-11T05:12:09Z",
+          "completed_at": "2026-12-11T05:12:09Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-11T05:12:09Z",
+          "completed_at": "2026-12-11T05:12:34Z"
+        },
+        {
+          "name": "Post Run actions/cache@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 31,
+          "started_at": "2026-12-11T05:12:34Z",
+          "completed_at": "2026-12-11T05:12:37Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 32,
+          "started_at": "2026-12-11T05:12:37Z",
+          "completed_at": "2026-12-11T05:12:39Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 33,
+          "started_at": "2026-12-11T05:12:39Z",
+          "completed_at": "2026-12-11T05:12:39Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149753271674",
+      "labels": [
+        "windows"
+      ],
+      "runner_id": 1000130257,
+      "runner_name": "windows-1000130257",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149753271691,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3f2Viw",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149753271691",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149753271691",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:55:23Z",
+      "started_at": "2026-12-11T04:55:26Z",
+      "completed_at": "2026-12-11T04:55:54Z",
+      "name": "linux-depends (amd64, llama-server-vulkan)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:55:27Z",
+          "completed_at": "2026-12-11T04:55:29Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T04:55:29Z",
+          "completed_at": "2026-12-11T04:55:34Z"
+        },
+        {
+          "name": "Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:55:34Z",
+          "completed_at": "2026-12-11T04:55:43Z"
+        },
+        {
+          "name": "Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-11T04:55:43Z",
+          "completed_at": "2026-12-11T04:55:44Z"
+        },
+        {
+          "name": "Increase Linux swap to 200 GB",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 5,
+          "started_at": "2026-12-11T04:55:44Z",
+          "completed_at": "2026-12-11T04:55:44Z"
+        },
+        {
+          "name": "Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T04:55:44Z",
+          "completed_at": "2026-12-11T04:55:49Z"
+        },
+        {
+          "name": "Post Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-11T04:55:49Z",
+          "completed_at": "2026-12-11T04:55:51Z"
+        },
+        {
+          "name": "Post Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T04:55:51Z",
+          "completed_at": "2026-12-11T04:55:51Z"
+        },
+        {
+          "name": "Post Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-11T04:55:51Z",
+          "completed_at": "2026-12-11T04:55:51Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-11T04:55:51Z",
+          "completed_at": "2026-12-11T04:55:52Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-11T04:55:52Z",
+          "completed_at": "2026-12-11T04:55:52Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149753271691",
+      "labels": [
+        "linux"
+      ],
+      "runner_id": 1000130258,
+      "runner_name": "linux-1000130258",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149753271702,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3f2Vlg",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149753271702",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149753271702",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:55:23Z",
+      "started_at": "2026-12-11T04:55:26Z",
+      "completed_at": "2026-12-11T05:05:39Z",
+      "name": "windows-depends (windows, amd64, CUDA 13 ARM64, cuda13Arm64Cross, https://developer.download.nvid...",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:55:26Z",
+          "completed_at": "2026-12-11T04:55:28Z"
+        },
+        {
+          "name": "Increase pagefile to 200 GB",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 2,
+          "started_at": "2026-12-11T04:55:28Z",
+          "completed_at": "2026-12-11T04:55:28Z"
+        },
+        {
+          "name": "Install system dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:55:28Z",
+          "completed_at": "2026-12-11T04:55:58Z"
+        },
+        {
+          "name": "Install Windows ARM64 cross compiler",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 4,
+          "started_at": "2026-12-11T04:55:58Z",
+          "completed_at": "2026-12-11T04:55:58Z"
+        },
+        {
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-11T04:55:58Z",
+          "completed_at": "2026-12-11T04:55:58Z"
+        },
+        {
+          "name": "Install CUDA 13.5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T04:55:58Z",
+          "completed_at": "2026-12-11T05:00:01Z"
+        },
+        {
+          "name": "Install ROCm ",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-11T05:00:01Z",
+          "completed_at": "2026-12-11T05:00:01Z"
+        },
+        {
+          "name": "Install Vulkan ",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-12-11T05:00:01Z",
+          "completed_at": "2026-12-11T05:00:01Z"
+        },
+        {
+          "name": "Install cuDNN for MLX",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-12-11T05:00:01Z",
+          "completed_at": "2026-12-11T05:00:01Z"
+        },
+        {
+          "name": "Run actions/cache/save@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T05:00:01Z",
+          "completed_at": "2026-12-11T05:00:20Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-11T05:00:20Z",
+          "completed_at": "2026-12-11T05:00:26Z"
+        },
+        {
+          "name": "Run actions/cache@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-11T05:00:26Z",
+          "completed_at": "2026-12-11T05:00:26Z"
+        },
+        {
+          "name": "Build Windows dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-11T05:00:26Z",
+          "completed_at": "2026-12-11T05:05:08Z"
+        },
+        {
+          "name": "Log build results",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-11T05:05:08Z",
+          "completed_at": "2026-12-11T05:05:09Z"
+        },
+        {
+          "name": "Verify Windows CPU payloads",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-12-11T05:05:09Z",
+          "completed_at": "2026-12-11T05:05:09Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-11T05:05:09Z",
+          "completed_at": "2026-12-11T05:05:20Z"
+        },
+        {
+          "name": "Post Run actions/cache@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 31,
+          "started_at": "2026-12-11T05:05:20Z",
+          "completed_at": "2026-12-11T05:05:37Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 32,
+          "started_at": "2026-12-11T05:05:37Z",
+          "completed_at": "2026-12-11T05:05:38Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 33,
+          "started_at": "2026-12-11T05:05:38Z",
+          "completed_at": "2026-12-11T05:05:38Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149753271702",
+      "labels": [
+        "windows"
+      ],
+      "runner_id": 1000130242,
+      "runner_name": "windows-1000130242",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149753271719,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3f2Vpw",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149753271719",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149753271719",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:55:23Z",
+      "started_at": "2026-12-11T04:55:26Z",
+      "completed_at": "2026-12-11T04:55:55Z",
+      "name": "linux-depends (amd64, mlx)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:55:27Z",
+          "completed_at": "2026-12-11T04:55:29Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T04:55:29Z",
+          "completed_at": "2026-12-11T04:55:31Z"
+        },
+        {
+          "name": "Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:55:31Z",
+          "completed_at": "2026-12-11T04:55:41Z"
+        },
+        {
+          "name": "Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-11T04:55:41Z",
+          "completed_at": "2026-12-11T04:55:42Z"
+        },
+        {
+          "name": "Increase Linux swap to 200 GB",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-11T04:55:42Z",
+          "completed_at": "2026-12-11T04:55:42Z"
+        },
+        {
+          "name": "Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T04:55:42Z",
+          "completed_at": "2026-12-11T04:55:49Z"
+        },
+        {
+          "name": "Post Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-11T04:55:49Z",
+          "completed_at": "2026-12-11T04:55:51Z"
+        },
+        {
+          "name": "Post Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T04:55:51Z",
+          "completed_at": "2026-12-11T04:55:51Z"
+        },
+        {
+          "name": "Post Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-11T04:55:51Z",
+          "completed_at": "2026-12-11T04:55:52Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-11T04:55:52Z",
+          "completed_at": "2026-12-11T04:55:52Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-11T04:55:52Z",
+          "completed_at": "2026-12-11T04:55:52Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149753271719",
+      "labels": [
+        "linux"
+      ],
+      "runner_id": 1000130252,
+      "runner_name": "linux-1000130252",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149753271742,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3f2Vvg",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149753271742",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149753271742",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:55:23Z",
+      "started_at": "2026-12-11T04:55:26Z",
+      "completed_at": "2026-12-11T04:55:48Z",
+      "name": "linux-depends (amd64, llama-server-cpu)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:55:26Z",
+          "completed_at": "2026-12-11T04:55:28Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T04:55:28Z",
+          "completed_at": "2026-12-11T04:55:30Z"
+        },
+        {
+          "name": "Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:55:30Z",
+          "completed_at": "2026-12-11T04:55:39Z"
+        },
+        {
+          "name": "Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-11T04:55:39Z",
+          "completed_at": "2026-12-11T04:55:40Z"
+        },
+        {
+          "name": "Increase Linux swap to 200 GB",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 5,
+          "started_at": "2026-12-11T04:55:40Z",
+          "completed_at": "2026-12-11T04:55:40Z"
+        },
+        {
+          "name": "Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T04:55:40Z",
+          "completed_at": "2026-12-11T04:55:44Z"
+        },
+        {
+          "name": "Post Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-11T04:55:44Z",
+          "completed_at": "2026-12-11T04:55:46Z"
+        },
+        {
+          "name": "Post Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T04:55:46Z",
+          "completed_at": "2026-12-11T04:55:46Z"
+        },
+        {
+          "name": "Post Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-11T04:55:46Z",
+          "completed_at": "2026-12-11T04:55:47Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-11T04:55:47Z",
+          "completed_at": "2026-12-11T04:55:47Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-11T04:55:47Z",
+          "completed_at": "2026-12-11T04:55:47Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149753271742",
+      "labels": [
+        "linux"
+      ],
+      "runner_id": 1000130253,
+      "runner_name": "linux-1000130253",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149753271747,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3f2Vww",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149753271747",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149753271747",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:55:23Z",
+      "started_at": "2026-12-11T04:56:48Z",
+      "completed_at": "2026-12-11T04:57:10Z",
+      "name": "linux-depends (arm64, llama-server-cpu)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:56:48Z",
+          "completed_at": "2026-12-11T04:56:51Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T04:56:51Z",
+          "completed_at": "2026-12-11T04:56:53Z"
+        },
+        {
+          "name": "Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:56:53Z",
+          "completed_at": "2026-12-11T04:57:00Z"
+        },
+        {
+          "name": "Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-11T04:57:00Z",
+          "completed_at": "2026-12-11T04:57:01Z"
+        },
+        {
+          "name": "Increase Linux swap to 200 GB",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 5,
+          "started_at": "2026-12-11T04:57:01Z",
+          "completed_at": "2026-12-11T04:57:01Z"
+        },
+        {
+          "name": "Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T04:57:01Z",
+          "completed_at": "2026-12-11T04:57:06Z"
+        },
+        {
+          "name": "Post Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-11T04:57:06Z",
+          "completed_at": "2026-12-11T04:57:07Z"
+        },
+        {
+          "name": "Post Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T04:57:07Z",
+          "completed_at": "2026-12-11T04:57:07Z"
+        },
+        {
+          "name": "Post Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-11T04:57:07Z",
+          "completed_at": "2026-12-11T04:57:08Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-11T04:57:08Z",
+          "completed_at": "2026-12-11T04:57:08Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-11T04:57:08Z",
+          "completed_at": "2026-12-11T04:57:08Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149753271747",
+      "labels": [
+        "linux-arm64"
+      ],
+      "runner_id": 1000130256,
+      "runner_name": "linux-arm64-1000130256",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149753271766,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3f2V1g",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149753271766",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149753271766",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:55:23Z",
+      "started_at": "2026-12-11T04:55:26Z",
+      "completed_at": "2026-12-11T05:09:40Z",
+      "name": "windows-depends (windows, amd64, CUDA 13, cuda13, https://developer.download.nvidia.com/compute/c...",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:55:26Z",
+          "completed_at": "2026-12-11T04:55:28Z"
+        },
+        {
+          "name": "Increase pagefile to 200 GB",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 2,
+          "started_at": "2026-12-11T04:55:28Z",
+          "completed_at": "2026-12-11T04:55:28Z"
+        },
+        {
+          "name": "Install system dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:55:28Z",
+          "completed_at": "2026-12-11T04:55:38Z"
+        },
+        {
+          "name": "Install Windows ARM64 cross compiler",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 4,
+          "started_at": "2026-12-11T04:55:38Z",
+          "completed_at": "2026-12-11T04:55:38Z"
+        },
+        {
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-11T04:55:38Z",
+          "completed_at": "2026-12-11T04:55:38Z"
+        },
+        {
+          "name": "Install CUDA 13.0",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T04:55:38Z",
+          "completed_at": "2026-12-11T04:57:13Z"
+        },
+        {
+          "name": "Install ROCm ",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-11T04:57:13Z",
+          "completed_at": "2026-12-11T04:57:13Z"
+        },
+        {
+          "name": "Install Vulkan ",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-12-11T04:57:13Z",
+          "completed_at": "2026-12-11T04:57:13Z"
+        },
+        {
+          "name": "Install cuDNN for MLX",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-12-11T04:57:13Z",
+          "completed_at": "2026-12-11T04:57:13Z"
+        },
+        {
+          "name": "Run actions/cache/save@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T04:57:13Z",
+          "completed_at": "2026-12-11T04:57:17Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-11T04:57:17Z",
+          "completed_at": "2026-12-11T04:57:21Z"
+        },
+        {
+          "name": "Run actions/cache@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-11T04:57:21Z",
+          "completed_at": "2026-12-11T04:57:22Z"
+        },
+        {
+          "name": "Build Windows dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-11T04:57:22Z",
+          "completed_at": "2026-12-11T05:09:03Z"
+        },
+        {
+          "name": "Log build results",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-11T05:09:03Z",
+          "completed_at": "2026-12-11T05:09:05Z"
+        },
+        {
+          "name": "Verify Windows CPU payloads",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-12-11T05:09:05Z",
+          "completed_at": "2026-12-11T05:09:05Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-11T05:09:05Z",
+          "completed_at": "2026-12-11T05:09:26Z"
+        },
+        {
+          "name": "Post Run actions/cache@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 31,
+          "started_at": "2026-12-11T05:09:26Z",
+          "completed_at": "2026-12-11T05:09:37Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 32,
+          "started_at": "2026-12-11T05:09:37Z",
+          "completed_at": "2026-12-11T05:09:39Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 33,
+          "started_at": "2026-12-11T05:09:39Z",
+          "completed_at": "2026-12-11T05:09:39Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149753271766",
+      "labels": [
+        "windows"
+      ],
+      "runner_id": 1000130248,
+      "runner_name": "windows-1000130248",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149753271769,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3f2V2Q",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149753271769",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149753271769",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:55:23Z",
+      "started_at": "2026-12-11T04:55:26Z",
+      "completed_at": "2026-12-11T04:55:48Z",
+      "name": "linux-depends (arm64, jetpack-6)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:55:27Z",
+          "completed_at": "2026-12-11T04:55:29Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T04:55:29Z",
+          "completed_at": "2026-12-11T04:55:30Z"
+        },
+        {
+          "name": "Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:55:30Z",
+          "completed_at": "2026-12-11T04:55:36Z"
+        },
+        {
+          "name": "Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-11T04:55:36Z",
+          "completed_at": "2026-12-11T04:55:36Z"
+        },
+        {
+          "name": "Increase Linux swap to 200 GB",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 5,
+          "started_at": "2026-12-11T04:55:36Z",
+          "completed_at": "2026-12-11T04:55:36Z"
+        },
+        {
+          "name": "Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T04:55:36Z",
+          "completed_at": "2026-12-11T04:55:43Z"
+        },
+        {
+          "name": "Post Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-11T04:55:43Z",
+          "completed_at": "2026-12-11T04:55:45Z"
+        },
+        {
+          "name": "Post Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T04:55:45Z",
+          "completed_at": "2026-12-11T04:55:45Z"
+        },
+        {
+          "name": "Post Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-11T04:55:45Z",
+          "completed_at": "2026-12-11T04:55:45Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-11T04:55:45Z",
+          "completed_at": "2026-12-11T04:55:45Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-11T04:55:45Z",
+          "completed_at": "2026-12-11T04:55:45Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149753271769",
+      "labels": [
+        "linux-arm64"
+      ],
+      "runner_id": 1000130245,
+      "runner_name": "linux-arm64-1000130245",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149753271772,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3f2V3A",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149753271772",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149753271772",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:55:23Z",
+      "started_at": "2026-12-11T04:55:26Z",
+      "completed_at": "2026-12-11T04:55:51Z",
+      "name": "linux-depends (amd64, llama-server-rocm_v7_2)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:55:27Z",
+          "completed_at": "2026-12-11T04:55:29Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T04:55:29Z",
+          "completed_at": "2026-12-11T04:55:32Z"
+        },
+        {
+          "name": "Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:55:32Z",
+          "completed_at": "2026-12-11T04:55:37Z"
+        },
+        {
+          "name": "Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-11T04:55:37Z",
+          "completed_at": "2026-12-11T04:55:38Z"
+        },
+        {
+          "name": "Increase Linux swap to 200 GB",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 5,
+          "started_at": "2026-12-11T04:55:38Z",
+          "completed_at": "2026-12-11T04:55:38Z"
+        },
+        {
+          "name": "Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T04:55:38Z",
+          "completed_at": "2026-12-11T04:55:44Z"
+        },
+        {
+          "name": "Post Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-11T04:55:44Z",
+          "completed_at": "2026-12-11T04:55:46Z"
+        },
+        {
+          "name": "Post Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T04:55:46Z",
+          "completed_at": "2026-12-11T04:55:47Z"
+        },
+        {
+          "name": "Post Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-11T04:55:47Z",
+          "completed_at": "2026-12-11T04:55:47Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-11T04:55:47Z",
+          "completed_at": "2026-12-11T04:55:48Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-11T04:55:48Z",
+          "completed_at": "2026-12-11T04:55:48Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149753271772",
+      "labels": [
+        "linux"
+      ],
+      "runner_id": 1000130250,
+      "runner_name": "linux-1000130250",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149753271781,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3f2V5Q",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149753271781",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149753271781",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:55:23Z",
+      "started_at": "2026-12-11T04:56:48Z",
+      "completed_at": "2026-12-11T04:57:11Z",
+      "name": "linux-depends (arm64, llama-server-cuda_v12)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:56:48Z",
+          "completed_at": "2026-12-11T04:56:51Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T04:56:51Z",
+          "completed_at": "2026-12-11T04:56:53Z"
+        },
+        {
+          "name": "Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:56:53Z",
+          "completed_at": "2026-12-11T04:57:01Z"
+        },
+        {
+          "name": "Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-11T04:57:01Z",
+          "completed_at": "2026-12-11T04:57:02Z"
+        },
+        {
+          "name": "Increase Linux swap to 200 GB",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 5,
+          "started_at": "2026-12-11T04:57:02Z",
+          "completed_at": "2026-12-11T04:57:02Z"
+        },
+        {
+          "name": "Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T04:57:02Z",
+          "completed_at": "2026-12-11T04:57:07Z"
+        },
+        {
+          "name": "Post Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-11T04:57:07Z",
+          "completed_at": "2026-12-11T04:57:09Z"
+        },
+        {
+          "name": "Post Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T04:57:09Z",
+          "completed_at": "2026-12-11T04:57:09Z"
+        },
+        {
+          "name": "Post Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-11T04:57:09Z",
+          "completed_at": "2026-12-11T04:57:10Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-11T04:57:10Z",
+          "completed_at": "2026-12-11T04:57:10Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-11T04:57:10Z",
+          "completed_at": "2026-12-11T04:57:10Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149753271781",
+      "labels": [
+        "linux-arm64"
+      ],
+      "runner_id": 1000130247,
+      "runner_name": "linux-arm64-1000130247",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149753271788,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3f2V7A",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149753271788",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149753271788",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:55:23Z",
+      "started_at": "2026-12-11T04:56:48Z",
+      "completed_at": "2026-12-11T04:57:16Z",
+      "name": "linux-depends (arm64, llama-server-cuda_v13)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:56:49Z",
+          "completed_at": "2026-12-11T04:56:51Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T04:56:51Z",
+          "completed_at": "2026-12-11T04:56:53Z"
+        },
+        {
+          "name": "Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:56:53Z",
+          "completed_at": "2026-12-11T04:57:01Z"
+        },
+        {
+          "name": "Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-11T04:57:01Z",
+          "completed_at": "2026-12-11T04:57:01Z"
+        },
+        {
+          "name": "Increase Linux swap to 200 GB",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 5,
+          "started_at": "2026-12-11T04:57:01Z",
+          "completed_at": "2026-12-11T04:57:01Z"
+        },
+        {
+          "name": "Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T04:57:01Z",
+          "completed_at": "2026-12-11T04:57:06Z"
+        },
+        {
+          "name": "Post Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-11T04:57:06Z",
+          "completed_at": "2026-12-11T04:57:08Z"
+        },
+        {
+          "name": "Post Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T04:57:08Z",
+          "completed_at": "2026-12-11T04:57:08Z"
+        },
+        {
+          "name": "Post Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-11T04:57:08Z",
+          "completed_at": "2026-12-11T04:57:14Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-11T04:57:14Z",
+          "completed_at": "2026-12-11T04:57:14Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-11T04:57:14Z",
+          "completed_at": "2026-12-11T04:57:14Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149753271788",
+      "labels": [
+        "linux-arm64"
+      ],
+      "runner_id": 1000130260,
+      "runner_name": "linux-arm64-1000130260",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149753271795,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3f2V8w",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149753271795",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149753271795",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:55:23Z",
+      "started_at": "2026-12-11T04:55:26Z",
+      "completed_at": "2026-12-11T05:12:26Z",
+      "name": "windows-depends (windows, amd64, MLX CUDA 13, mlxCuda13, 16, -t 6, https://developer.download.nvi...",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:55:26Z",
+          "completed_at": "2026-12-11T04:55:28Z"
+        },
+        {
+          "name": "Increase pagefile to 200 GB",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T04:55:28Z",
+          "completed_at": "2026-12-11T04:55:29Z"
+        },
+        {
+          "name": "Install system dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:55:29Z",
+          "completed_at": "2026-12-11T04:55:38Z"
+        },
+        {
+          "name": "Install Windows ARM64 cross compiler",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 4,
+          "started_at": "2026-12-11T04:55:38Z",
+          "completed_at": "2026-12-11T04:55:38Z"
+        },
+        {
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-11T04:55:38Z",
+          "completed_at": "2026-12-11T04:55:38Z"
+        },
+        {
+          "name": "Install CUDA 13.0",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T04:55:38Z",
+          "completed_at": "2026-12-11T04:56:19Z"
+        },
+        {
+          "name": "Install ROCm ",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-11T04:56:19Z",
+          "completed_at": "2026-12-11T04:56:19Z"
+        },
+        {
+          "name": "Install Vulkan ",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-12-11T04:56:19Z",
+          "completed_at": "2026-12-11T04:56:19Z"
+        },
+        {
+          "name": "Install cuDNN for MLX",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-11T04:56:19Z",
+          "completed_at": "2026-12-11T04:56:31Z"
+        },
+        {
+          "name": "Run actions/cache/save@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T04:56:31Z",
+          "completed_at": "2026-12-11T04:57:53Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-11T04:57:53Z",
+          "completed_at": "2026-12-11T04:57:58Z"
+        },
+        {
+          "name": "Run actions/cache@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-11T04:57:58Z",
+          "completed_at": "2026-12-11T04:57:58Z"
+        },
+        {
+          "name": "Build Windows dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-11T04:57:58Z",
+          "completed_at": "2026-12-11T05:11:02Z"
+        },
+        {
+          "name": "Log build results",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-11T05:11:02Z",
+          "completed_at": "2026-12-11T05:11:07Z"
+        },
+        {
+          "name": "Verify Windows CPU payloads",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-12-11T05:11:07Z",
+          "completed_at": "2026-12-11T05:11:07Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-11T05:11:07Z",
+          "completed_at": "2026-12-11T05:12:10Z"
+        },
+        {
+          "name": "Post Run actions/cache@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 31,
+          "started_at": "2026-12-11T05:12:10Z",
+          "completed_at": "2026-12-11T05:12:23Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 32,
+          "started_at": "2026-12-11T05:12:23Z",
+          "completed_at": "2026-12-11T05:12:25Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 33,
+          "started_at": "2026-12-11T05:12:25Z",
+          "completed_at": "2026-12-11T05:12:25Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149753271795",
+      "labels": [
+        "windows"
+      ],
+      "runner_id": 1000130254,
+      "runner_name": "windows-1000130254",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149753271822,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3f2WDg",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149753271822",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149753271822",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:55:23Z",
+      "started_at": "2026-12-11T04:55:26Z",
+      "completed_at": "2026-12-11T04:58:36Z",
+      "name": "windows-depends (windows, amd64, Vulkan, vulkan, https://sdk.lunarg.com/sdk/download/1.4.321.1/wi...",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:55:27Z",
+          "completed_at": "2026-12-11T04:55:29Z"
+        },
+        {
+          "name": "Increase pagefile to 200 GB",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 2,
+          "started_at": "2026-12-11T04:55:29Z",
+          "completed_at": "2026-12-11T04:55:29Z"
+        },
+        {
+          "name": "Install system dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:55:29Z",
+          "completed_at": "2026-12-11T04:55:46Z"
+        },
+        {
+          "name": "Install Windows ARM64 cross compiler",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 4,
+          "started_at": "2026-12-11T04:55:46Z",
+          "completed_at": "2026-12-11T04:55:46Z"
+        },
+        {
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-11T04:55:46Z",
+          "completed_at": "2026-12-11T04:55:47Z"
+        },
+        {
+          "name": "Install CUDA ",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 6,
+          "started_at": "2026-12-11T04:55:47Z",
+          "completed_at": "2026-12-11T04:55:47Z"
+        },
+        {
+          "name": "Install ROCm ",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-11T04:55:47Z",
+          "completed_at": "2026-12-11T04:55:47Z"
+        },
+        {
+          "name": "Install Vulkan ",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-11T04:55:47Z",
+          "completed_at": "2026-12-11T04:56:04Z"
+        },
+        {
+          "name": "Install cuDNN for MLX",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-12-11T04:56:04Z",
+          "completed_at": "2026-12-11T04:56:04Z"
+        },
+        {
+          "name": "Run actions/cache/save@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T04:56:04Z",
+          "completed_at": "2026-12-11T04:56:09Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-11T04:56:09Z",
+          "completed_at": "2026-12-11T04:56:13Z"
+        },
+        {
+          "name": "Run actions/cache@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-11T04:56:13Z",
+          "completed_at": "2026-12-11T04:56:14Z"
+        },
+        {
+          "name": "Build Windows dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-11T04:56:14Z",
+          "completed_at": "2026-12-11T04:58:26Z"
+        },
+        {
+          "name": "Log build results",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-11T04:58:26Z",
+          "completed_at": "2026-12-11T04:58:26Z"
+        },
+        {
+          "name": "Verify Windows CPU payloads",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-12-11T04:58:26Z",
+          "completed_at": "2026-12-11T04:58:26Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-11T04:58:26Z",
+          "completed_at": "2026-12-11T04:58:30Z"
+        },
+        {
+          "name": "Post Run actions/cache@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 31,
+          "started_at": "2026-12-11T04:58:30Z",
+          "completed_at": "2026-12-11T04:58:32Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 32,
+          "started_at": "2026-12-11T04:58:32Z",
+          "completed_at": "2026-12-11T04:58:34Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 33,
+          "started_at": "2026-12-11T04:58:34Z",
+          "completed_at": "2026-12-11T04:58:34Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149753271822",
+      "labels": [
+        "windows"
+      ],
+      "runner_id": 1000130249,
+      "runner_name": "windows-1000130249",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149753271841,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3f2WIQ",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149753271841",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149753271841",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:55:23Z",
+      "started_at": "2026-12-11T04:55:26Z",
+      "completed_at": "2026-12-11T04:55:50Z",
+      "name": "linux-depends (amd64, llama-server-cuda_v13)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:55:27Z",
+          "completed_at": "2026-12-11T04:55:29Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T04:55:29Z",
+          "completed_at": "2026-12-11T04:55:32Z"
+        },
+        {
+          "name": "Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:55:32Z",
+          "completed_at": "2026-12-11T04:55:37Z"
+        },
+        {
+          "name": "Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-11T04:55:37Z",
+          "completed_at": "2026-12-11T04:55:38Z"
+        },
+        {
+          "name": "Increase Linux swap to 200 GB",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 5,
+          "started_at": "2026-12-11T04:55:38Z",
+          "completed_at": "2026-12-11T04:55:38Z"
+        },
+        {
+          "name": "Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T04:55:38Z",
+          "completed_at": "2026-12-11T04:55:45Z"
+        },
+        {
+          "name": "Post Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-11T04:55:45Z",
+          "completed_at": "2026-12-11T04:55:46Z"
+        },
+        {
+          "name": "Post Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T04:55:46Z",
+          "completed_at": "2026-12-11T04:55:47Z"
+        },
+        {
+          "name": "Post Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-11T04:55:47Z",
+          "completed_at": "2026-12-11T04:55:47Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-11T04:55:47Z",
+          "completed_at": "2026-12-11T04:55:47Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-11T04:55:47Z",
+          "completed_at": "2026-12-11T04:55:48Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149753271841",
+      "labels": [
+        "linux"
+      ],
+      "runner_id": 1000130246,
+      "runner_name": "linux-1000130246",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149753271898,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3f2WWg",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149753271898",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149753271898",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:55:23Z",
+      "started_at": "2026-12-11T04:55:26Z",
+      "completed_at": "2026-12-11T04:55:45Z",
+      "name": "linux-depends (amd64, llama-server-cuda_v12)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:55:26Z",
+          "completed_at": "2026-12-11T04:55:27Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T04:55:27Z",
+          "completed_at": "2026-12-11T04:55:29Z"
+        },
+        {
+          "name": "Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:55:29Z",
+          "completed_at": "2026-12-11T04:55:36Z"
+        },
+        {
+          "name": "Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-11T04:55:36Z",
+          "completed_at": "2026-12-11T04:55:36Z"
+        },
+        {
+          "name": "Increase Linux swap to 200 GB",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 5,
+          "started_at": "2026-12-11T04:55:36Z",
+          "completed_at": "2026-12-11T04:55:36Z"
+        },
+        {
+          "name": "Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T04:55:36Z",
+          "completed_at": "2026-12-11T04:55:41Z"
+        },
+        {
+          "name": "Post Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-11T04:55:41Z",
+          "completed_at": "2026-12-11T04:55:42Z"
+        },
+        {
+          "name": "Post Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T04:55:42Z",
+          "completed_at": "2026-12-11T04:55:43Z"
+        },
+        {
+          "name": "Post Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-11T04:55:43Z",
+          "completed_at": "2026-12-11T04:55:43Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-11T04:55:43Z",
+          "completed_at": "2026-12-11T04:55:43Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-11T04:55:43Z",
+          "completed_at": "2026-12-11T04:55:44Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149753271898",
+      "labels": [
+        "linux"
+      ],
+      "runner_id": 1000130251,
+      "runner_name": "linux-1000130251",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149753271947,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3f2Wiw",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149753271947",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149753271947",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:55:23Z",
+      "started_at": "2026-12-11T04:55:26Z",
+      "completed_at": "2026-12-11T04:57:41Z",
+      "name": "windows-depends (windows, amd64, CPU, cpu cpuArm64)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:55:27Z",
+          "completed_at": "2026-12-11T04:55:28Z"
+        },
+        {
+          "name": "Increase pagefile to 200 GB",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 2,
+          "started_at": "2026-12-11T04:55:28Z",
+          "completed_at": "2026-12-11T04:55:28Z"
+        },
+        {
+          "name": "Install system dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:55:28Z",
+          "completed_at": "2026-12-11T04:55:37Z"
+        },
+        {
+          "name": "Install Windows ARM64 cross compiler",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-11T04:55:37Z",
+          "completed_at": "2026-12-11T04:55:46Z"
+        },
+        {
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 5,
+          "started_at": "2026-12-11T04:55:46Z",
+          "completed_at": "2026-12-11T04:55:46Z"
+        },
+        {
+          "name": "Install CUDA ",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 6,
+          "started_at": "2026-12-11T04:55:46Z",
+          "completed_at": "2026-12-11T04:55:46Z"
+        },
+        {
+          "name": "Install ROCm ",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-11T04:55:46Z",
+          "completed_at": "2026-12-11T04:55:46Z"
+        },
+        {
+          "name": "Install Vulkan ",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-12-11T04:55:46Z",
+          "completed_at": "2026-12-11T04:55:46Z"
+        },
+        {
+          "name": "Install cuDNN for MLX",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-12-11T04:55:46Z",
+          "completed_at": "2026-12-11T04:55:46Z"
+        },
+        {
+          "name": "Run actions/cache/save@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T04:55:46Z",
+          "completed_at": "2026-12-11T04:55:47Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-11T04:55:47Z",
+          "completed_at": "2026-12-11T04:55:51Z"
+        },
+        {
+          "name": "Run actions/cache@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-11T04:55:51Z",
+          "completed_at": "2026-12-11T04:55:51Z"
+        },
+        {
+          "name": "Build Windows dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-11T04:55:51Z",
+          "completed_at": "2026-12-11T04:57:33Z"
+        },
+        {
+          "name": "Log build results",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-11T04:57:33Z",
+          "completed_at": "2026-12-11T04:57:33Z"
+        },
+        {
+          "name": "Verify Windows CPU payloads",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-11T04:57:33Z",
+          "completed_at": "2026-12-11T04:57:33Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-11T04:57:33Z",
+          "completed_at": "2026-12-11T04:57:36Z"
+        },
+        {
+          "name": "Post Run actions/cache@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 31,
+          "started_at": "2026-12-11T04:57:36Z",
+          "completed_at": "2026-12-11T04:57:38Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 32,
+          "started_at": "2026-12-11T04:57:38Z",
+          "completed_at": "2026-12-11T04:57:39Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 33,
+          "started_at": "2026-12-11T04:57:39Z",
+          "completed_at": "2026-12-11T04:57:39Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149753271947",
+      "labels": [
+        "windows"
+      ],
+      "runner_id": 1000130255,
+      "runner_name": "windows-1000130255",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149753272030,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3f2W3g",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149753272030",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149753272030",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:55:23Z",
+      "started_at": "2026-12-11T04:55:25Z",
+      "completed_at": "2026-12-11T05:09:35Z",
+      "name": "windows-depends (windows, amd64, CUDA 12, cuda12, https://developer.download.nvidia.com/compute/c...",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:55:26Z",
+          "completed_at": "2026-12-11T04:55:27Z"
+        },
+        {
+          "name": "Increase pagefile to 200 GB",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 2,
+          "started_at": "2026-12-11T04:55:27Z",
+          "completed_at": "2026-12-11T04:55:27Z"
+        },
+        {
+          "name": "Install system dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:55:27Z",
+          "completed_at": "2026-12-11T04:55:37Z"
+        },
+        {
+          "name": "Install Windows ARM64 cross compiler",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 4,
+          "started_at": "2026-12-11T04:55:37Z",
+          "completed_at": "2026-12-11T04:55:37Z"
+        },
+        {
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-11T04:55:37Z",
+          "completed_at": "2026-12-11T04:55:37Z"
+        },
+        {
+          "name": "Install CUDA 12.8",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T04:55:37Z",
+          "completed_at": "2026-12-11T04:57:02Z"
+        },
+        {
+          "name": "Install ROCm ",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-11T04:57:02Z",
+          "completed_at": "2026-12-11T04:57:02Z"
+        },
+        {
+          "name": "Install Vulkan ",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-12-11T04:57:02Z",
+          "completed_at": "2026-12-11T04:57:02Z"
+        },
+        {
+          "name": "Install cuDNN for MLX",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-12-11T04:57:02Z",
+          "completed_at": "2026-12-11T04:57:02Z"
+        },
+        {
+          "name": "Run actions/cache/save@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T04:57:02Z",
+          "completed_at": "2026-12-11T04:57:06Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-11T04:57:06Z",
+          "completed_at": "2026-12-11T04:57:10Z"
+        },
+        {
+          "name": "Run actions/cache@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-11T04:57:10Z",
+          "completed_at": "2026-12-11T04:57:10Z"
+        },
+        {
+          "name": "Build Windows dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-11T04:57:10Z",
+          "completed_at": "2026-12-11T05:08:43Z"
+        },
+        {
+          "name": "Log build results",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-11T05:08:43Z",
+          "completed_at": "2026-12-11T05:08:45Z"
+        },
+        {
+          "name": "Verify Windows CPU payloads",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-12-11T05:08:45Z",
+          "completed_at": "2026-12-11T05:08:45Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-11T05:08:45Z",
+          "completed_at": "2026-12-11T05:09:15Z"
+        },
+        {
+          "name": "Post Run actions/cache@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 31,
+          "started_at": "2026-12-11T05:09:15Z",
+          "completed_at": "2026-12-11T05:09:32Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 32,
+          "started_at": "2026-12-11T05:09:32Z",
+          "completed_at": "2026-12-11T05:09:34Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 33,
+          "started_at": "2026-12-11T05:09:34Z",
+          "completed_at": "2026-12-11T05:09:34Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149753272030",
+      "labels": [
+        "windows"
+      ],
+      "runner_id": 1000130244,
+      "runner_name": "windows-1000130244",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149754033747,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3gk2Uw",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149754033747",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149754033747",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:57:16Z",
+      "started_at": "2026-12-11T04:57:19Z",
+      "completed_at": "2026-12-11T05:09:37Z",
+      "name": "docker-build-push (linux, amd64, archive, CGO_CFLAGS\nCGO_CXXFLAGS\nGOFLAGS\nAPT_MIRROR=http://azure...",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:57:19Z",
+          "completed_at": "2026-12-11T04:57:21Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T04:57:21Z",
+          "completed_at": "2026-12-11T04:57:22Z"
+        },
+        {
+          "name": "Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:57:22Z",
+          "completed_at": "2026-12-11T04:57:29Z"
+        },
+        {
+          "name": "Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-11T04:57:29Z",
+          "completed_at": "2026-12-11T04:57:29Z"
+        },
+        {
+          "name": "Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-11T04:57:29Z",
+          "completed_at": "2026-12-11T05:04:43Z"
+        },
+        {
+          "name": "Run mkdir -p linux-amd64",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T05:04:43Z",
+          "completed_at": "2026-12-11T05:04:43Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-11T05:04:43Z",
+          "completed_at": "2026-12-11T05:04:44Z"
+        },
+        {
+          "name": "Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-11T05:04:44Z",
+          "completed_at": "2026-12-11T05:05:52Z"
+        },
+        {
+          "name": "Verify Linux build payloads",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-11T05:05:52Z",
+          "completed_at": "2026-12-11T05:05:52Z"
+        },
+        {
+          "name": "Run for COMPONENT in bin/* lib/ollama/*; do",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T05:05:52Z",
+          "completed_at": "2026-12-11T05:05:52Z"
+        },
+        {
+          "name": "Run rm -f dist/linux-amd64/ollama-linux-amd64.tar.in",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-12-11T05:05:52Z",
+          "completed_at": "2026-12-11T05:05:52Z"
+        },
+        {
+          "name": "Run echo \"Manifests\"",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-11T05:05:52Z",
+          "completed_at": "2026-12-11T05:05:52Z"
+        },
+        {
+          "name": "Run for ARCHIVE in dist/linux-amd64/*.tar.in; do",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-11T05:05:52Z",
+          "completed_at": "2026-12-11T05:07:04Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-11T05:07:04Z",
+          "completed_at": "2026-12-11T05:09:09Z"
+        },
+        {
+          "name": "Post Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 24,
+          "started_at": "2026-12-11T05:09:09Z",
+          "completed_at": "2026-12-11T05:09:10Z"
+        },
+        {
+          "name": "Post Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 25,
+          "started_at": "2026-12-11T05:09:10Z",
+          "completed_at": "2026-12-11T05:09:11Z"
+        },
+        {
+          "name": "Post Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 26,
+          "started_at": "2026-12-11T05:09:11Z",
+          "completed_at": "2026-12-11T05:09:12Z"
+        },
+        {
+          "name": "Post Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 27,
+          "started_at": "2026-12-11T05:09:12Z",
+          "completed_at": "2026-12-11T05:09:36Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 28,
+          "started_at": "2026-12-11T05:09:36Z",
+          "completed_at": "2026-12-11T05:09:36Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 29,
+          "started_at": "2026-12-11T05:09:36Z",
+          "completed_at": "2026-12-11T05:09:36Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149754033747",
+      "labels": [
+        "linux"
+      ],
+      "runner_id": 1000130262,
+      "runner_name": "linux-1000130262",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149754033759,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3gk2Xw",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149754033759",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149754033759",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:57:16Z",
+      "started_at": "2026-12-11T04:57:18Z",
+      "completed_at": "2026-12-11T05:03:16Z",
+      "name": "docker-build-push (linux, amd64, -rocm, image-archive, CGO_CFLAGS\nCGO_CXXFLAGS\nGOFLAGS\nFLAVOR=roc...",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:57:19Z",
+          "completed_at": "2026-12-11T04:57:21Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T04:57:21Z",
+          "completed_at": "2026-12-11T04:57:25Z"
+        },
+        {
+          "name": "Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:57:25Z",
+          "completed_at": "2026-12-11T04:57:33Z"
+        },
+        {
+          "name": "Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-11T04:57:33Z",
+          "completed_at": "2026-12-11T04:57:33Z"
+        },
+        {
+          "name": "Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-11T04:57:33Z",
+          "completed_at": "2026-12-11T05:01:35Z"
+        },
+        {
+          "name": "Run mkdir -p linux-amd64",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T05:01:35Z",
+          "completed_at": "2026-12-11T05:01:35Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-11T05:01:35Z",
+          "completed_at": "2026-12-11T05:01:36Z"
+        },
+        {
+          "name": "Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-11T05:01:36Z",
+          "completed_at": "2026-12-11T05:01:42Z"
+        },
+        {
+          "name": "Verify Linux build payloads",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-11T05:01:42Z",
+          "completed_at": "2026-12-11T05:01:42Z"
+        },
+        {
+          "name": "Run for COMPONENT in bin/* lib/ollama/*; do",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T05:01:42Z",
+          "completed_at": "2026-12-11T05:01:42Z"
+        },
+        {
+          "name": "Run rm -f dist/linux-amd64/ollama-linux-amd64.tar.in",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-11T05:01:42Z",
+          "completed_at": "2026-12-11T05:01:42Z"
+        },
+        {
+          "name": "Run echo \"Manifests\"",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-11T05:01:42Z",
+          "completed_at": "2026-12-11T05:01:42Z"
+        },
+        {
+          "name": "Run for ARCHIVE in dist/linux-amd64/*.tar.in; do",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-11T05:01:42Z",
+          "completed_at": "2026-12-11T05:02:18Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-11T05:02:18Z",
+          "completed_at": "2026-12-11T05:02:49Z"
+        },
+        {
+          "name": "Post Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 24,
+          "started_at": "2026-12-11T05:02:49Z",
+          "completed_at": "2026-12-11T05:02:50Z"
+        },
+        {
+          "name": "Post Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 25,
+          "started_at": "2026-12-11T05:02:50Z",
+          "completed_at": "2026-12-11T05:02:51Z"
+        },
+        {
+          "name": "Post Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 26,
+          "started_at": "2026-12-11T05:02:51Z",
+          "completed_at": "2026-12-11T05:02:52Z"
+        },
+        {
+          "name": "Post Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 27,
+          "started_at": "2026-12-11T05:02:52Z",
+          "completed_at": "2026-12-11T05:03:14Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 28,
+          "started_at": "2026-12-11T05:03:14Z",
+          "completed_at": "2026-12-11T05:03:15Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 29,
+          "started_at": "2026-12-11T05:03:15Z",
+          "completed_at": "2026-12-11T05:03:15Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149754033759",
+      "labels": [
+        "linux"
+      ],
+      "runner_id": 1000130261,
+      "runner_name": "linux-1000130261",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149754033785,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3gk2eQ",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149754033785",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149754033785",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T04:57:16Z",
+      "started_at": "2026-12-11T04:57:19Z",
+      "completed_at": "2026-12-11T05:03:13Z",
+      "name": "docker-build-push (linux, arm64, archive, CGO_CFLAGS\nCGO_CXXFLAGS\nGOFLAGS\nAPT_MIRROR=http://azure...",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T04:57:19Z",
+          "completed_at": "2026-12-11T04:57:21Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T04:57:21Z",
+          "completed_at": "2026-12-11T04:57:22Z"
+        },
+        {
+          "name": "Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T04:57:22Z",
+          "completed_at": "2026-12-11T04:57:29Z"
+        },
+        {
+          "name": "Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-11T04:57:29Z",
+          "completed_at": "2026-12-11T04:57:29Z"
+        },
+        {
+          "name": "Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-11T04:57:29Z",
+          "completed_at": "2026-12-11T05:01:19Z"
+        },
+        {
+          "name": "Run mkdir -p linux-arm64",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T05:01:19Z",
+          "completed_at": "2026-12-11T05:01:19Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-11T05:01:19Z",
+          "completed_at": "2026-12-11T05:01:20Z"
+        },
+        {
+          "name": "Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-11T05:01:20Z",
+          "completed_at": "2026-12-11T05:01:30Z"
+        },
+        {
+          "name": "Verify Linux build payloads",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-11T05:01:30Z",
+          "completed_at": "2026-12-11T05:01:30Z"
+        },
+        {
+          "name": "Run for COMPONENT in bin/* lib/ollama/*; do",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T05:01:30Z",
+          "completed_at": "2026-12-11T05:01:30Z"
+        },
+        {
+          "name": "Run rm -f dist/linux-arm64/ollama-linux-arm64.tar.in",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-12-11T05:01:30Z",
+          "completed_at": "2026-12-11T05:01:30Z"
+        },
+        {
+          "name": "Run echo \"Manifests\"",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-11T05:01:30Z",
+          "completed_at": "2026-12-11T05:01:30Z"
+        },
+        {
+          "name": "Run for ARCHIVE in dist/linux-arm64/*.tar.in; do",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-11T05:01:30Z",
+          "completed_at": "2026-12-11T05:02:05Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-11T05:02:05Z",
+          "completed_at": "2026-12-11T05:02:45Z"
+        },
+        {
+          "name": "Post Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 24,
+          "started_at": "2026-12-11T05:02:45Z",
+          "completed_at": "2026-12-11T05:02:46Z"
+        },
+        {
+          "name": "Post Run docker/build-push-action@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 25,
+          "started_at": "2026-12-11T05:02:46Z",
+          "completed_at": "2026-12-11T05:02:47Z"
+        },
+        {
+          "name": "Post Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 26,
+          "started_at": "2026-12-11T05:02:47Z",
+          "completed_at": "2026-12-11T05:02:47Z"
+        },
+        {
+          "name": "Post Run docker/setup-buildx-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 27,
+          "started_at": "2026-12-11T05:02:47Z",
+          "completed_at": "2026-12-11T05:03:11Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 28,
+          "started_at": "2026-12-11T05:03:11Z",
+          "completed_at": "2026-12-11T05:03:11Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 29,
+          "started_at": "2026-12-11T05:03:11Z",
+          "completed_at": "2026-12-11T05:03:12Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149754033785",
+      "labels": [
+        "linux-arm64"
+      ],
+      "runner_id": 1000130263,
+      "runner_name": "linux-arm64-1000130263",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149759010183,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3lUlhw",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149759010183",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149759010183",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T05:09:37Z",
+      "started_at": "2026-12-11T05:09:40Z",
+      "completed_at": "2026-12-11T05:09:50Z",
+      "name": "docker-merge-push",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T05:09:41Z",
+          "completed_at": "2026-12-11T05:09:43Z"
+        },
+        {
+          "name": "Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T05:09:43Z",
+          "completed_at": "2026-12-11T05:09:44Z"
+        },
+        {
+          "name": "Run docker/metadata-action@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T05:09:44Z",
+          "completed_at": "2026-12-11T05:09:44Z"
+        },
+        {
+          "name": "Run actions/download-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-11T05:09:44Z",
+          "completed_at": "2026-12-11T05:09:45Z"
+        },
+        {
+          "name": "Run docker buildx imagetools create $(echo '{\"tags\":[\"ollama/ollama:0.40.22\"],\"labels\":{\"org.opencontainers.image.created\":\"2026-12-11T05:09:44.448Z\",\"org.opencontainers.image.description\":\"Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.\",\"org.opencontainers.image.licenses\":\"MIT\",\"org.opencontainers.image.revision\":\"e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694\",\"org.opencontainers.image.source\":\"https://github.com/ollama/ollama\",\"org.opencontainers.image.title\":\"ollama\",\"org.opencontainers.image.url\":\"https://github.com/ollama/ollama\",\"org.opencontainers.image.version\":\"0.40.22\"}}' | jq -cr '.tags | map(\"-t\", .) | join(\" \")') $(cat *-.txt | xargs printf 'ollama/ollama@%s ')",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-11T05:09:45Z",
+          "completed_at": "2026-12-11T05:09:48Z"
+        },
+        {
+          "name": "Post Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T05:09:48Z",
+          "completed_at": "2026-12-11T05:09:48Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-11T05:09:48Z",
+          "completed_at": "2026-12-11T05:09:48Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149759010183",
+      "labels": [
+        "linux"
+      ],
+      "runner_id": 1000130264,
+      "runner_name": "linux-1000130264",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149759010201,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3lUlmQ",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149759010201",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149759010201",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T05:09:37Z",
+      "started_at": "2026-12-11T05:09:41Z",
+      "completed_at": "2026-12-11T05:09:52Z",
+      "name": "docker-merge-push (-rocm)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T05:09:41Z",
+          "completed_at": "2026-12-11T05:09:43Z"
+        },
+        {
+          "name": "Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T05:09:43Z",
+          "completed_at": "2026-12-11T05:09:44Z"
+        },
+        {
+          "name": "Run docker/metadata-action@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T05:09:44Z",
+          "completed_at": "2026-12-11T05:09:45Z"
+        },
+        {
+          "name": "Run actions/download-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-11T05:09:45Z",
+          "completed_at": "2026-12-11T05:09:46Z"
+        },
+        {
+          "name": "Run docker buildx imagetools create $(echo '{\"tags\":[\"ollama/ollama:0.40.22-rocm\"],\"labels\":{\"org.opencontainers.image.created\":\"2026-12-11T05:09:45.367Z\",\"org.opencontainers.image.description\":\"Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.\",\"org.opencontainers.image.licenses\":\"MIT\",\"org.opencontainers.image.revision\":\"e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694\",\"org.opencontainers.image.source\":\"https://github.com/ollama/ollama\",\"org.opencontainers.image.title\":\"ollama\",\"org.opencontainers.image.url\":\"https://github.com/ollama/ollama\",\"org.opencontainers.image.version\":\"0.40.22-rocm\"}}' | jq -cr '.tags | map(\"-t\", .) | join(\" \")') $(cat *--rocm.txt | xargs printf 'ollama/ollama@%s ')",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-11T05:09:46Z",
+          "completed_at": "2026-12-11T05:09:50Z"
+        },
+        {
+          "name": "Post Run docker/login-action@v3",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T05:09:50Z",
+          "completed_at": "2026-12-11T05:09:50Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-11T05:09:50Z",
+          "completed_at": "2026-12-11T05:09:50Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149759010201",
+      "labels": [
+        "linux"
+      ],
+      "runner_id": 1000130265,
+      "runner_name": "linux-1000130265",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149760293145,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3mi5GQ",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149760293145",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149760293145",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T05:12:40Z",
+      "started_at": "2026-12-11T05:12:44Z",
+      "completed_at": "2026-12-11T05:23:38Z",
+      "name": "windows-app",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T05:12:44Z",
+          "completed_at": "2026-12-11T05:12:47Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T05:12:47Z",
+          "completed_at": "2026-12-11T05:12:57Z"
+        },
+        {
+          "name": "Run google-github-actions/auth@v2",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T05:12:57Z",
+          "completed_at": "2026-12-11T05:12:57Z"
+        },
+        {
+          "name": "Run $ErrorActionPreference = \"Stop\"",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-11T05:12:57Z",
+          "completed_at": "2026-12-11T05:15:10Z"
+        },
+        {
+          "name": "Run actions/setup-go@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-11T05:15:10Z",
+          "completed_at": "2026-12-11T05:15:31Z"
+        },
+        {
+          "name": "Run actions/download-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T05:15:31Z",
+          "completed_at": "2026-12-11T05:16:13Z"
+        },
+        {
+          "name": "Run actions/download-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-11T05:16:13Z",
+          "completed_at": "2026-12-11T05:16:14Z"
+        },
+        {
+          "name": "Log dist contents after download",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-11T05:16:14Z",
+          "completed_at": "2026-12-11T05:16:16Z"
+        },
+        {
+          "name": "Verify Windows package inputs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-11T05:16:16Z",
+          "completed_at": "2026-12-11T05:16:16Z"
+        },
+        {
+          "name": "Collect Go licenses",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-11T05:16:16Z",
+          "completed_at": "2026-12-11T05:17:10Z"
+        },
+        {
+          "name": "Run ./scripts/build_windows.ps1 deps sign installer zip",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-11T05:17:10Z",
+          "completed_at": "2026-12-11T05:21:16Z"
+        },
+        {
+          "name": "Log contents after build",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-11T05:21:16Z",
+          "completed_at": "2026-12-11T05:21:28Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-11T05:21:28Z",
+          "completed_at": "2026-12-11T05:23:35Z"
+        },
+        {
+          "name": "Post Run actions/setup-go@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 24,
+          "started_at": "2026-12-11T05:23:35Z",
+          "completed_at": "2026-12-11T05:23:35Z"
+        },
+        {
+          "name": "Post Run google-github-actions/auth@v2",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 25,
+          "started_at": "2026-12-11T05:23:35Z",
+          "completed_at": "2026-12-11T05:23:35Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 26,
+          "started_at": "2026-12-11T05:23:35Z",
+          "completed_at": "2026-12-11T05:23:37Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 27,
+          "started_at": "2026-12-11T05:23:37Z",
+          "completed_at": "2026-12-11T05:23:37Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149760293145",
+      "labels": [
+        "windows"
+      ],
+      "runner_id": 1000130266,
+      "runner_name": "windows-1000130266",
+      "runner_group_id": 1,
+      "runner_group_name": "ollama"
+    },
+    {
+      "id": 149766521260,
+      "run_id": 48716800581,
+      "workflow_name": "release",
+      "head_branch": "v0.40.22",
+      "run_url": "https://api.github.com/repos/ollama/ollama/actions/runs/48716800581",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOJ0Z1Ps8AAAAi3sfBrA",
+      "head_sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "url": "https://api.github.com/repos/ollama/ollama/actions/jobs/149766521260",
+      "html_url": "https://github.com/ollama/ollama/actions/runs/48716800581/job/149766521260",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T05:27:37Z",
+      "started_at": "2026-12-11T05:27:40Z",
+      "completed_at": "2026-12-11T05:31:15Z",
+      "name": "release",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T05:27:40Z",
+          "completed_at": "2026-12-11T05:27:41Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T05:27:41Z",
+          "completed_at": "2026-12-11T05:27:43Z"
+        },
+        {
+          "name": "Run actions/download-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T05:27:43Z",
+          "completed_at": "2026-12-11T05:29:21Z"
+        },
+        {
+          "name": "Log dist contents",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-11T05:29:21Z",
+          "completed_at": "2026-12-11T05:29:21Z"
+        },
+        {
+          "name": "Copy install scripts to dist",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-11T05:29:21Z",
+          "completed_at": "2026-12-11T05:29:21Z"
+        },
+        {
+          "name": "Verify release artifacts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T05:29:21Z",
+          "completed_at": "2026-12-11T05:29:21Z"
+        },
+        {
+          "name": "Generate checksum file",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-11T05:29:21Z",
+          "completed_at": "2026-12-11T05:29:30Z"
+        },
+        {
+          "name": "Publish release artifacts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-11T05:29:30Z",
+          "completed_at": "2026-12-11T05:31:14Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-11T05:31:14Z",
+          "completed_at": "2026-12-11T05:31:14Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-11T05:31:14Z",
+          "completed_at": "2026-12-11T05:31:14Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ollama/ollama/check-runs/149766521260",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000130269,
+      "runner_name": "GitHub Actions 1000130269",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}

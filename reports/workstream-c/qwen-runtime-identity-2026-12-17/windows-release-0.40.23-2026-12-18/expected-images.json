@@ -1,0 +1,84 @@
+{
+  "package": "ollama-windows-amd64.zip",
+  "sha256": "c43626a8ce01eb4c7b87cc2feca472871ce4acf040c8a3ddccde176e02af8358",
+  "expected_images": [
+    {
+      "path": "lib/ollama/libllama-common.dll",
+      "machine": "0x8664",
+      "bytes": 4808584,
+      "sha256": "b72a3fbc39edf8318ba4d1f9fecedcad50895af16780e767825f0221784e716d",
+      "timestamp_utc": "2026-12-16T23:41:04.0000000Z",
+      "signer_sha256": "ea26e101fc1411d7017d37074fd38ad5c4a815eed58e091edf3c4ae95e0311ce",
+      "backend_exports": [
+        {
+          "name": "LLAMA_BUILD_NUMBER",
+          "offset": 4714712,
+          "value": 1
+        },
+        {
+          "name": "LLAMA_BUILD_TARGET",
+          "offset": 4714736,
+          "value": "Windows AMD64"
+        },
+        {
+          "name": "LLAMA_COMMIT",
+          "offset": 4714720,
+          "value": "467be7e23"
+        },
+        {
+          "name": "LLAMA_COMPILER",
+          "offset": 4714728,
+          "value": "Clang 18.1.8"
+        }
+      ],
+      "backend_source_tag": "b13269",
+      "backend_source_commit": "467be7e230bcba3ba9464fd6b3e594b3c6ed1beb"
+    },
+    {
+      "path": "lib/ollama/libllama-server-impl.dll",
+      "machine": "0x8664",
+      "bytes": 3469704,
+      "sha256": "5608a1c5600d50920e85c33b229230b9cba9bc31a44853e6bd2b6ec9c21f1a2b",
+      "timestamp_utc": "2026-12-16T23:41:04.0000000Z",
+      "signer_sha256": "ea26e101fc1411d7017d37074fd38ad5c4a815eed58e091edf3c4ae95e0311ce"
+    },
+    {
+      "path": "lib/ollama/libllama.dll",
+      "machine": "0x8664",
+      "bytes": 4720008,
+      "sha256": "21c60e911fb99f17e79b01f17b71ee6b46696f6884946ddbe7d1d71ed222e012",
+      "timestamp_utc": "2026-12-16T23:41:05.0000000Z",
+      "signer_sha256": "ea26e101fc1411d7017d37074fd38ad5c4a815eed58e091edf3c4ae95e0311ce"
+    },
+    {
+      "path": "lib/ollama/llama-server.exe",
+      "machine": "0x8664",
+      "bytes": 23944,
+      "sha256": "afa7abfd00c3382271c6f91da3a5cc4ba9110f790b374c1ae76b767320aa7bbe",
+      "timestamp_utc": "2026-12-16T23:41:05.0000000Z",
+      "signer_sha256": "ea26e101fc1411d7017d37074fd38ad5c4a815eed58e091edf3c4ae95e0311ce"
+    },
+    {
+      "path": "ollama.exe",
+      "machine": "0x8664",
+      "bytes": 43924872,
+      "sha256": "b91248a9e876752508393051555c231888c8a7929260b513698c7b7560f393c8",
+      "timestamp_utc": "2026-12-16T23:41:06.0000000Z",
+      "signer_sha256": "ea26e101fc1411d7017d37074fd38ad5c4a815eed58e091edf3c4ae95e0311ce",
+      "go_build_info": {
+        "offset": 41609216,
+        "compiler": "go1.26.11",
+        "path": "github.com/ollama/ollama",
+        "module": "github.com/ollama/ollama",
+        "version": "v0.40.23",
+        "GOARCH": "amd64",
+        "GOOS": "windows",
+        "vcs": "git",
+        "vcs.revision": "eaa0a17dfbf61ef062452e45f676c4d8ccc30803",
+        "vcs.time": "2026-12-16T20:31:46Z",
+        "vcs.modified": "false"
+      }
+    }
+  ],
+  "other_machine_fields": []
+}

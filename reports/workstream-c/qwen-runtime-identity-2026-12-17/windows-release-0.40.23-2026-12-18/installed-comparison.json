@@ -1,0 +1,104 @@
+{
+  "schema": "ami01-retained-image-comparison-v1",
+  "release": "v0.40.23",
+  "release_id": 482269899,
+  "commit": "eaa0a17dfbf61ef062452e45f676c4d8ccc30803",
+  "package": "ollama-windows-amd64.zip",
+  "asset_id": 893056616,
+  "package_sha256": "c43626a8ce01eb4c7b87cc2feca472871ce4acf040c8a3ddccde176e02af8358",
+  "release_inputs_sha256": {
+    "verification.json": "c680d47ec7d5751762da24473216d6790003e36548e65d77012be197b855d6f1",
+    "expected-images.json": "042df2e1a4ea1e98671d080e8399a9e8c03f4035ed6f839b84b11fa2aeb84729",
+    "source-manifest.json": "2c52903125bf2c8a01078edefd8e6a22a441851b44b4a775c4424a4a3f24c451"
+  },
+  "observation": "installed-comparison-2026-12-18/comparison.json",
+  "observation_sha256": "cdc25c53f7567218182f58f0ca27a951a10f9830ce5b459beb5f38a9b43727d8",
+  "attempt_id": "disk-20261218T150706Z-01",
+  "observation_start_utc": "2026-12-18T15:07:06.9924612Z",
+  "observation_end_utc": "2026-12-18T15:07:09.3694496Z",
+  "comparison_field": "images[].observed",
+  "images": [
+    {
+      "path": "lib/ollama/libllama-common.dll",
+      "release_sha256": "b72a3fbc39edf8318ba4d1f9fecedcad50895af16780e767825f0221784e716d",
+      "installed_observation_sha256": "b72a3fbc39edf8318ba4d1f9fecedcad50895af16780e767825f0221784e716d",
+      "bytes": 4808584,
+      "checks": {
+        "sha256": true,
+        "bytes": true,
+        "machine": true,
+        "signed_digest": true,
+        "publisher": true,
+        "certificate_pair": true,
+        "timestamp": true,
+        "backend_exports": true
+      }
+    },
+    {
+      "path": "lib/ollama/libllama-server-impl.dll",
+      "release_sha256": "5608a1c5600d50920e85c33b229230b9cba9bc31a44853e6bd2b6ec9c21f1a2b",
+      "installed_observation_sha256": "5608a1c5600d50920e85c33b229230b9cba9bc31a44853e6bd2b6ec9c21f1a2b",
+      "bytes": 3469704,
+      "checks": {
+        "sha256": true,
+        "bytes": true,
+        "machine": true,
+        "signed_digest": true,
+        "publisher": true,
+        "certificate_pair": true,
+        "timestamp": true
+      }
+    },
+    {
+      "path": "lib/ollama/libllama.dll",
+      "release_sha256": "21c60e911fb99f17e79b01f17b71ee6b46696f6884946ddbe7d1d71ed222e012",
+      "installed_observation_sha256": "21c60e911fb99f17e79b01f17b71ee6b46696f6884946ddbe7d1d71ed222e012",
+      "bytes": 4720008,
+      "checks": {
+        "sha256": true,
+        "bytes": true,
+        "machine": true,
+        "signed_digest": true,
+        "publisher": true,
+        "certificate_pair": true,
+        "timestamp": true
+      }
+    },
+    {
+      "path": "lib/ollama/llama-server.exe",
+      "release_sha256": "afa7abfd00c3382271c6f91da3a5cc4ba9110f790b374c1ae76b767320aa7bbe",
+      "installed_observation_sha256": "afa7abfd00c3382271c6f91da3a5cc4ba9110f790b374c1ae76b767320aa7bbe",
+      "bytes": 23944,
+      "checks": {
+        "sha256": true,
+        "bytes": true,
+        "machine": true,
+        "signed_digest": true,
+        "publisher": true,
+        "certificate_pair": true,
+        "timestamp": true
+      }
+    },
+    {
+      "path": "ollama.exe",
+      "release_sha256": "b91248a9e876752508393051555c231888c8a7929260b513698c7b7560f393c8",
+      "installed_observation_sha256": "b91248a9e876752508393051555c231888c8a7929260b513698c7b7560f393c8",
+      "bytes": 43924872,
+      "checks": {
+        "sha256": true,
+        "bytes": true,
+        "machine": true,
+        "signed_digest": true,
+        "publisher": true,
+        "certificate_pair": true,
+        "timestamp": true,
+        "go_build_info": true
+      }
+    }
+  ],
+  "exact_matches": 5,
+  "all_checks_passed": true,
+  "installation_reread": false,
+  "runtime_observed": false,
+  "runtime_admitted": false
+}

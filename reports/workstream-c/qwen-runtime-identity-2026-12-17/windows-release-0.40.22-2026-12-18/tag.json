@@ -1,0 +1,10 @@
+{
+  "ref": "refs/tags/v0.40.22",
+  "node_id": "REF_kwDOJ0Z1PrJyZWZzL3RhZ3MvdjAuNDAuMjI",
+  "url": "https://api.github.com/repos/ollama/ollama/git/refs/tags/v0.40.22",
+  "object": {
+    "sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+    "type": "commit",
+    "url": "https://api.github.com/repos/ollama/ollama/git/commits/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694"
+  }
+}

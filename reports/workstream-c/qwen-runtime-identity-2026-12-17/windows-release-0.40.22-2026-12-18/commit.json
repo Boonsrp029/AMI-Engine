@@ -1,0 +1,35 @@
+{
+  "sha": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+  "node_id": "C_kwDOJ0Z1PtoAKGU2ZDJkYmMyODQyYzY3YmJiNWQ1YzNmYTg0MTM5ZTdjMjI2ZmU2OTQ",
+  "url": "https://api.github.com/repos/ollama/ollama/git/commits/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+  "html_url": "https://github.com/ollama/ollama/commit/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+  "author": {
+    "name": "Daniel Hiltgen",
+    "email": "dhiltgen@users.noreply.github.com",
+    "date": "2026-12-10T23:47:56Z"
+  },
+  "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-12-10T23:47:56Z"
+  },
+  "tree": {
+    "sha": "1302bdb9fc414fb8f1c0cc53146c722614eaef60",
+    "url": "https://api.github.com/repos/ollama/ollama/git/trees/1302bdb9fc414fb8f1c0cc53146c722614eaef60"
+  },
+  "message": "mlx: expire unused disk caches and clarify disk limits (#20323)\n\n* mlx: expire unused disk caches and clarify disk limits\n\nExpire unused disk checkpoints after 24 hours by default, configurable\nwith OLLAMA_KV_CACHE_DISK_TTL. Clean up at startup, on model loads and\nunloads, and every five minutes. Stop cleanup during server shutdown.\n\nRefine the size setting to OLLAMA_KV_CACHE_DISK_SIZE and accept byte\ncounts or human-readable units.\n\n* address comments\n\n* address comments\n\n* address comments",
+  "parents": [
+    {
+      "sha": "3234c6b3e1a8155c33ac0b87616fa8218c1d7f03",
+      "url": "https://api.github.com/repos/ollama/ollama/git/commits/3234c6b3e1a8155c33ac0b87616fa8218c1d7f03",
+      "html_url": "https://github.com/ollama/ollama/commit/3234c6b3e1a8155c33ac0b87616fa8218c1d7f03"
+    }
+  ],
+  "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrGzosCRC1aQ7uu5UhlAAAxa8QAJX8wt1+9JY0Yz+dOSsiD5E/\nj5d+QaTBArt9wJ4/C/2dkoTMKCslhgwpPVyeZowG9WfopDFTyGHPmrUD7vqumZZk\nQe+kRNQFtN9zN5prsvtkj6I0yuncKcwz5sh88/IDJ1RFFGTUm0NPdfRs6v3KbSi0\nw4VRoPtRMPbHRfLcIK5/CHj+xBCcaDkr/C5DKkWcSihwRX7b/LzhvKiaIrURC84o\nwXZLpPNsTZbkOisEGYrAHYhjtapD4YyIZmGX1hqD+Fw0G/ljIj5CXKrEiC6zzCgZ\n0o6aR7FY8VJ4ys6mQBk+g6jxKuSvKmCBj1v4zMF1COEFJE1ouq5vcDGYWi+TDOeh\niMF0pyLurnwpGkRBHXI6zC/ol2pc8VOXR2I4I64jaPC4P4z0hWSz1UrAZ1rdjWRS\nU9maws4PF3NQRte9mTcXjAGwrNaffUhbwiz7aFrAhHVvEEv30Kt1gU7UuyiUv2OM\nZWDLpIK9xNZApjQH+UPC3zNURZg9vNCVVgoNcuC4XNA68hL03pcInxns4Re1S6rA\n7NoImh88UFID/z76GwDuJveLjT3Q775pyMMQ6pF26sHxUhpw/nwTumelpuvsksyQ\nj1a1zBIj/AWp8WWBiHL9FB+Pd2eD9cTR2tjJz/tqGFCLiuOPnTda0lRqF4JPWBXz\nUSoUFGYdc2hRvYZoVG/Q\n=cY8X\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 1302bdb9fc414fb8f1c0cc53146c722614eaef60\nparent 3234c6b3e1a8155c33ac0b87616fa8218c1d7f03\nauthor Daniel Hiltgen <dhiltgen@users.noreply.github.com> 1796946476 -0800\ncommitter GitHub <noreply@github.com> 1796946476 -0800\n\nmlx: expire unused disk caches and clarify disk limits (#20323)\n\n* mlx: expire unused disk caches and clarify disk limits\n\nExpire unused disk checkpoints after 24 hours by default, configurable\nwith OLLAMA_KV_CACHE_DISK_TTL. Clean up at startup, on model loads and\nunloads, and every five minutes. Stop cleanup during server shutdown.\n\nRefine the size setting to OLLAMA_KV_CACHE_DISK_SIZE and accept byte\ncounts or human-readable units.\n\n* address comments\n\n* address comments\n\n* address comments",
+    "verified_at": "2026-12-10T23:47:57Z"
+  }
+}

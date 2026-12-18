@@ -1,0 +1,21 @@
+{
+  "repository_full_name": "ggml-org/llama.cpp",
+  "base": "b13085",
+  "head": "aa16847d7",
+  "status": "identical",
+  "ahead_by": 0,
+  "behind_by": 0,
+  "total_commits": 0,
+  "too_large": null,
+  "base_commit": {
+    "sha": "aa16847d7c49c1094d076dc8e1cdd2413b485a98",
+    "url": "https://api.github.com/repos/ggml-org/llama.cpp/commits/aa16847d7c49c1094d076dc8e1cdd2413b485a98",
+    "html_url": "https://github.com/ggml-org/llama.cpp/commit/aa16847d7c49c1094d076dc8e1cdd2413b485a98"
+  },
+  "merge_base_commit": {
+    "sha": "aa16847d7c49c1094d076dc8e1cdd2413b485a98",
+    "url": "https://api.github.com/repos/ggml-org/llama.cpp/commits/aa16847d7c49c1094d076dc8e1cdd2413b485a98",
+    "html_url": "https://github.com/ggml-org/llama.cpp/commit/aa16847d7c49c1094d076dc8e1cdd2413b485a98"
+  },
+  "files": []
+}

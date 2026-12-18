@@ -1,0 +1,3053 @@
+{
+  "scope": "Static comparison only. No upstream code execution, tokenizer run or runtime evidence.",
+  "method": "Regular-file bytes by relative path. Function declaration through first unindented closing brace inclusive. Missing values are null.",
+  "inputs_sha256": {
+    "reports/workstream-c/qwen-runtime-identity-2026-12-17/candidate-0.40.22-v1/candidate.json": "82dc132eaccb034ccc54474f6563e119283c5195e407f1ff3cfac25fbbb25963",
+    "src/pilot/subtasks/_qwen_qualification.py": "6d21a166b1a12f8e2e848558001b9d0843c5c1820d9125d54fc3b2a6d1b410b5",
+    "reports/workstream-c/qwen-runtime-identity-2026-12-17/upstream-comparison/source-manifest.json": "6a4faa7876ea1a34dda80a34c0fb16f10c8f1129bff00da09267f83eb9dd0912",
+    "reports/workstream-c/qwen-runtime-identity-2026-12-17/upstream-comparison/compatibility-review.md": "9b2142574476fa3b0bf1a240c4b9e1ca2105bb9ee7e3e44625210c4054b6f52a",
+    "reports/workstream-c/qwen-runtime-identity-2026-12-17/upstream-comparison/function-comparison.json": "48e6aa6ca451d91a8fc3970c585684d782e1c9887a30d4013bc7ad7e0d16819b",
+    "scripts/diagnose_qwen_native_render.py": "19fc8f02856fcc98a81a27acb6ab4aa26aa0bde8e80925f680377f2387967334",
+    "tests/test_qwen_native_render.py": "0e398c85a6805af2720e0e1d4faab7b5bea6d03a8def7c0840d38f60a541dcec",
+    "reports/workstream-c/qwen-safety-repair-2026-12-03/counter-assets.json": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+    "src/pilot/subtasks/_qwen_judge_identity.py": "f94d1181089def3da7d8c3b4e5bc4c8e65203b3996975d9303b9fac4cb9368a2",
+    "src/pilot/subtasks/_qwen_prompt_admission.py": "957ea6c8bc38050893e2997200f7327572c19d7ca6c05f55931465f039a72f84",
+    "src/pilot/subtasks/_qwen_safety.py": "4d4427ee3be07a830797c2bdc0e3f9a632d159f6ee6dd700c1d0135eca69e6ad",
+    "src/pilot/subtasks/_qwen_source_support.txt": "a27d5aa66ef5637c7ad6dd3e52404eaeea30f7ef55e0b2d505ee552fd2b8f442",
+    "scripts/diagnose_membership_grounding.py": "330b17c38e8b984a1f02c2045e8d3110cdd8083609cbd10194845095c58ee5ce",
+    "reports/workstream-c/qwen-native-render-preflight-2026-12-08/reference-manifest.json": "47d324d4d008b0c589f74e5187418585f662cf1d6c4379719b9e239b8af95e4d",
+    "reports/workstream-c/qwen-native-render-preflight-2026-12-08/references/api-types.go": "e1924ee5e34d215484f99df1660e3bdf4c53ea0f76260bd99a7587e36409e46b",
+    "reports/workstream-c/qwen-native-render-preflight-2026-12-08/references/middleware-openai.go": "0ed9b45187eae0b3149610160da5085eea7de098909950798d082a43f721aa19",
+    "reports/workstream-c/qwen-native-render-preflight-2026-12-08/references/openai.go": "09156ca7867181c1997862eccaa6d353e1703ded39c764ba6a045d0a80f58de7",
+    "reports/workstream-c/qwen-native-render-preflight-2026-12-08/references/qwen35.go": "69bca99b53a3db8d599bb9ec8eadf65ce9a72868566a89bfac44d31fe3b565e0",
+    "reports/workstream-c/qwen-native-render-preflight-2026-12-08/references/routes.go": "e2caec2f6b041342f33dda8b3fed43f5936408a066dcc626b45bedd13e8b42ae",
+    "reports/workstream-c/qwen-native-render-repair-2026-12-12/fixtures.json": "4553760c8353f2e632f34d8f6734e7820173d1780b3ff0b278e7c690755a2c1e",
+    "scripts/_render_supervision.py": "30f96c81edcb29c4e0fb166f1a6666d3db122c699c3d905842cc68a98b04b064",
+    "tests/test_render_supervision.py": "cee969643c95e73ea69d928f36bef7709ea99507e1e4c5751f8ccaa3d797f29e",
+    "reports/workstream-c/qwen-runtime-identity-2026-12-17/windows-release-0.40.23-2026-12-18/evidence.sha256": "d8c3b36d942e3b4c31c1088b20d204e0dafd59eb7731bb7963c0a1fe5ff92b9b",
+    "reports/workstream-c/qwen-runtime-identity-2026-12-17/installed-comparison-2026-12-18/evidence.sha256": "af93623ba5dfaccca6df21fa11fbb8f4a701362d131ad62a906bdd5b0ed2b602",
+    "reports/workstream-c/qwen-runtime-identity-2026-12-17/windows-release-0.40.23-2026-12-18/source-manifest.json": "2c52903125bf2c8a01078edefd8e6a22a441851b44b4a775c4424a4a3f24c451",
+    "reports/workstream-c/qwen-runtime-identity-2026-12-17/windows-release-0.40.23-2026-12-18/expected-images.json": "042df2e1a4ea1e98671d080e8399a9e8c03f4035ed6f839b84b11fa2aeb84729",
+    "reports/workstream-c/qwen-runtime-identity-2026-12-17/windows-release-0.40.23-2026-12-18/installed-comparison.json": "9481e49e05fa9261d334e11098c88167b83e7011247c8e4fc950348e28d77e6c",
+    "reports/workstream-c/qwen-runtime-identity-2026-12-17/installed-comparison-2026-12-18/comparison.json": "cdc25c53f7567218182f58f0ca27a951a10f9830ce5b459beb5f38a9b43727d8",
+    "reports/workstream-c/qwen-runtime-identity-2026-12-17/upstream-comparison/v0.40.19.tar.gz": "1a1390fe1b9ec198b2de586cb4771bb04f1e5d584040ca00bd6b23d2d775c27b",
+    "reports/workstream-c/qwen-runtime-identity-2026-12-17/upstream-comparison/v0.40.22.tar.gz": "2d32540b7b0c5ca323568e73fd6d6f072c38cf170a51a544ac0b64ba200b1abd",
+    "reports/workstream-c/qwen-runtime-identity-2026-12-17/windows-release-0.40.23-2026-12-18/v0.40.23.tar.gz": "d91c61e2797732eda971633009811dc0c4546c785e0634dd0ddd99e4d06bf86c"
+  },
+  "archives": {
+    "0.40.19": {
+      "tag": "v0.40.19",
+      "commit": "8ae8acb81afba9c3c67adf08190964eb7d1207ef",
+      "origin": "https://codeload.github.com/ollama/ollama/tar.gz/8ae8acb81afba9c3c67adf08190964eb7d1207ef",
+      "filename": "v0.40.19.tar.gz",
+      "bytes": 27367339,
+      "sha256": "1a1390fe1b9ec198b2de586cb4771bb04f1e5d584040ca00bd6b23d2d775c27b",
+      "regular_files": 1740,
+      "llama_cpp_tag": "b12734"
+    },
+    "0.40.22": {
+      "tag": "v0.40.22",
+      "commit": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "origin": "https://codeload.github.com/ollama/ollama/tar.gz/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694",
+      "filename": "v0.40.22.tar.gz",
+      "bytes": 27810038,
+      "sha256": "2d32540b7b0c5ca323568e73fd6d6f072c38cf170a51a544ac0b64ba200b1abd",
+      "regular_files": 1928,
+      "llama_cpp_tag": "b13085"
+    },
+    "0.40.23": {
+      "tag": "v0.40.23",
+      "commit": "eaa0a17dfbf61ef062452e45f676c4d8ccc30803",
+      "origin": "https://codeload.github.com/ollama/ollama/tar.gz/eaa0a17dfbf61ef062452e45f676c4d8ccc30803",
+      "filename": "v0.40.23.tar.gz",
+      "bytes": 27975496,
+      "sha256": "d91c61e2797732eda971633009811dc0c4546c785e0634dd0ddd99e4d06bf86c",
+      "regular_files": 2014,
+      "llama_cpp_tag": "b13269"
+    }
+  },
+  "changes": {
+    "0.40.19 to 0.40.22": {
+      "counts": {
+        "added": 216,
+        "removed": 28,
+        "modified": 244
+      },
+      "paths": {
+        "added": [
+          ".github/workflows/pr-agent.yaml",
+          ".github/workflows/review-gate.yaml",
+          ".pr_agent.toml",
+          "apicompattest/anthropic.go",
+          "apicompattest/apicompattest_test.go",
+          "apicompattest/format.go",
+          "apicompattest/openai_chat.go",
+          "apicompattest/openai_responses.go",
+          "apicompattest/scenario.go",
+          "apicompattest/sse.go",
+          "cmd/bench/concurrency.go",
+          "cmd/bench/concurrency_test.go",
+          "cmd/bench/report.go",
+          "cmd/bench/report_test.go",
+          "cmd/launch/claude_context_test.go",
+          "create/deepseek_v41.go",
+          "create/deepseek_v41_metadata.go",
+          "create/deepseek_v41_metadata_test.go",
+          "create/deepseek_v41_test.go",
+          "create/molmo3.go",
+          "create/molmo3_test.go",
+          "create/molmo3_writer_test.go",
+          "create/transform_test.go",
+          "harmony/messagehandler_test.go",
+          "integration/mlx_paging_test.go",
+          "middleware/compat_scenarios_test.go",
+          "mlx/compat/mlx-c/0001-mlx-c-gated-delta-update-state-at.patch",
+          "mlx/compat/mlx-c/0002-mlx-c-quantized-matmul-global-scale.patch",
+          "mlx/connection_mix.go",
+          "mlx/connection_mix_test.go",
+          "mlx/gpu_kernel_export.go",
+          "mlx/gpu_kernel_export_test.go",
+          "mlx/indexed_attention_mma.go",
+          "mlx/indexed_attention_mma_test.go",
+          "mlx/mlxthread/qos_darwin.go",
+          "mlx/mlxthread/qos_linux.go",
+          "mlx/mlxthread/qos_linux_test.go",
+          "mlx/mlxthread/qos_other.go",
+          "mlx/mlxthread/qos_windows.go",
+          "mlx/mlxthread/qos_windows_test.go",
+          "mlx/rotate_tail.go",
+          "mlx/rotate_tail_test.go",
+          "mlx/sparse_window_attention.go",
+          "mlx/stream_rms_norm.go",
+          "mlx/stream_rms_norm_test.go",
+          "mlx/tensor_file.go",
+          "mlx/tensor_file_test.go",
+          "mlx/tensor_file_unix.go",
+          "mlx/tensor_file_windows.go",
+          "mlx/tensor_ops_guard_test.go",
+          "mlxrunner/cache/conv_select.go",
+          "mlxrunner/cache/proposal.go",
+          "mlxrunner/cache/snapshot_data.go",
+          "mlxrunner/cache/snapshot_data_test.go",
+          "mlxrunner/cache/speculative.go",
+          "mlxrunner/cache/speculative_test.go",
+          "mlxrunner/cache_decisions_test.go",
+          "mlxrunner/cache_disk_store.go",
+          "mlxrunner/cache_disk_store_test.go",
+          "mlxrunner/cache_disk_unix.go",
+          "mlxrunner/cache_disk_windows.go",
+          "mlxrunner/cache_identity.go",
+          "mlxrunner/cache_identity_test.go",
+          "mlxrunner/cache_policy.go",
+          "mlxrunner/cache_policy_test.go",
+          "mlxrunner/checkpoint.go",
+          "mlxrunner/checkpoint_scheduler.go",
+          "mlxrunner/checkpoint_scheduler_test.go",
+          "mlxrunner/checkpoint_test.go",
+          "mlxrunner/client_grounding_test.go",
+          "mlxrunner/collective_replay_test.go",
+          "mlxrunner/draft_cut.go",
+          "mlxrunner/draft_cut_test.go",
+          "mlxrunner/grounding.go",
+          "mlxrunner/grounding_dispatch_test.go",
+          "mlxrunner/grounding_image_test.go",
+          "mlxrunner/grounding_interface_test.go",
+          "mlxrunner/grounding_test.go",
+          "mlxrunner/memory.go",
+          "mlxrunner/memory_test.go",
+          "mlxrunner/model/architectures/molmo3_test.go",
+          "mlxrunner/model/deepseek_v41/attention.go",
+          "mlxrunner/model/deepseek_v41/attention_test.go",
+          "mlxrunner/model/deepseek_v41/block.go",
+          "mlxrunner/model/deepseek_v41/config.go",
+          "mlxrunner/model/deepseek_v41/config_test.go",
+          "mlxrunner/model/deepseek_v41/engram.go",
+          "mlxrunner/model/deepseek_v41/engram_hash.go",
+          "mlxrunner/model/deepseek_v41/engram_hash_test.go",
+          "mlxrunner/model/deepseek_v41/engram_host.go",
+          "mlxrunner/model/deepseek_v41/engram_host_test.go",
+          "mlxrunner/model/deepseek_v41/engram_metadata.go",
+          "mlxrunner/model/deepseek_v41/engram_metadata_test.go",
+          "mlxrunner/model/deepseek_v41/hyper_mix_test.go",
+          "mlxrunner/model/deepseek_v41/layer.go",
+          "mlxrunner/model/deepseek_v41/media.go",
+          "mlxrunner/model/deepseek_v41/media_test.go",
+          "mlxrunner/model/deepseek_v41/model.go",
+          "mlxrunner/model/deepseek_v41/moe.go",
+          "mlxrunner/model/deepseek_v41/moe_test.go",
+          "mlxrunner/model/deepseek_v41/sparse_indexer.go",
+          "mlxrunner/model/deepseek_v41/sparse_indexer_test.go",
+          "mlxrunner/model/deepseek_v41/vision.go",
+          "mlxrunner/model/deepseek_v41/vision_test.go",
+          "mlxrunner/model/deepseek_v41/weights_test.go",
+          "mlxrunner/model/dflash/batch_quantized_test.go",
+          "mlxrunner/model/dflash/batch_test.go",
+          "mlxrunner/model/dflash/fusion.go",
+          "mlxrunner/model/dflash/fusion_kernels.go",
+          "mlxrunner/model/dflash/fusion_kernels_test.go",
+          "mlxrunner/model/dflash/qwen4_target_test.go",
+          "mlxrunner/model/grounding.go",
+          "mlxrunner/model/host_mapping_other.go",
+          "mlxrunner/model/host_mapping_other_test.go",
+          "mlxrunner/model/host_mapping_unix.go",
+          "mlxrunner/model/inkling2/attention_q8.go",
+          "mlxrunner/model/inkling2/attention_q8_test.go",
+          "mlxrunner/model/inkling2/benchmark_fused_test.go",
+          "mlxrunner/model/inkling2/block_residual_mix.go",
+          "mlxrunner/model/inkling2/block_residual_mix_test.go",
+          "mlxrunner/model/inkling2/decode_fusion_test.go",
+          "mlxrunner/model/inkling2/dflash.go",
+          "mlxrunner/model/inkling2/draft_share_test.go",
+          "mlxrunner/model/inkling2/expert_epilogue.go",
+          "mlxrunner/model/inkling2/expert_epilogue_test.go",
+          "mlxrunner/model/inkling2/expert_sum_conv.go",
+          "mlxrunner/model/inkling2/fused_kernels_test.go",
+          "mlxrunner/model/inkling2/gather_decode.go",
+          "mlxrunner/model/inkling2/grouped_gemm.go",
+          "mlxrunner/model/inkling2/grouped_gemm_test.go",
+          "mlxrunner/model/inkling2/head_decline_test.go",
+          "mlxrunner/model/inkling2/head_lane.go",
+          "mlxrunner/model/inkling2/head_scores.go",
+          "mlxrunner/model/inkling2/kernel_device_test.go",
+          "mlxrunner/model/inkling2/kernel_test.go",
+          "mlxrunner/model/inkling2/loop_controller.go",
+          "mlxrunner/model/inkling2/nvfp4_experts.go",
+          "mlxrunner/model/inkling2/nvfp4_experts_test.go",
+          "mlxrunner/model/inkling2/project_conv.go",
+          "mlxrunner/model/inkling2/relative_attention.go",
+          "mlxrunner/model/inkling2/relative_attention_inline_bias.go",
+          "mlxrunner/model/inkling2/relative_attention_inputs.go",
+          "mlxrunner/model/inkling2/relative_attention_inputs_conv.go",
+          "mlxrunner/model/inkling2/relative_attention_lever_test.go",
+          "mlxrunner/model/inkling2/relative_attention_mma.go",
+          "mlxrunner/model/inkling2/relative_attention_prefill.go",
+          "mlxrunner/model/inkling2/relative_attention_prefill_test.go",
+          "mlxrunner/model/inkling2/relative_attention_probabilities_test.go",
+          "mlxrunner/model/inkling2/relative_attention_test.go",
+          "mlxrunner/model/inkling2/rms_norm_round.go",
+          "mlxrunner/model/inkling2/rms_norm_round_test.go",
+          "mlxrunner/model/inkling2/route_topk.go",
+          "mlxrunner/model/inkling2/route_topk_test.go",
+          "mlxrunner/model/inkling2/short_conv.go",
+          "mlxrunner/model/inkling2/short_gather_qmm.go",
+          "mlxrunner/model/inkling2/short_gather_qmm_test.go",
+          "mlxrunner/model/inkling2/short_matmul.go",
+          "mlxrunner/model/inkling2/short_matmul_q8.go",
+          "mlxrunner/model/inkling2/short_matmul_q8_test.go",
+          "mlxrunner/model/inkling2/short_matmul_test.go",
+          "mlxrunner/model/inkling2/topk_select.go",
+          "mlxrunner/model/inkling2/topk_select_test.go",
+          "mlxrunner/model/inkling2/two_stage_head.go",
+          "mlxrunner/model/inkling2/two_stage_head_test.go",
+          "mlxrunner/model/molmo3/config.go",
+          "mlxrunner/model/molmo3/config_media_test.go",
+          "mlxrunner/model/molmo3/grounding.go",
+          "mlxrunner/model/molmo3/grounding_test.go",
+          "mlxrunner/model/molmo3/image.go",
+          "mlxrunner/model/molmo3/media.go",
+          "mlxrunner/model/molmo3/media_test.go",
+          "mlxrunner/model/molmo3/molmo3.go",
+          "mlxrunner/model/molmo3/molmo3_test.go",
+          "mlxrunner/model/molmo3/processor_config.go",
+          "mlxrunner/model/molmo3/text.go",
+          "mlxrunner/model/molmo3/vision.go",
+          "mlxrunner/model/qwen3_5/collective_replay_test.go",
+          "mlxrunner/model/qwen4_exp/draft_test.go",
+          "mlxrunner/model/qwen4_exp/memory_test.go",
+          "mlxrunner/model/qwen4_exp/qsa_cache.go",
+          "mlxrunner/model/qwen4_exp/qsa_cache_test.go",
+          "mlxrunner/model/qwen4_exp/ragged_test.go",
+          "mlxrunner/model/qwen4_exp/test_pattern_test.go",
+          "mlxrunner/model/qwen4_exp/tokenizer_test.go",
+          "mlxrunner/nn/gated_delta_replay.go",
+          "mlxrunner/nn/gated_delta_replay_test.go",
+          "mlxrunner/process_other.go",
+          "mlxrunner/process_windows.go",
+          "mlxrunner/sample/shortlist.go",
+          "mlxrunner/sample/shortlist_test.go",
+          "mlxrunner/shortlist.go",
+          "mlxrunner/speculate_ragged_test.go",
+          "mlxrunner/speculate_replay_test.go",
+          "mlxrunner/stop_test.go",
+          "model/molmo3/document.go",
+          "model/molmo3/document_test.go",
+          "model/molmo3/image.go",
+          "model/molmo3/image_test.go",
+          "model/parsers/deepseek41.go",
+          "model/parsers/deepseek41_test.go",
+          "model/parsers/qwen4_test.go",
+          "model/renderers/deepseek41.go",
+          "model/renderers/deepseek41_reference_test.go",
+          "model/renderers/deepseek41_test.go",
+          "model/renderers/molmo3.go",
+          "model/renderers/molmo3_fragments_test.go",
+          "model/renderers/molmo3_reference_test.go",
+          "model/renderers/molmo3_test.go",
+          "model/renderers/qwen4.go",
+          "model/renderers/qwen4_reference_test.go",
+          "model/renderers/testdata/deepseek_v41_chat_template.jinja",
+          "model/renderers/testdata/molmo3_chat_template.jinja",
+          "model/renderers/testdata/qwen4_chat_template.jinja",
+          "server/routes_grounding_test.go",
+          "server/routes_molmo3_test.go",
+          "server/serving_context_test.go"
+        ],
+        "removed": [
+          "app/darwin/Ollama.app/Contents/Resources/chatgpt.svg",
+          "app/darwin/Ollama.app/Contents/Resources/claude.svg",
+          "mlx/block_residual_mix.go",
+          "mlx/block_residual_mix_test.go",
+          "mlx/compat/mlx-c/0001-mlx-c-sdpa-window-size.patch",
+          "mlx/compat/mlx-c/0002-cuda-get-arch-list.patch",
+          "mlx/expert_epilogue.go",
+          "mlx/expert_epilogue_test.go",
+          "mlx/fused_kernels_test.go",
+          "mlx/loop_controller.go",
+          "mlx/relative_attention.go",
+          "mlx/relative_attention_inputs.go",
+          "mlx/relative_attention_prefill.go",
+          "mlx/relative_attention_prefill_test.go",
+          "mlx/relative_attention_probabilities_test.go",
+          "mlx/relative_attention_test.go",
+          "mlx/rms_norm_round.go",
+          "mlx/rms_norm_round_test.go",
+          "mlx/route_topk.go",
+          "mlx/route_topk_test.go",
+          "mlx/short_conv.go",
+          "mlx/short_gather_qmm.go",
+          "mlx/short_gather_qmm_test.go",
+          "mlx/short_matmul.go",
+          "mlx/short_matmul_test.go",
+          "mlxrunner/model/qwen4_exp/ple_mapping_other.go",
+          "mlxrunner/model/qwen4_exp/ple_mapping_other_test.go",
+          "mlxrunner/model/qwen4_exp/ple_mapping_unix.go"
+        ],
+        "modified": [
+          ".github/workflows/release.yaml",
+          "Dockerfile",
+          "LLAMA_CPP_VERSION",
+          "MLX_C_VERSION",
+          "MLX_VERSION",
+          "anthropic/anthropic.go",
+          "anthropic/anthropic_test.go",
+          "api/client.go",
+          "api/client_test.go",
+          "api/types.go",
+          "app/cmd/app/app_darwin.go",
+          "app/cmd/app/app_darwin.h",
+          "app/cmd/app/app_darwin.m",
+          "app/cmd/app/app_darwin_test.go",
+          "app/cmd/app/claude_desktop_bindings_darwin.go",
+          "app/ui/app/src/api.test.ts",
+          "app/ui/app/src/api.ts",
+          "app/ui/app/src/components/ChatSidebar.tsx",
+          "app/ui/app/src/components/Onboarding.test.tsx",
+          "app/ui/app/src/components/Onboarding.tsx",
+          "app/ui/app/src/components/Settings.interaction.test.tsx",
+          "app/ui/app/src/components/Settings.test.ts",
+          "app/ui/app/src/components/Settings.tsx",
+          "app/ui/app/src/types/webview.d.ts",
+          "app/ui/ui.go",
+          "app/ui/ui_test.go",
+          "cmake/mlx/CMakeLists.txt",
+          "cmd/bench/README.md",
+          "cmd/bench/bench.go",
+          "cmd/bench/bench_test.go",
+          "cmd/bench/decision.go",
+          "cmd/cmd.go",
+          "cmd/cmd_test.go",
+          "cmd/interactive.go",
+          "cmd/interactive_test.go",
+          "cmd/launch/claude.go",
+          "cmd/launch/claude_test.go",
+          "cmd/launch/codex_app_restore_test.go",
+          "cmd/launch/context_window.go",
+          "cmd/launch/context_window_test.go",
+          "cmd/launch/launch.go",
+          "cmd/launch/launch_test.go",
+          "cmd/launch/model_inventory.go",
+          "cmd/launch/muse.go",
+          "create/classify.go",
+          "create/create.go",
+          "create/inkling2.go",
+          "create/inkling_test.go",
+          "create/inventory.go",
+          "create/metadata.go",
+          "create/metadata_test.go",
+          "create/pipeline.go",
+          "create/plan.go",
+          "create/prequant.go",
+          "create/qwen4_exp.go",
+          "create/qwen4_exp_test.go",
+          "create/transform.go",
+          "discover/gpu_darwin.go",
+          "discover/memory_darwin.go",
+          "discover/memory_darwin_test.go",
+          "docs/api.md",
+          "docs/api/anthropic-compatibility.mdx",
+          "docs/api/authentication.mdx",
+          "docs/capabilities/web-search.mdx",
+          "docs/faq.mdx",
+          "docs/openapi.yaml",
+          "envconfig/config.go",
+          "format/bytes.go",
+          "format/bytes_test.go",
+          "fs/safetensors/extractor.go",
+          "fs/safetensors/extractor_test.go",
+          "go.mod",
+          "go.sum",
+          "harmony/harmonyparser.go",
+          "integration/api_test.go",
+          "integration/context_test.go",
+          "integration/reg_groups_test.go",
+          "integration/reg_release_test.go",
+          "integration/utils_test.go",
+          "internal/proxy/claude_desktop.go",
+          "llama/server/CMakePresets.json",
+          "llm/llama_server.go",
+          "llm/llama_server_test.go",
+          "llm/server.go",
+          "middleware/openai.go",
+          "middleware/openai_test.go",
+          "mlx/act.go",
+          "mlx/act_test.go",
+          "mlx/array.go",
+          "mlx/array_test.go",
+          "mlx/fast_gated_delta_test.go",
+          "mlx/gated_delta_test.go",
+          "mlx/generated.c",
+          "mlx/generated.h",
+          "mlx/gpu_kernel.go",
+          "mlx/include/mlx/c/metal.h",
+          "mlx/include/mlx/c/ops.h",
+          "mlx/indexed_attention.go",
+          "mlx/indexed_attention_test.go",
+          "mlx/kernel_device.go",
+          "mlx/kernel_device_test.go",
+          "mlx/kernel_test.go",
+          "mlx/memory.go",
+          "mlx/memory_test.go",
+          "mlx/mlx.go",
+          "mlx/mlxtest/mlxtest.go",
+          "mlx/mlxthread/thread.go",
+          "mlx/mxfp8_activation.go",
+          "mlx/nvfp4_activation.go",
+          "mlx/ops_extra.go",
+          "mlx/scope_test.go",
+          "mlx/stream.go",
+          "mlx/thread_test.go",
+          "mlx/weighted_sum.go",
+          "mlxrunner/batch/batch.go",
+          "mlxrunner/cache/batch.go",
+          "mlxrunner/cache/batch_test.go",
+          "mlxrunner/cache/kvcache.go",
+          "mlxrunner/cache/memory.go",
+          "mlxrunner/cache/ordered_test.go",
+          "mlxrunner/cache/rotating.go",
+          "mlxrunner/client.go",
+          "mlxrunner/client_test.go",
+          "mlxrunner/dflash.go",
+          "mlxrunner/dflash_test.go",
+          "mlxrunner/evaluation.go",
+          "mlxrunner/evaluation_test.go",
+          "mlxrunner/media.go",
+          "mlxrunner/model/architectures/architectures.go",
+          "mlxrunner/model/d1/score.go",
+          "mlxrunner/model/dflash/cache_test.go",
+          "mlxrunner/model/dflash/dflash.go",
+          "mlxrunner/model/dflash/dflash2.go",
+          "mlxrunner/model/dflash/dflash2_test.go",
+          "mlxrunner/model/dflash/dflash_test.go",
+          "mlxrunner/model/gemma4/assistant.go",
+          "mlxrunner/model/gemma4/batch_test.go",
+          "mlxrunner/model/gemma4/media.go",
+          "mlxrunner/model/gemma4/media_test.go",
+          "mlxrunner/model/gemma4/process_image.go",
+          "mlxrunner/model/gemma4/vision.go",
+          "mlxrunner/model/gemma4/vision_test.go",
+          "mlxrunner/model/gemma4embedding/batch_test.go",
+          "mlxrunner/model/inkling2/attention.go",
+          "mlxrunner/model/inkling2/attention_gate_test.go",
+          "mlxrunner/model/inkling2/attention_test.go",
+          "mlxrunner/model/inkling2/conv.go",
+          "mlxrunner/model/inkling2/conv_test.go",
+          "mlxrunner/model/inkling2/draft.go",
+          "mlxrunner/model/inkling2/draft_quant_test.go",
+          "mlxrunner/model/inkling2/draft_test.go",
+          "mlxrunner/model/inkling2/epilogue_test.go",
+          "mlxrunner/model/inkling2/experts.go",
+          "mlxrunner/model/inkling2/experts_short_test.go",
+          "mlxrunner/model/inkling2/experts_test.go",
+          "mlxrunner/model/inkling2/model.go",
+          "mlxrunner/model/inkling2/prefill_rows_test.go",
+          "mlxrunner/model/inkling2/projection.go",
+          "mlxrunner/model/inkling2/projection_test.go",
+          "mlxrunner/model/inkling2/residual.go",
+          "mlxrunner/model/inkling2/residual_test.go",
+          "mlxrunner/model/inkling2/weights.go",
+          "mlxrunner/model/lfm3/lfm3audio/encoder_test.go",
+          "mlxrunner/model/lfm3/lfm3speech/codec.go",
+          "mlxrunner/model/model.go",
+          "mlxrunner/model/nemotron_h/batch_test.go",
+          "mlxrunner/model/qwen3_5/batch_test.go",
+          "mlxrunner/model/qwen3_5/gdn_projections_test.go",
+          "mlxrunner/model/qwen3_5/qwen3_5.go",
+          "mlxrunner/model/qwen3_5/rope_test.go",
+          "mlxrunner/model/qwen4_exp/batch_test.go",
+          "mlxrunner/model/qwen4_exp/config.go",
+          "mlxrunner/model/qwen4_exp/config_test.go",
+          "mlxrunner/model/qwen4_exp/engram.go",
+          "mlxrunner/model/qwen4_exp/engram_cache.go",
+          "mlxrunner/model/qwen4_exp/engram_test.go",
+          "mlxrunner/model/qwen4_exp/hyper_connection.go",
+          "mlxrunner/model/qwen4_exp/hyper_connection_test.go",
+          "mlxrunner/model/qwen4_exp/linear_attention.go",
+          "mlxrunner/model/qwen4_exp/moe.go",
+          "mlxrunner/model/qwen4_exp/mtp.go",
+          "mlxrunner/model/qwen4_exp/ple_host.go",
+          "mlxrunner/model/qwen4_exp/ple_host_test.go",
+          "mlxrunner/model/qwen4_exp/qsa.go",
+          "mlxrunner/model/qwen4_exp/qsa_test.go",
+          "mlxrunner/model/qwen4_exp/qwen4_exp.go",
+          "mlxrunner/model/root.go",
+          "mlxrunner/mtp.go",
+          "mlxrunner/mtp_test.go",
+          "mlxrunner/nn/linear.go",
+          "mlxrunner/nn/recurrent.go",
+          "mlxrunner/pipeline.go",
+          "mlxrunner/pipeline_test.go",
+          "mlxrunner/prefix_cache.go",
+          "mlxrunner/request_test.go",
+          "mlxrunner/retention.go",
+          "mlxrunner/retention_test.go",
+          "mlxrunner/runner.go",
+          "mlxrunner/runner_test.go",
+          "mlxrunner/sample/sample.go",
+          "mlxrunner/scheduler.go",
+          "mlxrunner/scheduler_test.go",
+          "mlxrunner/score_test.go",
+          "mlxrunner/server.go",
+          "mlxrunner/speculate.go",
+          "mlxrunner/speculate_batch_test.go",
+          "mlxrunner/speculate_probe_test.go",
+          "mlxrunner/tokenizer/tokenizer_correctness_test.go",
+          "mlxrunner/tokenizer/tokenizer_decode.go",
+          "mlxrunner/utf8_buffer.go",
+          "mlxrunner/utf8_buffer_test.go",
+          "model/parsers/gemma4.go",
+          "model/parsers/gemma4_test.go",
+          "model/parsers/parsers.go",
+          "model/parsers/qwen35.go",
+          "model/renderers/glimmer.go",
+          "model/renderers/glimmer_test.go",
+          "model/renderers/inkling2.go",
+          "model/renderers/inkling2_test.go",
+          "model/renderers/renderer.go",
+          "model/renderers/thinking.go",
+          "model/renderers/thinking_test.go",
+          "openai/openai.go",
+          "openai/responses.go",
+          "openai/responses_compact_test.go",
+          "openai/responses_test.go",
+          "server/auth_test.go",
+          "server/create.go",
+          "server/create_test.go",
+          "server/download.go",
+          "server/download_test.go",
+          "server/images.go",
+          "server/model_caches.go",
+          "server/model_show_cache.go",
+          "server/model_show_cache_test.go",
+          "server/prompt.go",
+          "server/prompt_test.go",
+          "server/routes.go",
+          "server/routes_test.go",
+          "server/sched.go",
+          "server/sched_test.go",
+          "server/upload.go",
+          "types/model/thinking.go",
+          "types/model/thinking_test.go"
+        ]
+      }
+    },
+    "0.40.19 to 0.40.23": {
+      "counts": {
+        "added": 302,
+        "removed": 28,
+        "modified": 316
+      },
+      "paths": {
+        "added": [
+          ".github/workflows/pr-agent.yaml",
+          ".github/workflows/review-gate.yaml",
+          ".pr_agent.toml",
+          "api/tool_arguments.go",
+          "apicompattest/anthropic.go",
+          "apicompattest/apicompattest_test.go",
+          "apicompattest/format.go",
+          "apicompattest/openai_chat.go",
+          "apicompattest/openai_responses.go",
+          "apicompattest/scenario.go",
+          "apicompattest/sse.go",
+          "cmd/bench/concurrency.go",
+          "cmd/bench/concurrency_test.go",
+          "cmd/bench/report.go",
+          "cmd/bench/report_test.go",
+          "cmd/launch/claude_context_test.go",
+          "cmd/launch/opencode_profile.go",
+          "cmd/launch/opencode_profile_test.go",
+          "create/deepseek_v41.go",
+          "create/deepseek_v41_metadata.go",
+          "create/deepseek_v41_metadata_test.go",
+          "create/deepseek_v41_test.go",
+          "create/molmo3.go",
+          "create/molmo3_test.go",
+          "create/molmo3_writer_test.go",
+          "create/nemotron_decision.go",
+          "create/nemotron_decision_test.go",
+          "create/transform_test.go",
+          "decision/nemotron.go",
+          "decision/nemotron_test.go",
+          "docs/capabilities/audio.mdx",
+          "docs/teams.mdx",
+          "docs/teams/api-keys.mdx",
+          "docs/teams/members.mdx",
+          "docs/teams/settings.mdx",
+          "docs/teams/usage.mdx",
+          "harmony/messagehandler_test.go",
+          "integration/mlx_paging_test.go",
+          "internal/toolargs/ordered.go",
+          "internal/toolargs/source.go",
+          "middleware/compat_scenarios_test.go",
+          "mlx/compat/mlx-c/0001-mlx-c-gated-delta-update-state-at.patch",
+          "mlx/compat/mlx-c/0002-mlx-c-quantized-matmul-global-scale.patch",
+          "mlx/connection_mix.go",
+          "mlx/connection_mix_test.go",
+          "mlx/gpu_kernel_export.go",
+          "mlx/gpu_kernel_export_test.go",
+          "mlx/indexed_attention_mma.go",
+          "mlx/indexed_attention_mma_test.go",
+          "mlx/io_uncached_darwin.go",
+          "mlx/io_uncached_darwin_test.go",
+          "mlx/io_uncached_other.go",
+          "mlx/mlxthread/qos_darwin.go",
+          "mlx/mlxthread/qos_linux.go",
+          "mlx/mlxthread/qos_linux_test.go",
+          "mlx/mlxthread/qos_other.go",
+          "mlx/mlxthread/qos_windows.go",
+          "mlx/mlxthread/qos_windows_test.go",
+          "mlx/rotate_tail.go",
+          "mlx/rotate_tail_test.go",
+          "mlx/sparse_window_attention.go",
+          "mlx/stream_rms_norm.go",
+          "mlx/stream_rms_norm_test.go",
+          "mlx/tensor_file.go",
+          "mlx/tensor_file_test.go",
+          "mlx/tensor_file_unix.go",
+          "mlx/tensor_file_windows.go",
+          "mlx/tensor_ops_guard_test.go",
+          "mlxrunner/cache/conv_select.go",
+          "mlxrunner/cache/proposal.go",
+          "mlxrunner/cache/snapshot_data.go",
+          "mlxrunner/cache/snapshot_data_test.go",
+          "mlxrunner/cache/speculative.go",
+          "mlxrunner/cache/speculative_test.go",
+          "mlxrunner/cache_decisions_test.go",
+          "mlxrunner/cache_disk_store.go",
+          "mlxrunner/cache_disk_store_test.go",
+          "mlxrunner/cache_disk_unix.go",
+          "mlxrunner/cache_disk_windows.go",
+          "mlxrunner/cache_identity.go",
+          "mlxrunner/cache_identity_test.go",
+          "mlxrunner/cache_policy.go",
+          "mlxrunner/cache_policy_test.go",
+          "mlxrunner/checkpoint.go",
+          "mlxrunner/checkpoint_scheduler.go",
+          "mlxrunner/checkpoint_scheduler_test.go",
+          "mlxrunner/checkpoint_test.go",
+          "mlxrunner/client_grounding_test.go",
+          "mlxrunner/collective_replay_test.go",
+          "mlxrunner/draft_cut.go",
+          "mlxrunner/draft_cut_test.go",
+          "mlxrunner/grounding.go",
+          "mlxrunner/grounding_dispatch_test.go",
+          "mlxrunner/grounding_image_test.go",
+          "mlxrunner/grounding_interface_test.go",
+          "mlxrunner/grounding_test.go",
+          "mlxrunner/memory.go",
+          "mlxrunner/memory_test.go",
+          "mlxrunner/model/architectures/molmo3_test.go",
+          "mlxrunner/model/deepseek_v41/attention.go",
+          "mlxrunner/model/deepseek_v41/attention_test.go",
+          "mlxrunner/model/deepseek_v41/block.go",
+          "mlxrunner/model/deepseek_v41/config.go",
+          "mlxrunner/model/deepseek_v41/config_test.go",
+          "mlxrunner/model/deepseek_v41/engram.go",
+          "mlxrunner/model/deepseek_v41/engram_hash.go",
+          "mlxrunner/model/deepseek_v41/engram_hash_test.go",
+          "mlxrunner/model/deepseek_v41/engram_host.go",
+          "mlxrunner/model/deepseek_v41/engram_host_test.go",
+          "mlxrunner/model/deepseek_v41/engram_metadata.go",
+          "mlxrunner/model/deepseek_v41/engram_metadata_test.go",
+          "mlxrunner/model/deepseek_v41/hyper_mix_test.go",
+          "mlxrunner/model/deepseek_v41/layer.go",
+          "mlxrunner/model/deepseek_v41/media.go",
+          "mlxrunner/model/deepseek_v41/media_test.go",
+          "mlxrunner/model/deepseek_v41/model.go",
+          "mlxrunner/model/deepseek_v41/moe.go",
+          "mlxrunner/model/deepseek_v41/moe_test.go",
+          "mlxrunner/model/deepseek_v41/sparse_indexer.go",
+          "mlxrunner/model/deepseek_v41/sparse_indexer_test.go",
+          "mlxrunner/model/deepseek_v41/vision.go",
+          "mlxrunner/model/deepseek_v41/vision_test.go",
+          "mlxrunner/model/deepseek_v41/weights_test.go",
+          "mlxrunner/model/dflash/batch_quantized_test.go",
+          "mlxrunner/model/dflash/batch_test.go",
+          "mlxrunner/model/dflash/fusion.go",
+          "mlxrunner/model/dflash/fusion_kernels.go",
+          "mlxrunner/model/dflash/fusion_kernels_test.go",
+          "mlxrunner/model/dflash/qwen4_target_test.go",
+          "mlxrunner/model/gemma4/shared_kv.go",
+          "mlxrunner/model/glm5/attention.go",
+          "mlxrunner/model/glm5/flash.go",
+          "mlxrunner/model/glm5/kimi_delta.go",
+          "mlxrunner/model/glm5/kimi_delta_metal.go",
+          "mlxrunner/model/glm5/media.go",
+          "mlxrunner/model/glm5/model.go",
+          "mlxrunner/model/glm5/model_test.go",
+          "mlxrunner/model/glm5/moe.go",
+          "mlxrunner/model/glm5/vision.go",
+          "mlxrunner/model/grounding.go",
+          "mlxrunner/model/host_mapping_other.go",
+          "mlxrunner/model/host_mapping_other_test.go",
+          "mlxrunner/model/host_mapping_unix.go",
+          "mlxrunner/model/inkling2/attention_q8.go",
+          "mlxrunner/model/inkling2/attention_q8_test.go",
+          "mlxrunner/model/inkling2/benchmark_fused_test.go",
+          "mlxrunner/model/inkling2/block_residual_mix.go",
+          "mlxrunner/model/inkling2/block_residual_mix_test.go",
+          "mlxrunner/model/inkling2/decode_fusion_test.go",
+          "mlxrunner/model/inkling2/dflash.go",
+          "mlxrunner/model/inkling2/draft_share_test.go",
+          "mlxrunner/model/inkling2/expert_epilogue.go",
+          "mlxrunner/model/inkling2/expert_epilogue_test.go",
+          "mlxrunner/model/inkling2/expert_sum_conv.go",
+          "mlxrunner/model/inkling2/fused_kernels_test.go",
+          "mlxrunner/model/inkling2/gather_decode.go",
+          "mlxrunner/model/inkling2/grouped_gemm.go",
+          "mlxrunner/model/inkling2/grouped_gemm_test.go",
+          "mlxrunner/model/inkling2/head_decline_test.go",
+          "mlxrunner/model/inkling2/head_lane.go",
+          "mlxrunner/model/inkling2/head_scores.go",
+          "mlxrunner/model/inkling2/kernel_device_test.go",
+          "mlxrunner/model/inkling2/kernel_test.go",
+          "mlxrunner/model/inkling2/loop_controller.go",
+          "mlxrunner/model/inkling2/nvfp4_experts.go",
+          "mlxrunner/model/inkling2/nvfp4_experts_test.go",
+          "mlxrunner/model/inkling2/project_conv.go",
+          "mlxrunner/model/inkling2/relative_attention.go",
+          "mlxrunner/model/inkling2/relative_attention_inline_bias.go",
+          "mlxrunner/model/inkling2/relative_attention_inputs.go",
+          "mlxrunner/model/inkling2/relative_attention_inputs_conv.go",
+          "mlxrunner/model/inkling2/relative_attention_lever_test.go",
+          "mlxrunner/model/inkling2/relative_attention_mma.go",
+          "mlxrunner/model/inkling2/relative_attention_prefill.go",
+          "mlxrunner/model/inkling2/relative_attention_prefill_test.go",
+          "mlxrunner/model/inkling2/relative_attention_probabilities_test.go",
+          "mlxrunner/model/inkling2/relative_attention_test.go",
+          "mlxrunner/model/inkling2/rms_norm_round.go",
+          "mlxrunner/model/inkling2/rms_norm_round_test.go",
+          "mlxrunner/model/inkling2/route_topk.go",
+          "mlxrunner/model/inkling2/route_topk_test.go",
+          "mlxrunner/model/inkling2/short_conv.go",
+          "mlxrunner/model/inkling2/short_gather_qmm.go",
+          "mlxrunner/model/inkling2/short_gather_qmm_test.go",
+          "mlxrunner/model/inkling2/short_matmul.go",
+          "mlxrunner/model/inkling2/short_matmul_q8.go",
+          "mlxrunner/model/inkling2/short_matmul_q8_test.go",
+          "mlxrunner/model/inkling2/short_matmul_test.go",
+          "mlxrunner/model/inkling2/short_rows_test.go",
+          "mlxrunner/model/inkling2/topk_select.go",
+          "mlxrunner/model/inkling2/topk_select_test.go",
+          "mlxrunner/model/inkling2/two_stage_head.go",
+          "mlxrunner/model/inkling2/two_stage_head_test.go",
+          "mlxrunner/model/molmo3/config.go",
+          "mlxrunner/model/molmo3/config_media_test.go",
+          "mlxrunner/model/molmo3/grounding.go",
+          "mlxrunner/model/molmo3/grounding_test.go",
+          "mlxrunner/model/molmo3/image.go",
+          "mlxrunner/model/molmo3/media.go",
+          "mlxrunner/model/molmo3/media_test.go",
+          "mlxrunner/model/molmo3/molmo3.go",
+          "mlxrunner/model/molmo3/molmo3_test.go",
+          "mlxrunner/model/molmo3/processor_config.go",
+          "mlxrunner/model/molmo3/text.go",
+          "mlxrunner/model/molmo3/vision.go",
+          "mlxrunner/model/nemotrondecision/config.go",
+          "mlxrunner/model/nemotrondecision/model.go",
+          "mlxrunner/model/nemotrondecision/model_test.go",
+          "mlxrunner/model/nemotrondecision/score.go",
+          "mlxrunner/model/nemotrondecision/score_test.go",
+          "mlxrunner/model/qwen3_5/collective_replay_test.go",
+          "mlxrunner/model/qwen3_5/combine_pattern_test.go",
+          "mlxrunner/model/qwen3_5/kernel_shape.go",
+          "mlxrunner/model/qwen3_5/moe_combine.go",
+          "mlxrunner/model/qwen3_5/moe_combine_test.go",
+          "mlxrunner/model/qwen3_5/moe_down.go",
+          "mlxrunner/model/qwen3_5/moe_forward_test.go",
+          "mlxrunner/model/qwen3_5/moe_gate_up.go",
+          "mlxrunner/model/qwen3_5/moe_scatter.go",
+          "mlxrunner/model/qwen3_5/moe_scatter_test.go",
+          "mlxrunner/model/qwen3_5/nvfp4_decode.go",
+          "mlxrunner/model/qwen3_5/route_topk.go",
+          "mlxrunner/model/qwen3_5/route_topk_test.go",
+          "mlxrunner/model/qwen3_5/test_pattern_test.go",
+          "mlxrunner/model/qwen4_exp/bf16_close_test.go",
+          "mlxrunner/model/qwen4_exp/bf16_fixtures_test.go",
+          "mlxrunner/model/qwen4_exp/draft_test.go",
+          "mlxrunner/model/qwen4_exp/memory_test.go",
+          "mlxrunner/model/qwen4_exp/metal_sigmoid.go",
+          "mlxrunner/model/qwen4_exp/moe_fixtures_test.go",
+          "mlxrunner/model/qwen4_exp/moe_kernels_test.go",
+          "mlxrunner/model/qwen4_exp/moe_sorted_test.go",
+          "mlxrunner/model/qwen4_exp/ple_rlimit_darwin.go",
+          "mlxrunner/model/qwen4_exp/ple_rlimit_linux.go",
+          "mlxrunner/model/qwen4_exp/ple_rlimit_other.go",
+          "mlxrunner/model/qwen4_exp/ple_rlimit_test.go",
+          "mlxrunner/model/qwen4_exp/ple_rlimit_unix.go",
+          "mlxrunner/model/qwen4_exp/ple_rows.go",
+          "mlxrunner/model/qwen4_exp/ple_rows_test.go",
+          "mlxrunner/model/qwen4_exp/qsa_cache.go",
+          "mlxrunner/model/qwen4_exp/qsa_cache_test.go",
+          "mlxrunner/model/qwen4_exp/qsa_gate.go",
+          "mlxrunner/model/qwen4_exp/qsa_prep.go",
+          "mlxrunner/model/qwen4_exp/qsa_prep_test.go",
+          "mlxrunner/model/qwen4_exp/qsa_range.go",
+          "mlxrunner/model/qwen4_exp/qsa_range_test.go",
+          "mlxrunner/model/qwen4_exp/qsa_select.go",
+          "mlxrunner/model/qwen4_exp/qsa_select_test.go",
+          "mlxrunner/model/qwen4_exp/ragged_test.go",
+          "mlxrunner/model/qwen4_exp/test_pattern_test.go",
+          "mlxrunner/model/qwen4_exp/tokenizer_test.go",
+          "mlxrunner/nn/gated_delta_replay.go",
+          "mlxrunner/nn/gated_delta_replay_test.go",
+          "mlxrunner/process_other.go",
+          "mlxrunner/process_windows.go",
+          "mlxrunner/sample/shortlist.go",
+          "mlxrunner/sample/shortlist_test.go",
+          "mlxrunner/shortlist.go",
+          "mlxrunner/speculate_ragged_test.go",
+          "mlxrunner/speculate_replay_test.go",
+          "mlxrunner/stop_test.go",
+          "mlxrunner/tokenizer/tiktoken.go",
+          "mlxrunner/tokenizer/tiktoken_test.go",
+          "model/molmo3/document.go",
+          "model/molmo3/document_test.go",
+          "model/molmo3/image.go",
+          "model/molmo3/image_test.go",
+          "model/parsers/deepseek41.go",
+          "model/parsers/deepseek41_test.go",
+          "model/parsers/glm53_test.go",
+          "model/parsers/lfm2_delimiter_test.go",
+          "model/parsers/qwen4_test.go",
+          "model/renderers/deepseek41.go",
+          "model/renderers/deepseek41_reference_test.go",
+          "model/renderers/deepseek41_test.go",
+          "model/renderers/glm4_publisher_test.go",
+          "model/renderers/glm53.go",
+          "model/renderers/glm53_publisher_test.go",
+          "model/renderers/glm53_test.go",
+          "model/renderers/molmo3.go",
+          "model/renderers/molmo3_fragments_test.go",
+          "model/renderers/molmo3_reference_test.go",
+          "model/renderers/molmo3_test.go",
+          "model/renderers/qwen4.go",
+          "model/renderers/qwen4_reference_test.go",
+          "model/renderers/testdata/deepseek_v41_1214_chat_template.jinja",
+          "model/renderers/testdata/deepseek_v41_chat_template.jinja",
+          "model/renderers/testdata/glm-4.6-publisher-prompts.json",
+          "model/renderers/testdata/glm-4.7-publisher-prompts.json",
+          "model/renderers/testdata/glm46_chat_template.jinja",
+          "model/renderers/testdata/glm47_chat_template.jinja",
+          "model/renderers/testdata/glm53_chat_template.jinja",
+          "model/renderers/testdata/glm53_flash_chat_template.jinja",
+          "model/renderers/testdata/glm53_publisher_prompts.json",
+          "model/renderers/testdata/glm53_tool_trajectory.json",
+          "model/renderers/testdata/molmo3_chat_template.jinja",
+          "model/renderers/testdata/qwen4_chat_template.jinja",
+          "model/renderers/tool_argument_order_test.go",
+          "model/renderers/tool_arguments_test.go",
+          "server/routes_grounding_test.go",
+          "server/routes_molmo3_test.go",
+          "server/serving_context_test.go"
+        ],
+        "removed": [
+          "app/darwin/Ollama.app/Contents/Resources/chatgpt.svg",
+          "app/darwin/Ollama.app/Contents/Resources/claude.svg",
+          "mlx/block_residual_mix.go",
+          "mlx/block_residual_mix_test.go",
+          "mlx/compat/mlx-c/0001-mlx-c-sdpa-window-size.patch",
+          "mlx/compat/mlx-c/0002-cuda-get-arch-list.patch",
+          "mlx/expert_epilogue.go",
+          "mlx/expert_epilogue_test.go",
+          "mlx/fused_kernels_test.go",
+          "mlx/loop_controller.go",
+          "mlx/relative_attention.go",
+          "mlx/relative_attention_inputs.go",
+          "mlx/relative_attention_prefill.go",
+          "mlx/relative_attention_prefill_test.go",
+          "mlx/relative_attention_probabilities_test.go",
+          "mlx/relative_attention_test.go",
+          "mlx/rms_norm_round.go",
+          "mlx/rms_norm_round_test.go",
+          "mlx/route_topk.go",
+          "mlx/route_topk_test.go",
+          "mlx/short_conv.go",
+          "mlx/short_gather_qmm.go",
+          "mlx/short_gather_qmm_test.go",
+          "mlx/short_matmul.go",
+          "mlx/short_matmul_test.go",
+          "mlxrunner/model/qwen4_exp/ple_mapping_other.go",
+          "mlxrunner/model/qwen4_exp/ple_mapping_other_test.go",
+          "mlxrunner/model/qwen4_exp/ple_mapping_unix.go"
+        ],
+        "modified": [
+          ".github/workflows/release.yaml",
+          ".github/workflows/test-llamacpp-update.yaml",
+          ".github/workflows/test.yaml",
+          "Dockerfile",
+          "LLAMA_CPP_VERSION",
+          "MLX_C_VERSION",
+          "MLX_VERSION",
+          "anthropic/anthropic.go",
+          "anthropic/anthropic_test.go",
+          "anthropic/thinking_test.go",
+          "api/client.go",
+          "api/client_test.go",
+          "api/types.go",
+          "api/types_test.go",
+          "app/cmd/app/app_darwin.go",
+          "app/cmd/app/app_darwin.h",
+          "app/cmd/app/app_darwin.m",
+          "app/cmd/app/app_darwin_test.go",
+          "app/cmd/app/claude_desktop_bindings_darwin.go",
+          "app/ui/app/src/api.test.ts",
+          "app/ui/app/src/api.ts",
+          "app/ui/app/src/components/ChatSidebar.tsx",
+          "app/ui/app/src/components/Onboarding.test.tsx",
+          "app/ui/app/src/components/Onboarding.tsx",
+          "app/ui/app/src/components/Settings.interaction.test.tsx",
+          "app/ui/app/src/components/Settings.test.ts",
+          "app/ui/app/src/components/Settings.tsx",
+          "app/ui/app/src/types/webview.d.ts",
+          "app/ui/ui.go",
+          "app/ui/ui_test.go",
+          "cmake/mlx/CMakeLists.txt",
+          "cmd/bench/README.md",
+          "cmd/bench/bench.go",
+          "cmd/bench/bench_test.go",
+          "cmd/bench/decision.go",
+          "cmd/cmd.go",
+          "cmd/cmd_test.go",
+          "cmd/interactive.go",
+          "cmd/interactive_test.go",
+          "cmd/launch/claude.go",
+          "cmd/launch/claude_test.go",
+          "cmd/launch/codex_app_restore_test.go",
+          "cmd/launch/context_window.go",
+          "cmd/launch/context_window_test.go",
+          "cmd/launch/launch.go",
+          "cmd/launch/launch_test.go",
+          "cmd/launch/model_inventory.go",
+          "cmd/launch/muse.go",
+          "cmd/launch/opencode.go",
+          "cmd/launch/opencode_context_test.go",
+          "create/classify.go",
+          "create/clef.go",
+          "create/clef_test.go",
+          "create/create.go",
+          "create/d3.go",
+          "create/d3_test.go",
+          "create/gemma4.go",
+          "create/gemma4_test.go",
+          "create/inkling2.go",
+          "create/inkling_test.go",
+          "create/inventory.go",
+          "create/metadata.go",
+          "create/metadata_test.go",
+          "create/pipeline.go",
+          "create/pipeline_test.go",
+          "create/plan.go",
+          "create/prequant.go",
+          "create/prequant_test.go",
+          "create/qwen4_exp.go",
+          "create/qwen4_exp_test.go",
+          "create/transform.go",
+          "create/writer_test.go",
+          "decision/systemone.go",
+          "discover/gpu_darwin.go",
+          "discover/memory_darwin.go",
+          "discover/memory_darwin_test.go",
+          "docs/api.md",
+          "docs/api/anthropic-compatibility.mdx",
+          "docs/api/authentication.mdx",
+          "docs/api/errors.mdx",
+          "docs/api/openai-compatibility.mdx",
+          "docs/capabilities/web-search.mdx",
+          "docs/docs.json",
+          "docs/faq.mdx",
+          "docs/openapi.yaml",
+          "envconfig/config.go",
+          "format/bytes.go",
+          "format/bytes_test.go",
+          "fs/safetensors/extractor.go",
+          "fs/safetensors/extractor_test.go",
+          "go.mod",
+          "go.sum",
+          "harmony/harmonyparser.go",
+          "integration/api_test.go",
+          "integration/context_test.go",
+          "integration/reg_groups_test.go",
+          "integration/reg_release_test.go",
+          "integration/utils_test.go",
+          "internal/proxy/claude_desktop.go",
+          "llama/server/CMakePresets.json",
+          "llm/llama_server.go",
+          "llm/llama_server_test.go",
+          "llm/server.go",
+          "middleware/openai.go",
+          "middleware/openai_test.go",
+          "mlx/act.go",
+          "mlx/act_test.go",
+          "mlx/array.go",
+          "mlx/array_test.go",
+          "mlx/fast_gated_delta_test.go",
+          "mlx/gated_delta_test.go",
+          "mlx/generated.c",
+          "mlx/generated.h",
+          "mlx/gpu_kernel.go",
+          "mlx/include/mlx/c/metal.h",
+          "mlx/include/mlx/c/ops.h",
+          "mlx/indexed_attention.go",
+          "mlx/indexed_attention_test.go",
+          "mlx/io.go",
+          "mlx/kernel_device.go",
+          "mlx/kernel_device_test.go",
+          "mlx/kernel_test.go",
+          "mlx/memory.go",
+          "mlx/memory_test.go",
+          "mlx/mlx.go",
+          "mlx/mlxtest/mlxtest.go",
+          "mlx/mlxthread/thread.go",
+          "mlx/mxfp8_activation.go",
+          "mlx/nvfp4_activation.go",
+          "mlx/ops_extra.go",
+          "mlx/scope_test.go",
+          "mlx/stream.go",
+          "mlx/thread_test.go",
+          "mlx/weighted_sum.go",
+          "mlxrunner/batch/batch.go",
+          "mlxrunner/cache/batch.go",
+          "mlxrunner/cache/batch_test.go",
+          "mlxrunner/cache/kvcache.go",
+          "mlxrunner/cache/memory.go",
+          "mlxrunner/cache/ordered_test.go",
+          "mlxrunner/cache/rotating.go",
+          "mlxrunner/client.go",
+          "mlxrunner/client_test.go",
+          "mlxrunner/dflash.go",
+          "mlxrunner/dflash_test.go",
+          "mlxrunner/evaluation.go",
+          "mlxrunner/evaluation_test.go",
+          "mlxrunner/media.go",
+          "mlxrunner/model/architectures/architectures.go",
+          "mlxrunner/model/clef/encode.go",
+          "mlxrunner/model/clef/encode_test.go",
+          "mlxrunner/model/clef/model.go",
+          "mlxrunner/model/clef/score.go",
+          "mlxrunner/model/d1/score.go",
+          "mlxrunner/model/d3/model.go",
+          "mlxrunner/model/d3/score.go",
+          "mlxrunner/model/d3/score_test.go",
+          "mlxrunner/model/dflash/cache_test.go",
+          "mlxrunner/model/dflash/dflash.go",
+          "mlxrunner/model/dflash/dflash2.go",
+          "mlxrunner/model/dflash/dflash2_test.go",
+          "mlxrunner/model/dflash/dflash_test.go",
+          "mlxrunner/model/gemma4/assistant.go",
+          "mlxrunner/model/gemma4/batch_test.go",
+          "mlxrunner/model/gemma4/gemma4.go",
+          "mlxrunner/model/gemma4/gemma4_test.go",
+          "mlxrunner/model/gemma4/media.go",
+          "mlxrunner/model/gemma4/media_test.go",
+          "mlxrunner/model/gemma4/process_image.go",
+          "mlxrunner/model/gemma4/vision.go",
+          "mlxrunner/model/gemma4/vision_test.go",
+          "mlxrunner/model/gemma4embedding/batch_test.go",
+          "mlxrunner/model/glm4_moe_lite/render.go",
+          "mlxrunner/model/glm4_moe_lite/render_test.go",
+          "mlxrunner/model/inkling2/attention.go",
+          "mlxrunner/model/inkling2/attention_gate_test.go",
+          "mlxrunner/model/inkling2/attention_test.go",
+          "mlxrunner/model/inkling2/config.go",
+          "mlxrunner/model/inkling2/config_test.go",
+          "mlxrunner/model/inkling2/conv.go",
+          "mlxrunner/model/inkling2/conv_test.go",
+          "mlxrunner/model/inkling2/draft.go",
+          "mlxrunner/model/inkling2/draft_quant_test.go",
+          "mlxrunner/model/inkling2/draft_test.go",
+          "mlxrunner/model/inkling2/epilogue_test.go",
+          "mlxrunner/model/inkling2/experts.go",
+          "mlxrunner/model/inkling2/experts_short_test.go",
+          "mlxrunner/model/inkling2/experts_test.go",
+          "mlxrunner/model/inkling2/model.go",
+          "mlxrunner/model/inkling2/prefill_rows_test.go",
+          "mlxrunner/model/inkling2/projection.go",
+          "mlxrunner/model/inkling2/projection_test.go",
+          "mlxrunner/model/inkling2/residual.go",
+          "mlxrunner/model/inkling2/residual_test.go",
+          "mlxrunner/model/inkling2/weights.go",
+          "mlxrunner/model/lfm3/lfm3audio/encoder_test.go",
+          "mlxrunner/model/lfm3/lfm3speech/codec.go",
+          "mlxrunner/model/model.go",
+          "mlxrunner/model/nemotron_h/batch_test.go",
+          "mlxrunner/model/qwen3_5/batch_test.go",
+          "mlxrunner/model/qwen3_5/gdn_projections_test.go",
+          "mlxrunner/model/qwen3_5/qwen3_5.go",
+          "mlxrunner/model/qwen3_5/rope_test.go",
+          "mlxrunner/model/qwen4_exp/batch_test.go",
+          "mlxrunner/model/qwen4_exp/config.go",
+          "mlxrunner/model/qwen4_exp/config_test.go",
+          "mlxrunner/model/qwen4_exp/engram.go",
+          "mlxrunner/model/qwen4_exp/engram_cache.go",
+          "mlxrunner/model/qwen4_exp/engram_test.go",
+          "mlxrunner/model/qwen4_exp/hyper_connection.go",
+          "mlxrunner/model/qwen4_exp/hyper_connection_test.go",
+          "mlxrunner/model/qwen4_exp/linear_attention.go",
+          "mlxrunner/model/qwen4_exp/moe.go",
+          "mlxrunner/model/qwen4_exp/mtp.go",
+          "mlxrunner/model/qwen4_exp/ple_host.go",
+          "mlxrunner/model/qwen4_exp/ple_host_test.go",
+          "mlxrunner/model/qwen4_exp/qsa.go",
+          "mlxrunner/model/qwen4_exp/qsa_test.go",
+          "mlxrunner/model/qwen4_exp/qwen4_exp.go",
+          "mlxrunner/model/qwen4_exp/weights_test.go",
+          "mlxrunner/model/root.go",
+          "mlxrunner/mtp.go",
+          "mlxrunner/mtp_test.go",
+          "mlxrunner/nn/linear.go",
+          "mlxrunner/nn/recurrent.go",
+          "mlxrunner/pipeline.go",
+          "mlxrunner/pipeline_test.go",
+          "mlxrunner/prefix_cache.go",
+          "mlxrunner/request_test.go",
+          "mlxrunner/retention.go",
+          "mlxrunner/retention_test.go",
+          "mlxrunner/runner.go",
+          "mlxrunner/runner_test.go",
+          "mlxrunner/sample/sample.go",
+          "mlxrunner/scheduler.go",
+          "mlxrunner/scheduler_test.go",
+          "mlxrunner/score_hidden_test.go",
+          "mlxrunner/score_test.go",
+          "mlxrunner/server.go",
+          "mlxrunner/speculate.go",
+          "mlxrunner/speculate_batch_test.go",
+          "mlxrunner/speculate_probe_test.go",
+          "mlxrunner/tokenizer/tokenizer.go",
+          "mlxrunner/tokenizer/tokenizer_correctness_test.go",
+          "mlxrunner/tokenizer/tokenizer_decode.go",
+          "mlxrunner/tokenizer/tokenizer_encode.go",
+          "mlxrunner/tokenizer/tokenizer_load_test.go",
+          "mlxrunner/utf8_buffer.go",
+          "mlxrunner/utf8_buffer_test.go",
+          "model/parsers/deepseek3_test.go",
+          "model/parsers/gemma4.go",
+          "model/parsers/gemma4_test.go",
+          "model/parsers/glm46.go",
+          "model/parsers/glm46_test.go",
+          "model/parsers/glm47.go",
+          "model/parsers/glm47_test.go",
+          "model/parsers/lfm2.go",
+          "model/parsers/parsers.go",
+          "model/parsers/qwen35.go",
+          "model/renderers/d3_reference_test.go",
+          "model/renderers/flint.go",
+          "model/renderers/flint_reference_test.go",
+          "model/renderers/flint_test.go",
+          "model/renderers/functiongemma.go",
+          "model/renderers/gemma4.go",
+          "model/renderers/gemma4_reference_test.go",
+          "model/renderers/glimmer.go",
+          "model/renderers/glimmer_test.go",
+          "model/renderers/glm46.go",
+          "model/renderers/glm46_test.go",
+          "model/renderers/glm47.go",
+          "model/renderers/glmocr.go",
+          "model/renderers/inkling2.go",
+          "model/renderers/inkling2_test.go",
+          "model/renderers/json.go",
+          "model/renderers/laguna.go",
+          "model/renderers/lfm2.go",
+          "model/renderers/nemotron3nano.go",
+          "model/renderers/olmo3.go",
+          "model/renderers/qwen35.go",
+          "model/renderers/qwen3coder.go",
+          "model/renderers/renderer.go",
+          "model/renderers/testdata/gemma4_nemotron_chat_template.jinja2",
+          "model/renderers/thinking.go",
+          "model/renderers/thinking_test.go",
+          "openai/openai.go",
+          "openai/openai_test.go",
+          "openai/responses.go",
+          "openai/responses_compact.go",
+          "openai/responses_compact_test.go",
+          "openai/responses_test.go",
+          "server/auth_test.go",
+          "server/create.go",
+          "server/create_test.go",
+          "server/download.go",
+          "server/download_test.go",
+          "server/images.go",
+          "server/model_caches.go",
+          "server/model_show_cache.go",
+          "server/model_show_cache_test.go",
+          "server/prompt.go",
+          "server/prompt_test.go",
+          "server/responses_compact_test.go",
+          "server/routes.go",
+          "server/routes_create_test.go",
+          "server/routes_generate_test.go",
+          "server/routes_test.go",
+          "server/sched.go",
+          "server/sched_test.go",
+          "server/show_safetensors.go",
+          "server/show_safetensors_test.go",
+          "server/systemone_test.go",
+          "server/upload.go",
+          "transfer/transfer_test.go",
+          "types/model/thinking.go",
+          "types/model/thinking_test.go"
+        ]
+      }
+    },
+    "0.40.22 to 0.40.23": {
+      "counts": {
+        "added": 86,
+        "removed": 0,
+        "modified": 152
+      },
+      "paths": {
+        "added": [
+          "api/tool_arguments.go",
+          "cmd/launch/opencode_profile.go",
+          "cmd/launch/opencode_profile_test.go",
+          "create/nemotron_decision.go",
+          "create/nemotron_decision_test.go",
+          "decision/nemotron.go",
+          "decision/nemotron_test.go",
+          "docs/capabilities/audio.mdx",
+          "docs/teams.mdx",
+          "docs/teams/api-keys.mdx",
+          "docs/teams/members.mdx",
+          "docs/teams/settings.mdx",
+          "docs/teams/usage.mdx",
+          "internal/toolargs/ordered.go",
+          "internal/toolargs/source.go",
+          "mlx/io_uncached_darwin.go",
+          "mlx/io_uncached_darwin_test.go",
+          "mlx/io_uncached_other.go",
+          "mlxrunner/model/gemma4/shared_kv.go",
+          "mlxrunner/model/glm5/attention.go",
+          "mlxrunner/model/glm5/flash.go",
+          "mlxrunner/model/glm5/kimi_delta.go",
+          "mlxrunner/model/glm5/kimi_delta_metal.go",
+          "mlxrunner/model/glm5/media.go",
+          "mlxrunner/model/glm5/model.go",
+          "mlxrunner/model/glm5/model_test.go",
+          "mlxrunner/model/glm5/moe.go",
+          "mlxrunner/model/glm5/vision.go",
+          "mlxrunner/model/inkling2/short_rows_test.go",
+          "mlxrunner/model/nemotrondecision/config.go",
+          "mlxrunner/model/nemotrondecision/model.go",
+          "mlxrunner/model/nemotrondecision/model_test.go",
+          "mlxrunner/model/nemotrondecision/score.go",
+          "mlxrunner/model/nemotrondecision/score_test.go",
+          "mlxrunner/model/qwen3_5/combine_pattern_test.go",
+          "mlxrunner/model/qwen3_5/kernel_shape.go",
+          "mlxrunner/model/qwen3_5/moe_combine.go",
+          "mlxrunner/model/qwen3_5/moe_combine_test.go",
+          "mlxrunner/model/qwen3_5/moe_down.go",
+          "mlxrunner/model/qwen3_5/moe_forward_test.go",
+          "mlxrunner/model/qwen3_5/moe_gate_up.go",
+          "mlxrunner/model/qwen3_5/moe_scatter.go",
+          "mlxrunner/model/qwen3_5/moe_scatter_test.go",
+          "mlxrunner/model/qwen3_5/nvfp4_decode.go",
+          "mlxrunner/model/qwen3_5/route_topk.go",
+          "mlxrunner/model/qwen3_5/route_topk_test.go",
+          "mlxrunner/model/qwen3_5/test_pattern_test.go",
+          "mlxrunner/model/qwen4_exp/bf16_close_test.go",
+          "mlxrunner/model/qwen4_exp/bf16_fixtures_test.go",
+          "mlxrunner/model/qwen4_exp/metal_sigmoid.go",
+          "mlxrunner/model/qwen4_exp/moe_fixtures_test.go",
+          "mlxrunner/model/qwen4_exp/moe_kernels_test.go",
+          "mlxrunner/model/qwen4_exp/moe_sorted_test.go",
+          "mlxrunner/model/qwen4_exp/ple_rlimit_darwin.go",
+          "mlxrunner/model/qwen4_exp/ple_rlimit_linux.go",
+          "mlxrunner/model/qwen4_exp/ple_rlimit_other.go",
+          "mlxrunner/model/qwen4_exp/ple_rlimit_test.go",
+          "mlxrunner/model/qwen4_exp/ple_rlimit_unix.go",
+          "mlxrunner/model/qwen4_exp/ple_rows.go",
+          "mlxrunner/model/qwen4_exp/ple_rows_test.go",
+          "mlxrunner/model/qwen4_exp/qsa_gate.go",
+          "mlxrunner/model/qwen4_exp/qsa_prep.go",
+          "mlxrunner/model/qwen4_exp/qsa_prep_test.go",
+          "mlxrunner/model/qwen4_exp/qsa_range.go",
+          "mlxrunner/model/qwen4_exp/qsa_range_test.go",
+          "mlxrunner/model/qwen4_exp/qsa_select.go",
+          "mlxrunner/model/qwen4_exp/qsa_select_test.go",
+          "mlxrunner/tokenizer/tiktoken.go",
+          "mlxrunner/tokenizer/tiktoken_test.go",
+          "model/parsers/glm53_test.go",
+          "model/parsers/lfm2_delimiter_test.go",
+          "model/renderers/glm4_publisher_test.go",
+          "model/renderers/glm53.go",
+          "model/renderers/glm53_publisher_test.go",
+          "model/renderers/glm53_test.go",
+          "model/renderers/testdata/deepseek_v41_1214_chat_template.jinja",
+          "model/renderers/testdata/glm-4.6-publisher-prompts.json",
+          "model/renderers/testdata/glm-4.7-publisher-prompts.json",
+          "model/renderers/testdata/glm46_chat_template.jinja",
+          "model/renderers/testdata/glm47_chat_template.jinja",
+          "model/renderers/testdata/glm53_chat_template.jinja",
+          "model/renderers/testdata/glm53_flash_chat_template.jinja",
+          "model/renderers/testdata/glm53_publisher_prompts.json",
+          "model/renderers/testdata/glm53_tool_trajectory.json",
+          "model/renderers/tool_argument_order_test.go",
+          "model/renderers/tool_arguments_test.go"
+        ],
+        "removed": [],
+        "modified": [
+          ".github/workflows/release.yaml",
+          ".github/workflows/test-llamacpp-update.yaml",
+          ".github/workflows/test.yaml",
+          "LLAMA_CPP_VERSION",
+          "MLX_VERSION",
+          "anthropic/anthropic.go",
+          "anthropic/anthropic_test.go",
+          "anthropic/thinking_test.go",
+          "api/client_test.go",
+          "api/types.go",
+          "api/types_test.go",
+          "apicompattest/anthropic.go",
+          "cmd/launch/launch.go",
+          "cmd/launch/opencode.go",
+          "cmd/launch/opencode_context_test.go",
+          "create/classify.go",
+          "create/clef.go",
+          "create/clef_test.go",
+          "create/create.go",
+          "create/d3.go",
+          "create/d3_test.go",
+          "create/gemma4.go",
+          "create/gemma4_test.go",
+          "create/inkling2.go",
+          "create/inkling_test.go",
+          "create/inventory.go",
+          "create/metadata.go",
+          "create/metadata_test.go",
+          "create/pipeline.go",
+          "create/pipeline_test.go",
+          "create/plan.go",
+          "create/prequant.go",
+          "create/prequant_test.go",
+          "create/qwen4_exp.go",
+          "create/transform.go",
+          "create/writer_test.go",
+          "decision/systemone.go",
+          "docs/api/errors.mdx",
+          "docs/api/openai-compatibility.mdx",
+          "docs/docs.json",
+          "docs/openapi.yaml",
+          "llm/llama_server.go",
+          "llm/llama_server_test.go",
+          "middleware/openai_test.go",
+          "mlx/array.go",
+          "mlx/array_test.go",
+          "mlx/io.go",
+          "mlxrunner/checkpoint_scheduler_test.go",
+          "mlxrunner/evaluation.go",
+          "mlxrunner/evaluation_test.go",
+          "mlxrunner/memory.go",
+          "mlxrunner/memory_test.go",
+          "mlxrunner/model/architectures/architectures.go",
+          "mlxrunner/model/clef/encode.go",
+          "mlxrunner/model/clef/encode_test.go",
+          "mlxrunner/model/clef/model.go",
+          "mlxrunner/model/clef/score.go",
+          "mlxrunner/model/d3/model.go",
+          "mlxrunner/model/d3/score.go",
+          "mlxrunner/model/d3/score_test.go",
+          "mlxrunner/model/deepseek_v41/config_test.go",
+          "mlxrunner/model/deepseek_v41/model.go",
+          "mlxrunner/model/dflash/batch_quantized_test.go",
+          "mlxrunner/model/gemma4/gemma4.go",
+          "mlxrunner/model/gemma4/gemma4_test.go",
+          "mlxrunner/model/glm4_moe_lite/render.go",
+          "mlxrunner/model/glm4_moe_lite/render_test.go",
+          "mlxrunner/model/inkling2/attention.go",
+          "mlxrunner/model/inkling2/config.go",
+          "mlxrunner/model/inkling2/config_test.go",
+          "mlxrunner/model/inkling2/fused_kernels_test.go",
+          "mlxrunner/model/inkling2/kernel_device_test.go",
+          "mlxrunner/model/inkling2/loop_controller.go",
+          "mlxrunner/model/inkling2/model.go",
+          "mlxrunner/model/inkling2/prefill_rows_test.go",
+          "mlxrunner/model/inkling2/project_conv.go",
+          "mlxrunner/model/inkling2/projection_test.go",
+          "mlxrunner/model/inkling2/relative_attention.go",
+          "mlxrunner/model/inkling2/relative_attention_lever_test.go",
+          "mlxrunner/model/inkling2/relative_attention_prefill.go",
+          "mlxrunner/model/inkling2/relative_attention_prefill_test.go",
+          "mlxrunner/model/inkling2/relative_attention_test.go",
+          "mlxrunner/model/inkling2/short_matmul.go",
+          "mlxrunner/model/inkling2/short_matmul_q8.go",
+          "mlxrunner/model/model.go",
+          "mlxrunner/model/qwen3_5/qwen3_5.go",
+          "mlxrunner/model/qwen4_exp/engram.go",
+          "mlxrunner/model/qwen4_exp/engram_cache.go",
+          "mlxrunner/model/qwen4_exp/engram_test.go",
+          "mlxrunner/model/qwen4_exp/moe.go",
+          "mlxrunner/model/qwen4_exp/ple_host.go",
+          "mlxrunner/model/qwen4_exp/ple_host_test.go",
+          "mlxrunner/model/qwen4_exp/qsa.go",
+          "mlxrunner/model/qwen4_exp/qsa_test.go",
+          "mlxrunner/model/qwen4_exp/qwen4_exp.go",
+          "mlxrunner/model/qwen4_exp/ragged_test.go",
+          "mlxrunner/model/qwen4_exp/tokenizer_test.go",
+          "mlxrunner/model/qwen4_exp/weights_test.go",
+          "mlxrunner/pipeline.go",
+          "mlxrunner/runner.go",
+          "mlxrunner/score_hidden_test.go",
+          "mlxrunner/tokenizer/tokenizer.go",
+          "mlxrunner/tokenizer/tokenizer_decode.go",
+          "mlxrunner/tokenizer/tokenizer_encode.go",
+          "mlxrunner/tokenizer/tokenizer_load_test.go",
+          "model/parsers/deepseek3_test.go",
+          "model/parsers/glm46.go",
+          "model/parsers/glm46_test.go",
+          "model/parsers/glm47.go",
+          "model/parsers/glm47_test.go",
+          "model/parsers/lfm2.go",
+          "model/parsers/parsers.go",
+          "model/renderers/d3_reference_test.go",
+          "model/renderers/deepseek41.go",
+          "model/renderers/deepseek41_reference_test.go",
+          "model/renderers/deepseek41_test.go",
+          "model/renderers/flint.go",
+          "model/renderers/flint_reference_test.go",
+          "model/renderers/flint_test.go",
+          "model/renderers/functiongemma.go",
+          "model/renderers/gemma4.go",
+          "model/renderers/gemma4_reference_test.go",
+          "model/renderers/glimmer.go",
+          "model/renderers/glm46.go",
+          "model/renderers/glm46_test.go",
+          "model/renderers/glm47.go",
+          "model/renderers/glmocr.go",
+          "model/renderers/json.go",
+          "model/renderers/laguna.go",
+          "model/renderers/lfm2.go",
+          "model/renderers/nemotron3nano.go",
+          "model/renderers/olmo3.go",
+          "model/renderers/qwen35.go",
+          "model/renderers/qwen3coder.go",
+          "model/renderers/renderer.go",
+          "model/renderers/testdata/deepseek_v41_chat_template.jinja",
+          "model/renderers/testdata/gemma4_nemotron_chat_template.jinja2",
+          "openai/openai.go",
+          "openai/openai_test.go",
+          "openai/responses.go",
+          "openai/responses_compact.go",
+          "openai/responses_compact_test.go",
+          "openai/responses_test.go",
+          "server/create.go",
+          "server/responses_compact_test.go",
+          "server/routes.go",
+          "server/routes_create_test.go",
+          "server/routes_generate_test.go",
+          "server/show_safetensors.go",
+          "server/show_safetensors_test.go",
+          "server/systemone_test.go",
+          "transfer/transfer_test.go"
+        ]
+      }
+    }
+  },
+  "selected_file_sha256": {
+    ".github/workflows/release.yaml": {
+      "0.40.19": "3c29ff0bcc69a98fed371e414cc3040e87bf2a3fb07a7b57535b34ba6192805c",
+      "0.40.22": "31e2d8c0060ff2bb2afa84046666b6463955ecfc0099f8f419d5335b52ec364f",
+      "0.40.23": "b15529fbeb9ac249d7bad0eacf44a9e19914984183444af2facce1009e87301e"
+    },
+    "LLAMA_CPP_VERSION": {
+      "0.40.19": "40f324932d0260fd929a66503769f389b6188081fd5ea8af6eb20ffb084df468",
+      "0.40.22": "23352a308b04c65abb903063dd5c3be3e6de53972dd39e235f52abd2ea1da6e2",
+      "0.40.23": "67e4d188af4b3cd7e0b07784d3d2d9293e4f7af7f15d53bf5b5aebf37ba95911"
+    },
+    "MLX_VERSION": {
+      "0.40.19": "12c7a02e8f3e369c3456156492efcc8d089e7e99e890e7230993738827701ca1",
+      "0.40.22": "3695c51790861697bb87eb410b0bb83f08c7d908c201594c4123dd340ba6004c",
+      "0.40.23": "b4762021678becab1d82d6df1acd36655e590b44ddf36f1414d9666b0d254d8b"
+    },
+    "api/tool_arguments.go": {
+      "0.40.19": null,
+      "0.40.22": null,
+      "0.40.23": "30d34e510ac541ccea6f3c69541f5ba0b6f9a3f474c628851313a618a3379a8a"
+    },
+    "api/types.go": {
+      "0.40.19": "e1924ee5e34d215484f99df1660e3bdf4c53ea0f76260bd99a7587e36409e46b",
+      "0.40.22": "3282544166186e06a6b5d3ef26027b24883db64463b243e5b76dc7694a0fe014",
+      "0.40.23": "8687ccbb89e7a4937659b413c91020b5c12d18fa385b0db5c7b46a5ca8637ee2"
+    },
+    "envconfig/config.go": {
+      "0.40.19": "7c774cb0c97f6d14073aac7052b91898515be2ea02cee5ac13f3a2bdde022a5d",
+      "0.40.22": "4e71e128944eee111091acebc5b651e0476b59c76effd8eb9089487944223857",
+      "0.40.23": "4e71e128944eee111091acebc5b651e0476b59c76effd8eb9089487944223857"
+    },
+    "go.mod": {
+      "0.40.19": "32c3cd993ece27ec115d0eb1c932dfc58831ad1022588d712d426f103720e027",
+      "0.40.22": "5ff444280fed4d3ae8ba8009736647967a58d4937b08b45e0b3e6dc9fb6fcea8",
+      "0.40.23": "5ff444280fed4d3ae8ba8009736647967a58d4937b08b45e0b3e6dc9fb6fcea8"
+    },
+    "go.sum": {
+      "0.40.19": "3ab3a1d0d904e549f8c58f2d0741c54b3afe4390ac4562044e6c518eb1beb06c",
+      "0.40.22": "777e3ae6f27db2625421a59d369ed4f173882268123f52eca9144faa6b6fa765",
+      "0.40.23": "777e3ae6f27db2625421a59d369ed4f173882268123f52eca9144faa6b6fa765"
+    },
+    "internal/modelref/modelref.go": {
+      "0.40.19": "d6b803d02a21c2276c0956a1bfcc3587258c319e856fbdadf03791639c372df7",
+      "0.40.22": "d6b803d02a21c2276c0956a1bfcc3587258c319e856fbdadf03791639c372df7",
+      "0.40.23": "d6b803d02a21c2276c0956a1bfcc3587258c319e856fbdadf03791639c372df7"
+    },
+    "internal/toolargs/ordered.go": {
+      "0.40.19": null,
+      "0.40.22": null,
+      "0.40.23": "dd1e344228a9cb0ea30b0a3e82be3a4a1198ef75a71ff443d9a91cf53bcf27f5"
+    },
+    "internal/toolargs/source.go": {
+      "0.40.19": null,
+      "0.40.22": null,
+      "0.40.23": "a5b61ac346e7dfd761fddaaedb2afaad1c2d98dc9112c2cea86f8e6726f27314"
+    },
+    "llama/compat/001-llama-cpp-hooks.patch": {
+      "0.40.19": "85cceb9fd23e3a06e6f6aedb9100f508abf54575c181b93f71d35623d09a9d54",
+      "0.40.22": "85cceb9fd23e3a06e6f6aedb9100f508abf54575c181b93f71d35623d09a9d54",
+      "0.40.23": "85cceb9fd23e3a06e6f6aedb9100f508abf54575c181b93f71d35623d09a9d54"
+    },
+    "llama/compat/README.md": {
+      "0.40.19": "59b520929c99cb9db264d05cf0f3f0bf6cf4dee13b90992b81df62223dee1931",
+      "0.40.22": "59b520929c99cb9db264d05cf0f3f0bf6cf4dee13b90992b81df62223dee1931",
+      "0.40.23": "59b520929c99cb9db264d05cf0f3f0bf6cf4dee13b90992b81df62223dee1931"
+    },
+    "llama/compat/compat.cmake": {
+      "0.40.19": "ee23efb755b0aafceda8070cb90ab1124797418ffc017303187a8ac56e382e74",
+      "0.40.22": "ee23efb755b0aafceda8070cb90ab1124797418ffc017303187a8ac56e382e74",
+      "0.40.23": "ee23efb755b0aafceda8070cb90ab1124797418ffc017303187a8ac56e382e74"
+    },
+    "llama/compat/llama-ollama-compat-util.cpp": {
+      "0.40.19": "9dbf99715d8d9ca5d4417a0374ea7f31fb1541b9c233f507fd19efaae0bbbddc",
+      "0.40.22": "9dbf99715d8d9ca5d4417a0374ea7f31fb1541b9c233f507fd19efaae0bbbddc",
+      "0.40.23": "9dbf99715d8d9ca5d4417a0374ea7f31fb1541b9c233f507fd19efaae0bbbddc"
+    },
+    "llama/compat/llama-ollama-compat-util.h": {
+      "0.40.19": "88936749149a3f9378858918e738af7f631ea096366ee3dae83cad5057a880d0",
+      "0.40.22": "88936749149a3f9378858918e738af7f631ea096366ee3dae83cad5057a880d0",
+      "0.40.23": "88936749149a3f9378858918e738af7f631ea096366ee3dae83cad5057a880d0"
+    },
+    "llama/compat/llama-ollama-compat.cpp": {
+      "0.40.19": "bf0b956f2a4c27a798301f33f87514d7bb2212e2baff3a4e99d0ec22b7b193e8",
+      "0.40.22": "bf0b956f2a4c27a798301f33f87514d7bb2212e2baff3a4e99d0ec22b7b193e8",
+      "0.40.23": "bf0b956f2a4c27a798301f33f87514d7bb2212e2baff3a4e99d0ec22b7b193e8"
+    },
+    "llama/compat/llama-ollama-compat.h": {
+      "0.40.19": "07d214fc541440118ab0c219a95e48c21ff824c0cc4e9b1a0441cbef0c576c00",
+      "0.40.22": "07d214fc541440118ab0c219a95e48c21ff824c0cc4e9b1a0441cbef0c576c00",
+      "0.40.23": "07d214fc541440118ab0c219a95e48c21ff824c0cc4e9b1a0441cbef0c576c00"
+    },
+    "llama/server/CMakeLists.txt": {
+      "0.40.19": "9e237612759babde359c2475052cabeaaa403e543e30af895e6235c9d7b2bc11",
+      "0.40.22": "9e237612759babde359c2475052cabeaaa403e543e30af895e6235c9d7b2bc11",
+      "0.40.23": "9e237612759babde359c2475052cabeaaa403e543e30af895e6235c9d7b2bc11"
+    },
+    "llama/server/CMakePresets.json": {
+      "0.40.19": "c36c1103d75c979b89d40b8c5e435f729dd1c0e93ef0f22a8de87ed3f5d14ec3",
+      "0.40.22": "3fd582b7c7451a9668c2077c917dccf1d04d62840dfc3eb0ad0cfcfe49ffc918",
+      "0.40.23": "3fd582b7c7451a9668c2077c917dccf1d04d62840dfc3eb0ad0cfcfe49ffc918"
+    },
+    "llm/llama_binary.go": {
+      "0.40.19": "0361397eaea1f50ecf6d2774124dcba10c9a26a66f4d25479bf424998d8c3847",
+      "0.40.22": "0361397eaea1f50ecf6d2774124dcba10c9a26a66f4d25479bf424998d8c3847",
+      "0.40.23": "0361397eaea1f50ecf6d2774124dcba10c9a26a66f4d25479bf424998d8c3847"
+    },
+    "llm/llama_server.go": {
+      "0.40.19": "7bfe40e24b23c2b3098533effc96d796dbdd3b3247c4f35700389d227f5cc8fc",
+      "0.40.22": "75be55382b0011b3bf5328f823938bfda859b520163dbc922e92b3b7675f49db",
+      "0.40.23": "5617d0d14d2b9e3367a6622d7e88fad889d754f831b8d2a36bf7679fd381732e"
+    },
+    "llm/llama_server_test.go": {
+      "0.40.19": "fcff397433b35f9fa7e3924c74fee8e6d981d81ef913823308158a85068271a8",
+      "0.40.22": "c3ca966fc50cf9303d3557b9b3cf5ac52d8e32c700f0f354a3576c8364bbc828",
+      "0.40.23": "aa3736fc64a62e37848fbdd9a2a1b8f22aa4abe048a8d12b0afae827afcca7b8"
+    },
+    "llm/server.go": {
+      "0.40.19": "43aa2df6b1be6f798e38060186224e93736c4799624463871b701cb8008d27a3",
+      "0.40.22": "7680464cc4251cba3b5387e1eb2a1a494f7693798da483e66c8f3e084622fef5",
+      "0.40.23": "7680464cc4251cba3b5387e1eb2a1a494f7693798da483e66c8f3e084622fef5"
+    },
+    "middleware/openai.go": {
+      "0.40.19": "0ed9b45187eae0b3149610160da5085eea7de098909950798d082a43f721aa19",
+      "0.40.22": "4d880f23cb2362c8c761fb9d0c9104ccae49f588c1ad69b12748ffc1125a379d",
+      "0.40.23": "4d880f23cb2362c8c761fb9d0c9104ccae49f588c1ad69b12748ffc1125a379d"
+    },
+    "middleware/openai_test.go": {
+      "0.40.19": "292b53e032ab3480ed1714858d2ecd40dbb15c81e53734b72dc0b6add158c937",
+      "0.40.22": "7d1416129d2412040c37c4e27df4aed2916d7af1d8b5150f25e484f4ffc9cc8c",
+      "0.40.23": "c6db6d79b26bd270b519067c0ce468192984753b71ecd7d8e0062375885f5d94"
+    },
+    "mlxrunner/model/qwen3_5/qwen3_5.go": {
+      "0.40.19": "1ba04df63db0767a481977e896cbe26fff2d10662fff507b80c9ef7b561f8779",
+      "0.40.22": "69a1eeb6b77a3cffc7346d2d04edf215075f05e843d64e06123aaef4927143f4",
+      "0.40.23": "4c5b51bd7348bf256567fe29f2e4d488acb0626ec90943d852658351bc80ac07"
+    },
+    "model/parsers/parsers.go": {
+      "0.40.19": "f7ea295cbf282b6452d21b8d86e0ad56ab66a5d3dca5bd168e48df57c51408cb",
+      "0.40.22": "94b0bb63de0b713be18f9264b7c203b7b1353d8ce494ead5da1927ffe720da3b",
+      "0.40.23": "17f36f71ab4eed3b0d7c62fe8119714671667b338642895e63cc4e07ddd9d541"
+    },
+    "model/parsers/qwen35.go": {
+      "0.40.19": "c369a5220e11c89f32ed6efce659c7c735f7b10490606015b23a89b77cc54405",
+      "0.40.22": "98099fa8e90c35025dc550155bb6878703e684ca1fef53c99cd8cb1e523800f3",
+      "0.40.23": "98099fa8e90c35025dc550155bb6878703e684ca1fef53c99cd8cb1e523800f3"
+    },
+    "model/parsers/qwen35_test.go": {
+      "0.40.19": "2aeacb65c58c6b4ba3a51161736ed181c5374ee1465df20a71dcfe46604455a6",
+      "0.40.22": "2aeacb65c58c6b4ba3a51161736ed181c5374ee1465df20a71dcfe46604455a6",
+      "0.40.23": "2aeacb65c58c6b4ba3a51161736ed181c5374ee1465df20a71dcfe46604455a6"
+    },
+    "model/renderers/image_tags.go": {
+      "0.40.19": "4a94f0ba425516f5393d7c613d6a6b40ab0b126bedf52cbdfa8a473699069607",
+      "0.40.22": "4a94f0ba425516f5393d7c613d6a6b40ab0b126bedf52cbdfa8a473699069607",
+      "0.40.23": "4a94f0ba425516f5393d7c613d6a6b40ab0b126bedf52cbdfa8a473699069607"
+    },
+    "model/renderers/json.go": {
+      "0.40.19": "2f00471e44eccaf45fe27fee232c7e1d5fdcde0f819010647a36ec0c3e0e38e8",
+      "0.40.22": "2f00471e44eccaf45fe27fee232c7e1d5fdcde0f819010647a36ec0c3e0e38e8",
+      "0.40.23": "7a33b85bbf0ffafdcfa06b9a794bb002db34e5976183b17a4575bb1a77e591f8"
+    },
+    "model/renderers/qwen35.go": {
+      "0.40.19": "69bca99b53a3db8d599bb9ec8eadf65ce9a72868566a89bfac44d31fe3b565e0",
+      "0.40.22": "69bca99b53a3db8d599bb9ec8eadf65ce9a72868566a89bfac44d31fe3b565e0",
+      "0.40.23": "6bb1805c122c657956c9ab0186ddebe77416e11a5adce47920a72b64d4227893"
+    },
+    "model/renderers/qwen35_test.go": {
+      "0.40.19": "66e0604a3d5bbe931d48d54aa2fad6c07555b1d92bd1e992fcc0044612493dd7",
+      "0.40.22": "66e0604a3d5bbe931d48d54aa2fad6c07555b1d92bd1e992fcc0044612493dd7",
+      "0.40.23": "66e0604a3d5bbe931d48d54aa2fad6c07555b1d92bd1e992fcc0044612493dd7"
+    },
+    "model/renderers/qwen3coder.go": {
+      "0.40.19": "58d866dffa63649355ce51a321e0262e020f4a7e292e32a2f78212c2b1fde8d4",
+      "0.40.22": "58d866dffa63649355ce51a321e0262e020f4a7e292e32a2f78212c2b1fde8d4",
+      "0.40.23": "e2098a3768b3957d53a11286fc9d47420b5539ae74ec0c884db202aafbcadb16"
+    },
+    "model/renderers/renderer.go": {
+      "0.40.19": "6d936413e346e0dd86bc0ea263199152a2366cca5a0e13f1512dec9efd795c8e",
+      "0.40.22": "d855d85fa52ec7eacf58a89519fce0f62c184fa33143c67ed2ce19624605a2a8",
+      "0.40.23": "dea562b18657cba123b8202e8a431d134e655a39cbfaff25bb26fa94a7fd4245"
+    },
+    "model/renderers/thinking.go": {
+      "0.40.19": "6b663153bcda25d139ba3a960fd66950a3bf107032ca2a62b95fc8f463b4d80a",
+      "0.40.22": "0cab59df2fc092aa7f14890372d3c16a6c9304944f0885eb5de38761df48b3a7",
+      "0.40.23": "0cab59df2fc092aa7f14890372d3c16a6c9304944f0885eb5de38761df48b3a7"
+    },
+    "openai/openai.go": {
+      "0.40.19": "09156ca7867181c1997862eccaa6d353e1703ded39c764ba6a045d0a80f58de7",
+      "0.40.22": "b51441e95450e4a9c332d0aeab834194f819403b1fb6163bdd752ac0bf02320c",
+      "0.40.23": "4ff7a1313d104d7d5f956c80eaecf568f693cddf94b9e8c0e4df2969e1115e80"
+    },
+    "openai/openai_test.go": {
+      "0.40.19": "2c81bbadcfb6c02f777d7f071ff2e96dbccb1d7581ae2304f7dfac88f86f9bb9",
+      "0.40.22": "2c81bbadcfb6c02f777d7f071ff2e96dbccb1d7581ae2304f7dfac88f86f9bb9",
+      "0.40.23": "ba782cba179bffda3a68e5f75591bc077d774b06143e3fef2b6e2da1fd290d04"
+    },
+    "scripts/build_windows.ps1": {
+      "0.40.19": "eb4a0cb63357832192ca82f31ac98182fb084b9320cb8f018831aca3b4e15fdb",
+      "0.40.22": "eb4a0cb63357832192ca82f31ac98182fb084b9320cb8f018831aca3b4e15fdb",
+      "0.40.23": "eb4a0cb63357832192ca82f31ac98182fb084b9320cb8f018831aca3b4e15fdb"
+    },
+    "server/cloud_proxy.go": {
+      "0.40.19": "b2ae2ff3da1b79a5be65062348978af095270993c6764199ca39f4445ccf309a",
+      "0.40.22": "b2ae2ff3da1b79a5be65062348978af095270993c6764199ca39f4445ccf309a",
+      "0.40.23": "b2ae2ff3da1b79a5be65062348978af095270993c6764199ca39f4445ccf309a"
+    },
+    "server/create.go": {
+      "0.40.19": "7e9060cefafebdeb8206596ddf7d54c8088a6948c68dbc310ce6ddd2053b8919",
+      "0.40.22": "c2cd110a51e507c1822cab110e130ad70c81ab21c53912efb0c02a9b9554576e",
+      "0.40.23": "e2f2d5640d99ac87459cbf6af5d69ed47a096cfcaf141ad1257b899cb4ffa5a0"
+    },
+    "server/images.go": {
+      "0.40.19": "31b4dbf86b9bfdd7786b0dcd9f6b01930470960ca1d289be90adf518a5a3356f",
+      "0.40.22": "005ffe2ecaf51098145ab0fb3c156cc54386599ca7c8d64c65a10afea64b5451",
+      "0.40.23": "005ffe2ecaf51098145ab0fb3c156cc54386599ca7c8d64c65a10afea64b5451"
+    },
+    "server/model_caches.go": {
+      "0.40.19": "592b05c23a3cefe06a95cd97dd5dad4e8117e5b53f5ed84dfefb38bcfb19c1da",
+      "0.40.22": "11de77e58dfb1b530e4bf29457979a37cb87653c66939049144c480c264ef43d",
+      "0.40.23": "11de77e58dfb1b530e4bf29457979a37cb87653c66939049144c480c264ef43d"
+    },
+    "server/model_resolver.go": {
+      "0.40.19": "0f2c876aaed6c59cc51ad8f5ffcd18e06b5bd01bb553bc1cfdc85175874051c2",
+      "0.40.22": "0f2c876aaed6c59cc51ad8f5ffcd18e06b5bd01bb553bc1cfdc85175874051c2",
+      "0.40.23": "0f2c876aaed6c59cc51ad8f5ffcd18e06b5bd01bb553bc1cfdc85175874051c2"
+    },
+    "server/model_show_cache.go": {
+      "0.40.19": "4cd00596aff8fdc9160ed262ecea50292fae264c824251cff4672a2eba903854",
+      "0.40.22": "5b9baf0987924b2f0015835746b83677ca0640f24fc62f0adc6be14df626d929",
+      "0.40.23": "5b9baf0987924b2f0015835746b83677ca0640f24fc62f0adc6be14df626d929"
+    },
+    "server/model_thinking.go": {
+      "0.40.19": "8f200422cd5b083b7ec585827ff14a1715c4485b976d0266f494fe65436d570e",
+      "0.40.22": "8f200422cd5b083b7ec585827ff14a1715c4485b976d0266f494fe65436d570e",
+      "0.40.23": "8f200422cd5b083b7ec585827ff14a1715c4485b976d0266f494fe65436d570e"
+    },
+    "server/prompt.go": {
+      "0.40.19": "07d212988e2be65e3746159ca31b3343b01b2dc03efbad3587e9ce5295e70db0",
+      "0.40.22": "d60291b01f3e50b79fba3aad2af07d23776c3580a5459b6bac7eccb3eb92f854",
+      "0.40.23": "d60291b01f3e50b79fba3aad2af07d23776c3580a5459b6bac7eccb3eb92f854"
+    },
+    "server/renderer_resolution.go": {
+      "0.40.19": "d86864240d854d3955f7b575fbb0a7b34f27abafa5c2daa98083538cf9f6c789",
+      "0.40.22": "d86864240d854d3955f7b575fbb0a7b34f27abafa5c2daa98083538cf9f6c789",
+      "0.40.23": "d86864240d854d3955f7b575fbb0a7b34f27abafa5c2daa98083538cf9f6c789"
+    },
+    "server/routes.go": {
+      "0.40.19": "e2caec2f6b041342f33dda8b3fed43f5936408a066dcc626b45bedd13e8b42ae",
+      "0.40.22": "583829972499283af73d958d5e09b451c8e18e4f5fa908e04a1f6c034c24bdb7",
+      "0.40.23": "a65ae7caba442791af90a88c973cb3eb2cbc4894d4d206c69a6b9241cb7b56be"
+    },
+    "server/routes_debug_test.go": {
+      "0.40.19": "65e0853c1736e358ad4a01000dc3f2ed53a99b01101c461d4e141a5048cf09d2",
+      "0.40.22": "65e0853c1736e358ad4a01000dc3f2ed53a99b01101c461d4e141a5048cf09d2",
+      "0.40.23": "65e0853c1736e358ad4a01000dc3f2ed53a99b01101c461d4e141a5048cf09d2"
+    },
+    "server/sched.go": {
+      "0.40.19": "2f36365ced6a811e601509909887080f296b88166f8506d538c9dc6ae026e550",
+      "0.40.22": "54312b65284ab96f6d5078e2967d263afaabfc7a8e93db9f8c82c81e9af8257e",
+      "0.40.23": "54312b65284ab96f6d5078e2967d263afaabfc7a8e93db9f8c82c81e9af8257e"
+    },
+    "server/show_safetensors.go": {
+      "0.40.19": "505edfa5de88a9850e07a8b0e18fa0c690e18ef6168c1817da8191b878da7c30",
+      "0.40.22": "505edfa5de88a9850e07a8b0e18fa0c690e18ef6168c1817da8191b878da7c30",
+      "0.40.23": "658e250c7616195648617ee934487948ee4ae1624dd192109e8014362147103a"
+    },
+    "types/model/config.go": {
+      "0.40.19": "865b939a1f51ceb06430468c14b67b31b1ee8ee27bfb1278fa7bb634589cb633",
+      "0.40.22": "865b939a1f51ceb06430468c14b67b31b1ee8ee27bfb1278fa7bb634589cb633",
+      "0.40.23": "865b939a1f51ceb06430468c14b67b31b1ee8ee27bfb1278fa7bb634589cb633"
+    },
+    "types/model/thinking.go": {
+      "0.40.19": "7c54a7758d3a3e900a903228337e79f7896c0ae96444223e00f7e0d7f4fd2a5e",
+      "0.40.22": "105e9648a7b15d7ff837c833236dfd6cbb2b0edda66e4256f4e96653f9d42e0a",
+      "0.40.23": "105e9648a7b15d7ff837c833236dfd6cbb2b0edda66e4256f4e96653f9d42e0a"
+    }
+  },
+  "previously_tracked": [
+    {
+      "path": "openai/openai.go",
+      "function": "ThinkingFromReasoningEffort",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            587,
+            618
+          ],
+          "sha256": "46dd1582d88a141be1f4fd2a9db93a2cd5094322e10b53e23f1a33aedfa62a4c"
+        },
+        "0.40.22": {
+          "lines": [
+            596,
+            627
+          ],
+          "sha256": "46dd1582d88a141be1f4fd2a9db93a2cd5094322e10b53e23f1a33aedfa62a4c"
+        },
+        "0.40.23": {
+          "lines": [
+            597,
+            628
+          ],
+          "sha256": "46dd1582d88a141be1f4fd2a9db93a2cd5094322e10b53e23f1a33aedfa62a4c"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "openai/openai.go",
+      "function": "FromChatRequest",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            622,
+            816
+          ],
+          "sha256": "02061b0e4070a11e8f53e08d13216415e93e50615e96f83890f4998c9f42c8dc"
+        },
+        "0.40.22": {
+          "lines": [
+            631,
+            825
+          ],
+          "sha256": "02061b0e4070a11e8f53e08d13216415e93e50615e96f83890f4998c9f42c8dc"
+        },
+        "0.40.23": {
+          "lines": [
+            632,
+            828
+          ],
+          "sha256": "d3e0d9bc504873d6c9332fadd80c4e695ccf80ff19cd18a0679d0b9fe031283c"
+        }
+      },
+      "identical_all": false
+    },
+    {
+      "path": "openai/openai.go",
+      "function": "ToUsage",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            264,
+            274
+          ],
+          "sha256": "22897e89d0782c27e9a1edf049d98b864fe337efe777b27bb5fb0b2c75ea2263"
+        },
+        "0.40.22": {
+          "lines": [
+            273,
+            283
+          ],
+          "sha256": "22897e89d0782c27e9a1edf049d98b864fe337efe777b27bb5fb0b2c75ea2263"
+        },
+        "0.40.23": {
+          "lines": [
+            274,
+            284
+          ],
+          "sha256": "22897e89d0782c27e9a1edf049d98b864fe337efe777b27bb5fb0b2c75ea2263"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "openai/openai.go",
+      "function": "ToChatCompletion",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            324,
+            354
+          ],
+          "sha256": "a650a3e17d8a281db0040b21c6c02a8074ccc8d9011d813aad0e05a0733a207d"
+        },
+        "0.40.22": {
+          "lines": [
+            333,
+            363
+          ],
+          "sha256": "a650a3e17d8a281db0040b21c6c02a8074ccc8d9011d813aad0e05a0733a207d"
+        },
+        "0.40.23": {
+          "lines": [
+            334,
+            364
+          ],
+          "sha256": "a650a3e17d8a281db0040b21c6c02a8074ccc8d9011d813aad0e05a0733a207d"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "server/routes.go",
+      "function": "chatModeForModel",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            2960,
+            2966
+          ],
+          "sha256": "384ce7d3eb394b6e8576d075a779d407c7f49ef50472f2b59a724bbe93273488"
+        },
+        "0.40.22": {
+          "lines": [
+            2997,
+            3003
+          ],
+          "sha256": "384ce7d3eb394b6e8576d075a779d407c7f49ef50472f2b59a724bbe93273488"
+        },
+        "0.40.23": {
+          "lines": [
+            2997,
+            3003
+          ],
+          "sha256": "384ce7d3eb394b6e8576d075a779d407c7f49ef50472f2b59a724bbe93273488"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "server/routes.go",
+      "function": "usesOllamaRenderedChat",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            2977,
+            2979
+          ],
+          "sha256": "d42af13228ba402a5f111ad13284f22c4f7a495b77eec3a7d5de51f046deb814"
+        },
+        "0.40.22": {
+          "lines": [
+            3014,
+            3016
+          ],
+          "sha256": "d42af13228ba402a5f111ad13284f22c4f7a495b77eec3a7d5de51f046deb814"
+        },
+        "0.40.23": {
+          "lines": [
+            3014,
+            3016
+          ],
+          "sha256": "d42af13228ba402a5f111ad13284f22c4f7a495b77eec3a7d5de51f046deb814"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "server/routes.go",
+      "function": "chatMessagesForRequest",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            3680,
+            3699
+          ],
+          "sha256": "63521f755d88e7b38a966451bac2f55995a9db86f8f63b8b5558a97e46e08bf5"
+        },
+        "0.40.22": {
+          "lines": [
+            3727,
+            3746
+          ],
+          "sha256": "63521f755d88e7b38a966451bac2f55995a9db86f8f63b8b5558a97e46e08bf5"
+        },
+        "0.40.23": {
+          "lines": [
+            3725,
+            3744
+          ],
+          "sha256": "63521f755d88e7b38a966451bac2f55995a9db86f8f63b8b5558a97e46e08bf5"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "server/routes.go",
+      "function": "modelOptionsWithEmbeddingBatchDefault",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            139,
+            173
+          ],
+          "sha256": "047cf07b67a45ea10f00e5e4542f9173418250bfd005cd03205c0799849de012"
+        },
+        "0.40.22": {
+          "lines": [
+            140,
+            174
+          ],
+          "sha256": "047cf07b67a45ea10f00e5e4542f9173418250bfd005cd03205c0799849de012"
+        },
+        "0.40.23": {
+          "lines": [
+            140,
+            174
+          ],
+          "sha256": "047cf07b67a45ea10f00e5e4542f9173418250bfd005cd03205c0799849de012"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "server/routes.go",
+      "function": "scheduleRunnerForModel",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            257,
+            295
+          ],
+          "sha256": "d6bdc32e2909685867948640a2e4a3a5269ff43b8bb4092b32f067f0efa5c5ec"
+        },
+        "0.40.22": {
+          "lines": [
+            258,
+            296
+          ],
+          "sha256": "d6bdc32e2909685867948640a2e4a3a5269ff43b8bb4092b32f067f0efa5c5ec"
+        },
+        "0.40.23": {
+          "lines": [
+            258,
+            296
+          ],
+          "sha256": "d6bdc32e2909685867948640a2e4a3a5269ff43b8bb4092b32f067f0efa5c5ec"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "server/routes.go",
+      "function": "leadingBOSForModel",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            2931,
+            2937
+          ],
+          "sha256": "0d6541d22b2e7c5c18b5eb3b44ee9203e0bb8cace9ef193ec50d434d929e3b60"
+        },
+        "0.40.22": {
+          "lines": [
+            2968,
+            2974
+          ],
+          "sha256": "0d6541d22b2e7c5c18b5eb3b44ee9203e0bb8cace9ef193ec50d434d929e3b60"
+        },
+        "0.40.23": {
+          "lines": [
+            2968,
+            2974
+          ],
+          "sha256": "0d6541d22b2e7c5c18b5eb3b44ee9203e0bb8cace9ef193ec50d434d929e3b60"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "server/model_thinking.go",
+      "function": "genericThinking",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            98,
+            103
+          ],
+          "sha256": "032d5bcc48b3a572328a2d1f1eccfe5ebd10f2918fa7dde79b15f1f5a36aea0b"
+        },
+        "0.40.22": {
+          "lines": [
+            98,
+            103
+          ],
+          "sha256": "032d5bcc48b3a572328a2d1f1eccfe5ebd10f2918fa7dde79b15f1f5a36aea0b"
+        },
+        "0.40.23": {
+          "lines": [
+            98,
+            103
+          ],
+          "sha256": "032d5bcc48b3a572328a2d1f1eccfe5ebd10f2918fa7dde79b15f1f5a36aea0b"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "server/model_thinking.go",
+      "function": "Thinking",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            63,
+            95
+          ],
+          "sha256": "68a0e07ed06ce05a88fb5db6973cfc81c1bf71f69eee2472620883ad02ea1757"
+        },
+        "0.40.22": {
+          "lines": [
+            63,
+            95
+          ],
+          "sha256": "68a0e07ed06ce05a88fb5db6973cfc81c1bf71f69eee2472620883ad02ea1757"
+        },
+        "0.40.23": {
+          "lines": [
+            63,
+            95
+          ],
+          "sha256": "68a0e07ed06ce05a88fb5db6973cfc81c1bf71f69eee2472620883ad02ea1757"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "server/cloud_proxy.go",
+      "function": "cloudPassthroughMiddleware",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            74,
+            137
+          ],
+          "sha256": "e97f8c9e2f87ca2d7fa26248f56ba65a17388ae93d4e9824ed8d83a2bc8a7495"
+        },
+        "0.40.22": {
+          "lines": [
+            74,
+            137
+          ],
+          "sha256": "e97f8c9e2f87ca2d7fa26248f56ba65a17388ae93d4e9824ed8d83a2bc8a7495"
+        },
+        "0.40.23": {
+          "lines": [
+            74,
+            137
+          ],
+          "sha256": "e97f8c9e2f87ca2d7fa26248f56ba65a17388ae93d4e9824ed8d83a2bc8a7495"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "server/renderer_resolution.go",
+      "function": "resolveRendererName",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            21,
+            32
+          ],
+          "sha256": "75ec90d29d05be3f2d3dff05be081ac9e59d0578719fab29d105242f7805de8a"
+        },
+        "0.40.22": {
+          "lines": [
+            21,
+            32
+          ],
+          "sha256": "75ec90d29d05be3f2d3dff05be081ac9e59d0578719fab29d105242f7805de8a"
+        },
+        "0.40.23": {
+          "lines": [
+            21,
+            32
+          ],
+          "sha256": "75ec90d29d05be3f2d3dff05be081ac9e59d0578719fab29d105242f7805de8a"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "server/prompt.go",
+      "function": "chatPrompt",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            23,
+            103
+          ],
+          "sha256": "6f3f783fc571eb5fbbc6f561e4b4d16b4cdc4687dafbd412331172d63fe3c305"
+        },
+        "0.40.22": {
+          "lines": [
+            23,
+            103
+          ],
+          "sha256": "6f3f783fc571eb5fbbc6f561e4b4d16b4cdc4687dafbd412331172d63fe3c305"
+        },
+        "0.40.23": {
+          "lines": [
+            23,
+            103
+          ],
+          "sha256": "6f3f783fc571eb5fbbc6f561e4b4d16b4cdc4687dafbd412331172d63fe3c305"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "server/prompt.go",
+      "function": "renderPrompt",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            146,
+            167
+          ],
+          "sha256": "032dd8a948eea4c246086f43df0da6c3a888c387baa287608fd9a723ca4a5f51"
+        },
+        "0.40.22": {
+          "lines": [
+            149,
+            170
+          ],
+          "sha256": "032dd8a948eea4c246086f43df0da6c3a888c387baa287608fd9a723ca4a5f51"
+        },
+        "0.40.23": {
+          "lines": [
+            149,
+            170
+          ],
+          "sha256": "032dd8a948eea4c246086f43df0da6c3a888c387baa287608fd9a723ca4a5f51"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "model/renderers/renderer.go",
+      "function": "RenderWithRenderer",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            40,
+            46
+          ],
+          "sha256": "d284180db34b0b93211283e420ef92de4632f423d10e35916acfcf911605bd0d"
+        },
+        "0.40.22": {
+          "lines": [
+            40,
+            46
+          ],
+          "sha256": "d284180db34b0b93211283e420ef92de4632f423d10e35916acfcf911605bd0d"
+        },
+        "0.40.23": {
+          "lines": [
+            40,
+            46
+          ],
+          "sha256": "d284180db34b0b93211283e420ef92de4632f423d10e35916acfcf911605bd0d"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "model/renderers/qwen35.go",
+      "function": "Render",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            203,
+            361
+          ],
+          "sha256": "0ee1876710173f50f0cb0b9ec735ee7914ca929f758b7555494c3ac61239c92b"
+        },
+        "0.40.22": {
+          "lines": [
+            203,
+            361
+          ],
+          "sha256": "0ee1876710173f50f0cb0b9ec735ee7914ca929f758b7555494c3ac61239c92b"
+        },
+        "0.40.23": {
+          "lines": [
+            204,
+            362
+          ],
+          "sha256": "d735199e4523d3cffe68973b8a9081746cfae3cc95d00e4942ff0682ce99c781"
+        }
+      },
+      "identical_all": false
+    },
+    {
+      "path": "model/renderers/qwen35.go",
+      "function": "Thinking",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            363,
+            368
+          ],
+          "sha256": "ff427f9a377f60315450b3a28321fc52a67f6edeb473bc23008e696b2b003036"
+        },
+        "0.40.22": {
+          "lines": [
+            363,
+            368
+          ],
+          "sha256": "ff427f9a377f60315450b3a28321fc52a67f6edeb473bc23008e696b2b003036"
+        },
+        "0.40.23": {
+          "lines": [
+            364,
+            369
+          ],
+          "sha256": "ff427f9a377f60315450b3a28321fc52a67f6edeb473bc23008e696b2b003036"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "model/renderers/qwen35.go",
+      "function": "LeadingBOS",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            72,
+            74
+          ],
+          "sha256": "34721a4f1dc7a36c7570b0496e32c9e1501c03c86338558670b448acaed29ff0"
+        },
+        "0.40.22": {
+          "lines": [
+            72,
+            74
+          ],
+          "sha256": "34721a4f1dc7a36c7570b0496e32c9e1501c03c86338558670b448acaed29ff0"
+        },
+        "0.40.23": {
+          "lines": [
+            73,
+            75
+          ],
+          "sha256": "34721a4f1dc7a36c7570b0496e32c9e1501c03c86338558670b448acaed29ff0"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "model/renderers/qwen35.go",
+      "function": "renderContent",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            76,
+            90
+          ],
+          "sha256": "3e25e5e339239aea77ed46ed1069fbace50df6f7bc37f14d9bee097e535e85e4"
+        },
+        "0.40.22": {
+          "lines": [
+            76,
+            90
+          ],
+          "sha256": "3e25e5e339239aea77ed46ed1069fbace50df6f7bc37f14d9bee097e535e85e4"
+        },
+        "0.40.23": {
+          "lines": [
+            77,
+            91
+          ],
+          "sha256": "3e25e5e339239aea77ed46ed1069fbace50df6f7bc37f14d9bee097e535e85e4"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "model/renderers/image_tags.go",
+      "function": "renderContentWithImageTags",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            13,
+            39
+          ],
+          "sha256": "18059cfb4d01cec6fbc22df7b58a5dac3c21a50f3e863320c6d39875d47a7289"
+        },
+        "0.40.22": {
+          "lines": [
+            13,
+            39
+          ],
+          "sha256": "18059cfb4d01cec6fbc22df7b58a5dac3c21a50f3e863320c6d39875d47a7289"
+        },
+        "0.40.23": {
+          "lines": [
+            13,
+            39
+          ],
+          "sha256": "18059cfb4d01cec6fbc22df7b58a5dac3c21a50f3e863320c6d39875d47a7289"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "llm/llama_server.go",
+      "function": "completionPromptForRequest",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            309,
+            352
+          ],
+          "sha256": "aadcb21a7b704bca37620060cdfd9f3559da3dc5ed1e4f2e05c6e7e91a92e59e"
+        },
+        "0.40.22": {
+          "lines": [
+            309,
+            352
+          ],
+          "sha256": "aadcb21a7b704bca37620060cdfd9f3559da3dc5ed1e4f2e05c6e7e91a92e59e"
+        },
+        "0.40.23": {
+          "lines": [
+            309,
+            352
+          ],
+          "sha256": "aadcb21a7b704bca37620060cdfd9f3559da3dc5ed1e4f2e05c6e7e91a92e59e"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "llm/llama_server.go",
+      "function": "boundedNumPredict",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            124,
+            136
+          ],
+          "sha256": "25fd8e7d3672207a22492da2fb6e9cb1e4fdaf0fdbc71f4a817e9c6da77a858a"
+        },
+        "0.40.22": {
+          "lines": [
+            124,
+            136
+          ],
+          "sha256": "25fd8e7d3672207a22492da2fb6e9cb1e4fdaf0fdbc71f4a817e9c6da77a858a"
+        },
+        "0.40.23": {
+          "lines": [
+            124,
+            136
+          ],
+          "sha256": "25fd8e7d3672207a22492da2fb6e9cb1e4fdaf0fdbc71f4a817e9c6da77a858a"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "llm/llama_server.go",
+      "function": "promptEvalCount",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            1696,
+            1701
+          ],
+          "sha256": "6c24f42f4f6522b519d5b4467f6fdd514621004631b737058fd5e844e320c740"
+        },
+        "0.40.22": {
+          "lines": [
+            1700,
+            1705
+          ],
+          "sha256": "6c24f42f4f6522b519d5b4467f6fdd514621004631b737058fd5e844e320c740"
+        },
+        "0.40.23": {
+          "lines": [
+            1701,
+            1706
+          ],
+          "sha256": "6c24f42f4f6522b519d5b4467f6fdd514621004631b737058fd5e844e320c740"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "llm/llama_server.go",
+      "function": "Tokenize",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            2766,
+            2768
+          ],
+          "sha256": "2e3d7032ba6bb4295506332af5849c9a84a922e38a31b7e4baa558814121435f"
+        },
+        "0.40.22": {
+          "lines": [
+            2770,
+            2772
+          ],
+          "sha256": "2e3d7032ba6bb4295506332af5849c9a84a922e38a31b7e4baa558814121435f"
+        },
+        "0.40.23": {
+          "lines": [
+            2776,
+            2778
+          ],
+          "sha256": "2e3d7032ba6bb4295506332af5849c9a84a922e38a31b7e4baa558814121435f"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "llm/llama_server.go",
+      "function": "tokenize",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            2720,
+            2763
+          ],
+          "sha256": "dc9acb8636a87dc2cf1655d4005e15f36b09c72f83a4325b7d7b7ac26e528a2e"
+        },
+        "0.40.22": {
+          "lines": [
+            2724,
+            2767
+          ],
+          "sha256": "dc9acb8636a87dc2cf1655d4005e15f36b09c72f83a4325b7d7b7ac26e528a2e"
+        },
+        "0.40.23": {
+          "lines": [
+            2730,
+            2773
+          ],
+          "sha256": "dc9acb8636a87dc2cf1655d4005e15f36b09c72f83a4325b7d7b7ac26e528a2e"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "llm/llama_server.go",
+      "function": "Completion",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            1716,
+            1971
+          ],
+          "sha256": "9ea00248207b5b7d5434f3199a343b12774c6005cce7f47fb239e160f959614e"
+        },
+        "0.40.22": {
+          "lines": [
+            1720,
+            1975
+          ],
+          "sha256": "9ea00248207b5b7d5434f3199a343b12774c6005cce7f47fb239e160f959614e"
+        },
+        "0.40.23": {
+          "lines": [
+            1721,
+            1964
+          ],
+          "sha256": "f31dfc726bb91f5c7e428541f2e07b3663634e529e11d823639cb038b7be4b51"
+        }
+      },
+      "identical_all": false
+    },
+    {
+      "path": "types/model/thinking.go",
+      "function": "Bool",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            101,
+            115
+          ],
+          "sha256": "bd2090a9c906f872d59d3ca2b89640e0919e6812f869cef9ba24b01ee572bc0e"
+        },
+        "0.40.22": {
+          "lines": [
+            110,
+            124
+          ],
+          "sha256": "bd2090a9c906f872d59d3ca2b89640e0919e6812f869cef9ba24b01ee572bc0e"
+        },
+        "0.40.23": {
+          "lines": [
+            110,
+            124
+          ],
+          "sha256": "bd2090a9c906f872d59d3ca2b89640e0919e6812f869cef9ba24b01ee572bc0e"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "types/model/thinking.go",
+      "function": "MarshalJSON",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            152,
+            157
+          ],
+          "sha256": "99f6f665fe2266c7e959b4bc5589377f6f5d4e63fc1a2f436f1c7fb145d50f3d"
+        },
+        "0.40.22": {
+          "lines": [
+            161,
+            166
+          ],
+          "sha256": "99f6f665fe2266c7e959b4bc5589377f6f5d4e63fc1a2f436f1c7fb145d50f3d"
+        },
+        "0.40.23": {
+          "lines": [
+            161,
+            166
+          ],
+          "sha256": "99f6f665fe2266c7e959b4bc5589377f6f5d4e63fc1a2f436f1c7fb145d50f3d"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "types/model/thinking.go",
+      "function": "UnmarshalJSON",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            137,
+            149
+          ],
+          "sha256": "9d0c43b7f632f3086a5a107aa9be3ccde291fff381a26d6c1d5ef8a835416171"
+        },
+        "0.40.22": {
+          "lines": [
+            146,
+            158
+          ],
+          "sha256": "9d0c43b7f632f3086a5a107aa9be3ccde291fff381a26d6c1d5ef8a835416171"
+        },
+        "0.40.23": {
+          "lines": [
+            146,
+            158
+          ],
+          "sha256": "9d0c43b7f632f3086a5a107aa9be3ccde291fff381a26d6c1d5ef8a835416171"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "server/routes_debug_test.go",
+      "function": "TestChatDebugRenderOnly",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            211,
+            416
+          ],
+          "sha256": "870e2d2322a478f61a5226358690efc54a0d866c9673525f16c9cacf98fa5677"
+        },
+        "0.40.22": {
+          "lines": [
+            211,
+            416
+          ],
+          "sha256": "870e2d2322a478f61a5226358690efc54a0d866c9673525f16c9cacf98fa5677"
+        },
+        "0.40.23": {
+          "lines": [
+            211,
+            416
+          ],
+          "sha256": "870e2d2322a478f61a5226358690efc54a0d866c9673525f16c9cacf98fa5677"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "model/renderers/qwen35_test.go",
+      "function": "TestQwen35RendererNoThinkPrefill",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            77,
+            91
+          ],
+          "sha256": "46fbeefcfcf7548b3bf2b9b0ea7775e318ccbfc97cc8a21af5cc60e6ea978a26"
+        },
+        "0.40.22": {
+          "lines": [
+            77,
+            91
+          ],
+          "sha256": "46fbeefcfcf7548b3bf2b9b0ea7775e318ccbfc97cc8a21af5cc60e6ea978a26"
+        },
+        "0.40.23": {
+          "lines": [
+            77,
+            91
+          ],
+          "sha256": "46fbeefcfcf7548b3bf2b9b0ea7775e318ccbfc97cc8a21af5cc60e6ea978a26"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "llm/llama_server_test.go",
+      "function": "TestLlamaServerCompletionPromptEvalCountIncludesCache",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            256,
+            304
+          ],
+          "sha256": "7a47e54cca9e619fa4b7574680d7b996bc74d01ee8de3228b501e879f7262810"
+        },
+        "0.40.22": {
+          "lines": [
+            256,
+            304
+          ],
+          "sha256": "7a47e54cca9e619fa4b7574680d7b996bc74d01ee8de3228b501e879f7262810"
+        },
+        "0.40.23": {
+          "lines": [
+            355,
+            403
+          ],
+          "sha256": "7a47e54cca9e619fa4b7574680d7b996bc74d01ee8de3228b501e879f7262810"
+        }
+      },
+      "identical_all": true
+    }
+  ],
+  "additional": [
+    {
+      "path": "server/routes.go",
+      "function": "ChatHandler",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            3045,
+            3491
+          ],
+          "sha256": "769acc7d849ced1c92dc04a43c3c9380bad123c9419dda7410e948dbbb0121ac"
+        },
+        "0.40.22": {
+          "lines": [
+            3082,
+            3538
+          ],
+          "sha256": "a6830eb39fa710cf3cb38c536716025b111a96703c04f190c2697021b7428894"
+        },
+        "0.40.23": {
+          "lines": [
+            3082,
+            3536
+          ],
+          "sha256": "ff1d381c0dbf02c76534d0faaa057dbccddb84986e8666e274c55bb81dcbf77e"
+        }
+      },
+      "identical_all": false
+    },
+    {
+      "path": "server/routes.go",
+      "function": "ShowHandler",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            1761,
+            1867
+          ],
+          "sha256": "5b1a698ee171e9965cf9d78dbb72d63f6a5581e25d65971795b32ede1816368f"
+        },
+        "0.40.22": {
+          "lines": [
+            1767,
+            1873
+          ],
+          "sha256": "9d43059c1a7117e11a0ce684aed39e517e48e85236d9ade52e889e7f8af4c192"
+        },
+        "0.40.23": {
+          "lines": [
+            1767,
+            1873
+          ],
+          "sha256": "9d43059c1a7117e11a0ce684aed39e517e48e85236d9ade52e889e7f8af4c192"
+        }
+      },
+      "identical_all": false
+    },
+    {
+      "path": "server/routes.go",
+      "function": "localServingContextLength",
+      "versions": {
+        "0.40.19": null,
+        "0.40.22": {
+          "lines": [
+            1877,
+            1888
+          ],
+          "sha256": "0a9d5d329a95f714113e02e921f51b2cedbf4011e9a85773769b38db5ad9e276"
+        },
+        "0.40.23": {
+          "lines": [
+            1877,
+            1888
+          ],
+          "sha256": "0a9d5d329a95f714113e02e921f51b2cedbf4011e9a85773769b38db5ad9e276"
+        }
+      },
+      "identical_all": false
+    },
+    {
+      "path": "server/routes.go",
+      "function": "llamaServerConfigForModel",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            2968,
+            2975
+          ],
+          "sha256": "efc45ca19e5d2640b94dbd1a10da1c96b0d5dce546dbfe58e4858fb5934e119f"
+        },
+        "0.40.22": {
+          "lines": [
+            3005,
+            3012
+          ],
+          "sha256": "efc45ca19e5d2640b94dbd1a10da1c96b0d5dce546dbfe58e4858fb5934e119f"
+        },
+        "0.40.23": {
+          "lines": [
+            3005,
+            3012
+          ],
+          "sha256": "efc45ca19e5d2640b94dbd1a10da1c96b0d5dce546dbfe58e4858fb5934e119f"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "llm/llama_server.go",
+      "function": "Chat",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            2087,
+            2299
+          ],
+          "sha256": "1cf2178a80f17398af0c070c316da01a080601c2d15d1f2f8c8fbc10d31b6002"
+        },
+        "0.40.22": {
+          "lines": [
+            2091,
+            2303
+          ],
+          "sha256": "1cf2178a80f17398af0c070c316da01a080601c2d15d1f2f8c8fbc10d31b6002"
+        },
+        "0.40.23": {
+          "lines": [
+            2112,
+            2309
+          ],
+          "sha256": "0439629fecddfcab44127f6f0c24fc00a53b97277fb94a0ae00044f390e920ef"
+        }
+      },
+      "identical_all": false
+    },
+    {
+      "path": "llm/llama_server.go",
+      "function": "streamIncompleteError",
+      "versions": {
+        "0.40.19": null,
+        "0.40.22": null,
+        "0.40.23": {
+          "lines": [
+            1966,
+            1988
+          ],
+          "sha256": "0b60087c728ce77b8d60d32d1e441b0d73887608fb1ecbed64760af34894db21"
+        }
+      },
+      "identical_all": false
+    },
+    {
+      "path": "llm/llama_server.go",
+      "function": "llamaServerStreamEventError",
+      "versions": {
+        "0.40.19": null,
+        "0.40.22": null,
+        "0.40.23": {
+          "lines": [
+            1990,
+            1996
+          ],
+          "sha256": "63a6af7d7622d0ca1043ad70b4d96f3cb432807f2897e70d4563fa64da898c3f"
+        }
+      },
+      "identical_all": false
+    },
+    {
+      "path": "llm/llama_server.go",
+      "function": "completionPrompt",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            272,
+            284
+          ],
+          "sha256": "9da104fd44c8019d63308924775b96b4458f4091adf2c6e816e636d3e3f9822a"
+        },
+        "0.40.22": {
+          "lines": [
+            272,
+            284
+          ],
+          "sha256": "9da104fd44c8019d63308924775b96b4458f4091adf2c6e816e636d3e3f9822a"
+        },
+        "0.40.23": {
+          "lines": [
+            272,
+            284
+          ],
+          "sha256": "9da104fd44c8019d63308924775b96b4458f4091adf2c6e816e636d3e3f9822a"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "llm/llama_binary.go",
+      "function": "llamaCppBinaryCandidates",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            50,
+            146
+          ],
+          "sha256": "e28cbecad534939732a86d1d42e96086502867c1585244e1e47b9789ce1b7f30"
+        },
+        "0.40.22": {
+          "lines": [
+            50,
+            146
+          ],
+          "sha256": "e28cbecad534939732a86d1d42e96086502867c1585244e1e47b9789ce1b7f30"
+        },
+        "0.40.23": {
+          "lines": [
+            50,
+            146
+          ],
+          "sha256": "e28cbecad534939732a86d1d42e96086502867c1585244e1e47b9789ce1b7f30"
+        }
+      },
+      "identical_all": true
+    },
+    {
+      "path": "model/parsers/qwen35.go",
+      "function": "Init",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            64,
+            86
+          ],
+          "sha256": "c03f357a2748efd5edcb0bca8302ccf247ec5f49076765dee32eafff1f6aaeeb"
+        },
+        "0.40.22": {
+          "lines": [
+            67,
+            89
+          ],
+          "sha256": "24593767c9aed7c1a24f2304ae42f0279cfaf38402e093ce9f95e27b7d38f201"
+        },
+        "0.40.23": {
+          "lines": [
+            67,
+            89
+          ],
+          "sha256": "24593767c9aed7c1a24f2304ae42f0279cfaf38402e093ce9f95e27b7d38f201"
+        }
+      },
+      "identical_all": false
+    },
+    {
+      "path": "middleware/openai.go",
+      "function": "ChatMiddleware",
+      "versions": {
+        "0.40.19": {
+          "lines": [
+            449,
+            490
+          ],
+          "sha256": "717af6b1b54583f260700c9547c4cb8552a251c471e7f0150ef33ae11d93ac33"
+        },
+        "0.40.22": {
+          "lines": [
+            474,
+            515
+          ],
+          "sha256": "6075382537a0fab6aca426f9053bd88b8d8a4c87b3ad2cf3044fdaf76f835d4b"
+        },
+        "0.40.23": {
+          "lines": [
+            474,
+            515
+          ],
+          "sha256": "6075382537a0fab6aca426f9053bd88b8d8a4c87b3ad2cf3044fdaf76f835d4b"
+        }
+      },
+      "identical_all": false
+    },
+    {
+      "path": "openai/openai_test.go",
+      "function": "TestFromChatRequest_MaxCompletionTokens",
+      "versions": {
+        "0.40.19": null,
+        "0.40.22": null,
+        "0.40.23": {
+          "lines": [
+            65,
+            94
+          ],
+          "sha256": "e9bfed5b512ca8fa0df4c6557474ce691726bbc59ff406c05af0549ecd5e4d50"
+        }
+      },
+      "identical_all": false
+    },
+    {
+      "path": "llm/llama_server_test.go",
+      "function": "TestLlamaServerStreamFailure",
+      "versions": {
+        "0.40.19": null,
+        "0.40.22": null,
+        "0.40.23": {
+          "lines": [
+            256,
+            353
+          ],
+          "sha256": "c833970bb88a07930c2a8626b4db26f6b4620e7062cb2d76cd5a7ab918987faf"
+        }
+      },
+      "identical_all": false
+    }
+  ],
+  "fixture_reconstruction": [
+    {
+      "fixture": "qr-p01",
+      "request_sha256": "8afa24ce1bf51edd19cbe9e4440741382c20fb59b2a245ace69e1053f0a63085",
+      "frame_sha256": "96a8e3b6c80673092802971175fe38c220b8979adc3cc5b1c3eb1b6d2afcaade",
+      "frame_bytes": 948,
+      "prior_offline_tokens": 207
+    },
+    {
+      "fixture": "qr-p02",
+      "request_sha256": "e18b38d59e2bc9b888e6090b6da37ea71ccc333e0c9d09aa575f089e45e9be33",
+      "frame_sha256": "ad3cddd5fec8e420640edbfe18d1e26e9b5afe61c90a1de7e5196b7c6c6afaa7",
+      "frame_bytes": 1037,
+      "prior_offline_tokens": 230
+    }
+  ],
+  "installed_hashes_rechecked_from_records": {
+    "lib/ollama/libllama-common.dll": "b72a3fbc39edf8318ba4d1f9fecedcad50895af16780e767825f0221784e716d",
+    "lib/ollama/libllama-server-impl.dll": "5608a1c5600d50920e85c33b229230b9cba9bc31a44853e6bd2b6ec9c21f1a2b",
+    "lib/ollama/libllama.dll": "21c60e911fb99f17e79b01f17b71ee6b46696f6884946ddbe7d1d71ed222e012",
+    "lib/ollama/llama-server.exe": "afa7abfd00c3382271c6f91da3a5cc4ba9110f790b374c1ae76b767320aa7bbe",
+    "ollama.exe": "b91248a9e876752508393051555c231888c8a7929260b513698c7b7560f393c8"
+  }
+}
