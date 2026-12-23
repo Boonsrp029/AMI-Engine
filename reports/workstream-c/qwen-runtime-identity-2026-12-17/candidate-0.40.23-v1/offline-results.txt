@@ -1,0 +1,26 @@
+AMI 01 | 0.40.23 | offline repeat run
+Python 3.12.16
+candidate.json SHA-256 2ae24f03b54535737837cd8027b78c5e06fa8609cfb97b42b54ecf0ee0dad0ef
+Byte-identical reconstruction verified
+
+test_actual_identity_helper_with_fixed_metadata (__main__.CandidateChecks.test_actual_identity_helper_with_fixed_metadata) ... ok
+test_both_payload_shapes_and_limit_precedence (__main__.CandidateChecks.test_both_payload_shapes_and_limit_precedence) ... ok
+test_changed_contract_rejected_even_when_reencoded (__main__.CandidateChecks.test_changed_contract_rejected_even_when_reencoded) ... ok
+test_debug_only_request (__main__.CandidateChecks.test_debug_only_request) ... ok
+test_error_cannot_coexist_with_debug_success (__main__.CandidateChecks.test_error_cannot_coexist_with_debug_success) ... ok
+test_failed_first_case_and_exclusive_write (__main__.CandidateChecks.test_failed_first_case_and_exclusive_write) ... ok
+test_missing_debug_or_unexpected_output (__main__.CandidateChecks.test_missing_debug_or_unexpected_output) ... ok
+test_neither_v8_nor_candidate_can_substitute_for_the_other (__main__.CandidateChecks.test_neither_v8_nor_candidate_can_substitute_for_the_other) ... ok
+test_offline_boundary (__main__.CandidateChecks.test_offline_boundary) ... ok
+test_original_deadline_and_claim_binding (__main__.CandidateChecks.test_original_deadline_and_claim_binding) ... ok
+test_prompt_total_already_includes_cache (__main__.CandidateChecks.test_prompt_total_already_includes_cache) ... ok
+test_reconstructed_receipts_and_original_references (__main__.CandidateChecks.test_reconstructed_receipts_and_original_references) ... ok
+test_release_and_authority_boundary (__main__.CandidateChecks.test_release_and_authority_boundary) ... ok
+test_stage_terminal_and_attempt_binding (__main__.CandidateChecks.test_stage_terminal_and_attempt_binding) ... ok
+test_synthetic_context_and_identity (__main__.CandidateChecks.test_synthetic_context_and_identity) ... ok
+test_typed_show_and_remote_rejection (__main__.CandidateChecks.test_typed_show_and_remote_rejection) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 2.523s
+
+OK

@@ -1,0 +1,171 @@
+{
+  "schema": "ami-01-offline-runtime-candidate-v2",
+  "execution_authorized": false,
+  "status": "offline_only_pending_trust_runtime_binding_and_integration",
+  "server_request_budget": 0,
+  "model_call_budget": 0,
+  "workflow_activation": false,
+  "runtime_version": "0.40.23",
+  "upstream": {
+    "tag": "v0.40.23",
+    "commit": "eaa0a17dfbf61ef062452e45f676c4d8ccc30803",
+    "origin": "https://codeload.github.com/ollama/ollama/tar.gz/eaa0a17dfbf61ef062452e45f676c4d8ccc30803",
+    "filename": "v0.40.23.tar.gz",
+    "bytes": 27975496,
+    "sha256": "d91c61e2797732eda971633009811dc0c4546c785e0634dd0ddd99e4d06bf86c",
+    "regular_files": 2014,
+    "llama_cpp_tag": "b13269"
+  },
+  "review_inventory_sha256": "0d8cb8ce8fcd8737ff6d823088676e536f7b2e6abf3226b964b3025bb902b1aa",
+  "review_sha256": {
+    "compare.py": "9860364c8bf27ad33e48aeca33f791c60e40dd6a4719e6e8be41ebd429bea83e",
+    "comparison.json": "613d48e6d811156ef47e37e9685eed4e9a4274ab410d7e720b35ac776393ec11",
+    "compatibility-review.md": "658d31de628f879b33dc5df5d59b98d25419bcdb3badb5a7b83c7344620a2970"
+  },
+  "previous_candidate_sha256": "82dc132eaccb034ccc54474f6563e119283c5195e407f1ff3cfac25fbbb25963",
+  "release_reference": {
+    "release_id": 482269899,
+    "asset_id": 893056616,
+    "package": "ollama-windows-amd64.zip",
+    "package_sha256": "c43626a8ce01eb4c7b87cc2feca472871ce4acf040c8a3ddccde176e02af8358",
+    "architecture": "windows/amd64",
+    "publisher_certificate_sha256": "ea26e101fc1411d7017d37074fd38ad5c4a815eed58e091edf3c4ae95e0311ce",
+    "backend_commit": "467be7e230bcba3ba9464fd6b3e594b3c6ed1beb",
+    "expected_images_sha256": {
+      "lib/ollama/libllama-common.dll": "b72a3fbc39edf8318ba4d1f9fecedcad50895af16780e767825f0221784e716d",
+      "lib/ollama/libllama-server-impl.dll": "5608a1c5600d50920e85c33b229230b9cba9bc31a44853e6bd2b6ec9c21f1a2b",
+      "lib/ollama/libllama.dll": "21c60e911fb99f17e79b01f17b71ee6b46696f6884946ddbe7d1d71ed222e012",
+      "lib/ollama/llama-server.exe": "afa7abfd00c3382271c6f91da3a5cc4ba9110f790b374c1ae76b767320aa7bbe",
+      "ollama.exe": "b91248a9e876752508393051555c231888c8a7929260b513698c7b7560f393c8"
+    },
+    "inventory_sha256": "d8c3b36d942e3b4c31c1088b20d204e0dafd59eb7731bb7963c0a1fe5ff92b9b",
+    "verification_sha256": "c680d47ec7d5751762da24473216d6790003e36548e65d77012be197b855d6f1",
+    "trust_decision": "pending_for_0.40.23",
+    "compute_library_selection": null
+  },
+  "historical_disk_comparison": {
+    "attempt_id": "disk-20261218T150706Z-01",
+    "observation_sha256": "cdc25c53f7567218182f58f0ca27a951a10f9830ce5b459beb5f38a9b43727d8",
+    "comparison_sha256": "9481e49e05fa9261d334e11098c88167b83e7011247c8e4fc950348e28d77e6c",
+    "matching_images": 5,
+    "runtime_observed": false
+  },
+  "serving_binary_sha256": "b91248a9e876752508393051555c231888c8a7929260b513698c7b7560f393c8",
+  "runner_binary_sha256": "afa7abfd00c3382271c6f91da3a5cc4ba9110f790b374c1ae76b767320aa7bbe",
+  "effective_process_identity_verified": false,
+  "effective_model_verified": false,
+  "continuity_verified": false,
+  "runtime_admitted": false,
+  "live_grant": null,
+  "render_post_budget": 0,
+  "generation_budget": 0,
+  "retries": 0,
+  "warmups": 0,
+  "case_ids": [
+    "qr-p01",
+    "qr-p02"
+  ],
+  "request_constraints": {
+    "max_tokens": 32,
+    "max_completion_tokens": "forbidden",
+    "reasoning_effort": "none",
+    "single_user_text_only": true,
+    "debug_flag_required_for_render": true,
+    "stream_field": "forbidden"
+  },
+  "local_routing_verified": false,
+  "native_rendering_verified": false,
+  "native_token_counts_verified": false,
+  "qualification_complete": false,
+  "baseline": {
+    "contract_sha256": "ab41ece477fa083908deff8e96cd69a9f164dbd05b5c90e958e868a905d095e8",
+    "grant_closed": true,
+    "failed": [
+      "qr-p01"
+    ],
+    "unattempted": [
+      "qr-p02"
+    ],
+    "input_sha256": {
+      "scripts/diagnose_qwen_native_render.py": "19fc8f02856fcc98a81a27acb6ab4aa26aa0bde8e80925f680377f2387967334",
+      "tests/test_qwen_native_render.py": "0e398c85a6805af2720e0e1d4faab7b5bea6d03a8def7c0840d38f60a541dcec",
+      "reports/workstream-c/qwen-safety-repair-2026-12-03/counter-assets.json": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+      "src/pilot/subtasks/_qwen_judge_identity.py": "f94d1181089def3da7d8c3b4e5bc4c8e65203b3996975d9303b9fac4cb9368a2",
+      "src/pilot/subtasks/_qwen_prompt_admission.py": "957ea6c8bc38050893e2997200f7327572c19d7ca6c05f55931465f039a72f84",
+      "src/pilot/subtasks/_qwen_safety.py": "4d4427ee3be07a830797c2bdc0e3f9a632d159f6ee6dd700c1d0135eca69e6ad",
+      "src/pilot/subtasks/_qwen_source_support.txt": "a27d5aa66ef5637c7ad6dd3e52404eaeea30f7ef55e0b2d505ee552fd2b8f442",
+      "scripts/diagnose_membership_grounding.py": "330b17c38e8b984a1f02c2045e8d3110cdd8083609cbd10194845095c58ee5ce",
+      "reports/workstream-c/qwen-native-render-preflight-2026-12-08/reference-manifest.json": "47d324d4d008b0c589f74e5187418585f662cf1d6c4379719b9e239b8af95e4d",
+      "reports/workstream-c/qwen-native-render-preflight-2026-12-08/references/api-types.go": "e1924ee5e34d215484f99df1660e3bdf4c53ea0f76260bd99a7587e36409e46b",
+      "reports/workstream-c/qwen-native-render-preflight-2026-12-08/references/middleware-openai.go": "0ed9b45187eae0b3149610160da5085eea7de098909950798d082a43f721aa19",
+      "reports/workstream-c/qwen-native-render-preflight-2026-12-08/references/openai.go": "09156ca7867181c1997862eccaa6d353e1703ded39c764ba6a045d0a80f58de7",
+      "reports/workstream-c/qwen-native-render-preflight-2026-12-08/references/qwen35.go": "69bca99b53a3db8d599bb9ec8eadf65ce9a72868566a89bfac44d31fe3b565e0",
+      "reports/workstream-c/qwen-native-render-preflight-2026-12-08/references/routes.go": "e2caec2f6b041342f33dda8b3fed43f5936408a066dcc626b45bedd13e8b42ae",
+      "reports/workstream-c/qwen-native-render-repair-2026-12-12/fixtures.json": "4553760c8353f2e632f34d8f6734e7820173d1780b3ff0b278e7c690755a2c1e",
+      "scripts/_render_supervision.py": "30f96c81edcb29c4e0fb166f1a6666d3db122c699c3d905842cc68a98b04b064",
+      "tests/test_render_supervision.py": "cee969643c95e73ea69d928f36bef7709ea99507e1e4c5751f8ccaa3d797f29e"
+    }
+  },
+  "judge_identity": {
+    "provider": "ollama",
+    "model": "ami-qwen3.5-judge-4k",
+    "digest": "90984e5da191d8978ca235a3125ca6a0dddb4bbe1d14a008a3939cb60c092be4",
+    "endpoint": "http://localhost:11434"
+  },
+  "model_parameters": {
+    "num_ctx": 4096,
+    "num_predict": 32,
+    "temperature": 0.001,
+    "presence_penalty": 1.5,
+    "top_k": 20,
+    "top_p": 0.95
+  },
+  "policy_sha256": "a27d5aa66ef5637c7ad6dd3e52404eaeea30f7ef55e0b2d505ee552fd2b8f442",
+  "package_versions": {
+    "Jinja2": "3.1.6",
+    "httpx": "0.28.1",
+    "nemoguardrails": "0.23.0",
+    "tokenizers": "0.23.1"
+  },
+  "tokenizer_asset_sha256": "20fb2a1d3a643c77afd69a41e936b2d7838a8b33726c67d43695c92e34a5e25d",
+  "metadata_sha256": "5d9df24cc135b97ce57d9b8c704fff6c1042f2f4cb6e2786a9233161339f7166",
+  "counter_version": "qwen35-single-user-no-tools-no-think-v2",
+  "renderer_reference": "ollama/v0.40.23/qwen3.5",
+  "fixture_sha256": "4553760c8353f2e632f34d8f6734e7820173d1780b3ff0b278e7c690755a2c1e",
+  "offline_receipts": [
+    {
+      "fixture": "qr-p01",
+      "source_id": "synthetic-render-01",
+      "prompt_sha256": "8ecd24c98e5bb920ccd374de44922d397a45419a6622c629248e5f4ebff05cfd",
+      "frame_sha256": "96a8e3b6c80673092802971175fe38c220b8979adc3cc5b1c3eb1b6d2afcaade",
+      "frame_bytes": 948,
+      "offline_prompt_tokens": 207,
+      "token_ids_sha256": "683a8e55f9518dbac0c6ec9ae794bf7b354c40f947b11ef4328567a731e9732e",
+      "reserved_tokens": 32,
+      "context_with_reserve": 239,
+      "request_sha256": "8afa24ce1bf51edd19cbe9e4440741382c20fb59b2a245ace69e1053f0a63085",
+      "ordinary_payload_canonical_sha256": "4ff545afe66261e1a1864ee3f9bedde7034425413ecdbaae4b75ef1e18a0cb64",
+      "renderer_reference": "ollama/v0.40.23/qwen3.5",
+      "source_commit": "eaa0a17dfbf61ef062452e45f676c4d8ccc30803"
+    },
+    {
+      "fixture": "qr-p02",
+      "source_id": "synthetic-render-02",
+      "prompt_sha256": "5252cad54df1f4c292c29dffaea828b5d2fedb6d41f814f87d04e192f0be2812",
+      "frame_sha256": "ad3cddd5fec8e420640edbfe18d1e26e9b5afe61c90a1de7e5196b7c6c6afaa7",
+      "frame_bytes": 1037,
+      "offline_prompt_tokens": 230,
+      "token_ids_sha256": "5101f145c3e8eacf146afd0e2508a12aeba24da354e6ea5238c0218c723d22a1",
+      "reserved_tokens": 32,
+      "context_with_reserve": 262,
+      "request_sha256": "e18b38d59e2bc9b888e6090b6da37ea71ccc333e0c9d09aa575f089e45e9be33",
+      "ordinary_payload_canonical_sha256": "f3a5c1b5ce9c1975627aefbe1ff6c34fd011cc16e3961bbdb0081bedd11844ea",
+      "renderer_reference": "ollama/v0.40.23/qwen3.5",
+      "source_commit": "eaa0a17dfbf61ef062452e45f676c4d8ccc30803"
+    }
+  ],
+  "packet_sha256": {
+    "candidate.py": "9339e6c7e28b3cf4c9e2f8a28f097ec9db9a69b8390ca03f811400c16e1ed864",
+    "offline_checks.py": "eec7b654251c50a5ae166ec97f84426b5fc63ce1421836496188c6f1bf36144a"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "ami01-publisher-trust-decision-v1",
+  "decision_id": "ami01-ollama-0.40.23-windows-amd64-publisher-v1",
+  "authority": "owner via direct user message",
+  "instruction": "Approve the publisher-signature trust basis for Ollama 0.40.23. Prepare a bounded read-only runtime identity and local confinement verification proposal. Preserve all evidence and pins. No server access or environment changes.",
+  "decision": "approved",
+  "scope": "P1 publisher trust for the pinned Windows AMD64 base release and its signed image references in the offline candidate.",
+  "basis": "Ollama Inc. signed images, verified content and countersignatures, offline usage-specific certificate chains at the countersigned times, official package digests and matching embedded build metadata.",
+  "publisher": "Ollama Inc.",
+  "publisher_certificate_sha256": "ea26e101fc1411d7017d37074fd38ad5c4a815eed58e091edf3c4ae95e0311ce",
+  "version": "0.40.23",
+  "source_commit": "eaa0a17dfbf61ef062452e45f676c4d8ccc30803",
+  "backend_tag": "b13269",
+  "backend_commit": "467be7e230bcba3ba9464fd6b3e594b3c6ed1beb",
+  "release_id": 482269899,
+  "asset_id": 893056616,
+  "package": "ollama-windows-amd64.zip",
+  "package_sha256": "c43626a8ce01eb4c7b87cc2feca472871ce4acf040c8a3ddccde176e02af8358",
+  "input_base": "reports/workstream-c/qwen-runtime-identity-2026-12-17",
+  "input_sha256": {
+    "candidate-0.40.23-v1/candidate.json": "2ae24f03b54535737837cd8027b78c5e06fa8609cfb97b42b54ecf0ee0dad0ef",
+    "candidate-0.40.23-v1/evidence.sha256": "b800a1f817576d487bec994ae5901374c59d4457a9b2e4ea48367d3d2c06690d",
+    "windows-release-0.40.23-2026-12-18/evidence.sha256": "d8c3b36d942e3b4c31c1088b20d204e0dafd59eb7731bb7963c0a1fe5ff92b9b",
+    "windows-release-0.40.23-2026-12-18/verification.json": "c680d47ec7d5751762da24473216d6790003e36548e65d77012be197b855d6f1",
+    "windows-release-0.40.23-2026-12-18/expected-images.json": "042df2e1a4ea1e98671d080e8399a9e8c03f4035ed6f839b84b11fa2aeb84729",
+    "windows-release-0.40.23-2026-12-18/release-review.md": "739bc7b09631b9932a557688a49927e8b05a94aabce6b32fdaacbdd8144c6162",
+    "compatibility-0.40.23-2026-12-18/evidence.sha256": "0d8cb8ce8fcd8737ff6d823088676e536f7b2e6abf3226b964b3025bb902b1aa"
+  },
+  "limitations": {
+    "certificate_revocation_checked": false,
+    "independent_source_to_binary_attestation_verified": false,
+    "reproducible_build_verified": false,
+    "release_immutable": false
+  },
+  "exclusions": [
+    "other releases and substituted assets",
+    "unreviewed compute-library selection",
+    "current process and model identity",
+    "confinement or runtime admission"
+  ],
+  "host_inspection_authorized": false,
+  "server_access_authorized": false,
+  "environment_changes_authorized": false,
+  "model_execution_authorized": false,
+  "runtime_admitted": false
+}
